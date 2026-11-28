@@ -1,0 +1,5 @@
+author: "splet"
+delete-after: True
+changes:
+  - rscadd: "A new adaptive infohud shaped like a simple, veiling blindfold. Cool!"
+  - bugfix: "'some HUD blindfold' and 'some HUD eyepatch' should no longer happen quite as often; your spaceman now knows how to pronouns."
