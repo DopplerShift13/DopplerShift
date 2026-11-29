@@ -41,3 +41,8 @@
       block chance that decays over its duration.
   - balance: Focused Block no longer has prerequisites, only costs 4 (previously 6)
       and now has a cooldown of 10 seconds (down from 12)
+2026-11-29:
+  splet:
+  - rscadd: A new adaptive infohud shaped like a simple, veiling blindfold. Cool!
+  - bugfix: '''some HUD blindfold'' and ''some HUD eyepatch'' should no longer happen
+      quite as often; your spaceman now knows how to pronouns.'
