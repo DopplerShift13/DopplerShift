@@ -1,4 +1,5 @@
-//pka alts, ported from bubberstation, originally from monke. includes some lore rewrites in the desc and a couple of balance changes (only 10 damage on the pistol?!)
+//pka alts, ported from bubberstation, originally from monke. includes some lore rewrites in the desc and a couple of balance changes
+//lil extra dmg on the pistol, greatly reduced dmg on players on the railgun
 //the shockwave is inaccessible because it seems incredibly unfun unless you load it up with a very specific modset, and also very unfun to play vs
 
 //Proto-Kinetic Accelerators
@@ -19,7 +20,6 @@
 	weapon_weight = WEAPON_HEAVY
 	max_mod_capacity = 15 // A crumb of mod capacity as a treat
 	recoil = 3 //railgun go brrrrr
-	gun_flags = NOT_A_REAL_GUN
 
 /obj/item/gun/energy/recharge/kinetic_accelerator/repeater
 	name = "proto-kinetic repeater"
@@ -151,17 +151,22 @@
 	e_cost = LASER_SHOTS(1, STANDARD_CELL_CHARGE * 0.5)
 	fire_sound = 'sound/items/weapons/gun/general/grenade_launch.ogg'
 
+
 //Accelerator Projectiles
 /obj/projectile/kinetic/railgun
 	name = "hyper kinetic force"
 	icon_state = null
-	damage = 100 // Slightly less than a crusher marked hit (110 methinks), but ranged and really fast moving, big movement slowdown and bulky.
+	damage = 50 // 100 dmg on fauna, 50 on someone in low pressure. still EEEYOWWWCH but not 'oh i got shot once and now i am near-crit'.
 	damage_type = BRUTE
 	armor_flag = BOMB
 	range = 6
-	pressure_decrease = 0.10 //Pressured enviorments are a no go for the railgun
+	pressure_decrease = 0.20
 	speed = 10 //NYOOM
 	projectile_piercing = PASSMOB
+
+/obj/projectile/kinetic/railgun/Initialize(mapload) //we use bane here and it actually respects the low pressure dmg diff due to damage_multiplier being used! railguns can't add mods, so it can't get +20 dmg off of one dmg mod kit
+	. = ..()
+	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST | MOB_SPECIAL | MOB_MINING, damage_multiplier = 1, added_damage = 0, requires_combat_mode = FALSE)
 
 /obj/projectile/kinetic/repeater
 	name = "rapid kinetic force"
