@@ -1,0 +1,5 @@
+author: "tiramisuapimancer"
+delete-after: True
+changes:
+  - rscadd: "changes a wizard incantation, from Orbstation's cleanup module"
+  - rscadd: "lizard wine and planet cracker now have lore-appropriate names and descriptions instead of ancient tg cruft"
