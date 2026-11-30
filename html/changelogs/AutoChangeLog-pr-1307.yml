@@ -1,0 +1,4 @@
+author: "firebudgy"
+delete-after: True
+changes:
+  - bugfix: "Frontier Headscarf icon now properly shows"
