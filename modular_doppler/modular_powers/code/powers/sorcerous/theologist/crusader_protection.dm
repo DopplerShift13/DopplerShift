@@ -28,11 +28,11 @@
 /datum/power/theologist/crusader_protection/proc/add_projectile_block_chance(mob/living/blocking_user, atom/movable/hitby, damage, attack_text, attack_type, armour_penetration, damage_type, list/block_chance_modifiers)
 	SIGNAL_HANDLER
 
-	if(!isprojectile(hitby) || !blocking_user)
+	if(!isnull(blocking_user) || !isprojectile(hitby))
 		return NONE
 
 	var/datum/component/theologist_piety/piety_component = blocking_user.GetComponent(/datum/component/theologist_piety)
-	if(!piety_component)
+	if(isnull(piety_component))
 		return NONE
 
 	block_chance_modifiers += clamp(piety_component.piety, 0, 50)
