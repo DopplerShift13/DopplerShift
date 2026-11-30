@@ -7,6 +7,7 @@
 "ag" = (/obj/effect/turf_decal/siding/wood{dir = 1},/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/structure/secure_safe/directional/north,/obj/machinery/light/dim/directional/north{color = "#FF9A0C"},/turf/open/floor/wood/large,/area/shuttle/personally_bought/luxury_courier)
 "ah" = (/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/obj/structure/cable,/obj/machinery/airalarm/directional/east,/obj/effect/mapping_helpers/airalarm/all_access,/obj/effect/turf_decal/siding/dark{dir = 4},/obj/effect/turf_decal/siding/dark{dir = 8},/turf/open/floor/iron/dark,/area/shuttle/personally_bought/luxury_courier)
 "ai" = (/obj/structure/shelf,/obj/item/storage/box/ingredients/wildcard,/obj/item/storage/box/ingredients/wildcard,/obj/item/kitchen/fork,/obj/item/kitchen/spoon,/obj/item/kitchen/fork,/obj/item/kitchen/spoon,/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{dir = 4},/obj/machinery/light/dim/directional/west,/obj/item/reagent_containers/condiment/flour,/turf/open/floor/iron/white/small,/area/shuttle/personally_bought/luxury_courier)
+"aj" = (/obj/structure/shuttle_decoration/extinguisher/directional/south,/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,/area/shuttle/personally_bought/luxury_courier)
 "ak" = (/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/obj/structure/cable,/obj/effect/turf_decal/siding/dark/end{dir = 4},/turf/open/floor/iron/dark,/area/shuttle/personally_bought/luxury_courier)
 "al" = (/obj/structure/cable,/obj/item/radio/intercom/directional/south,/turf/open/floor/iron/dark/textured_large,/area/shuttle/personally_bought/luxury_courier)
 "am" = (/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/obj/effect/turf_decal/siding/dark/end{dir = 1},/turf/open/floor/iron/dark,/area/shuttle/personally_bought/luxury_courier)
@@ -76,7 +77,6 @@
 "xl" = (/obj/structure/mineral_door/manual_colony_door/shuttle/interior,/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/obj/structure/cable,/obj/machinery/power/apc/auto_name/directional/south,/obj/effect/mapping_helpers/apc/unlocked,/obj/effect/mapping_helpers/apc/cell_10k,/turf/open/floor/iron/colony/nanocarbon,/area/shuttle/personally_bought/luxury_courier)
 "yH" = (/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/obj/machinery/door/airlock/wood/glass,/turf/open/floor/iron/colony/nanocarbon,/area/shuttle/personally_bought/luxury_courier)
 "zd" = (/obj/structure/extinguisher_cabinet/directional/east,/obj/structure/closet/firecloset/shuttle,/obj/item/reagent_containers/spray/cleaner,/obj/item/oxygen_candle,/turf/open/floor/plating/nanocarbon,/area/shuttle/personally_bought/luxury_courier)
-"zE" = (/obj/structure/shuttle_decoration/extinguisher/directional/south,/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,/area/shuttle/personally_bought/luxury_courier)
 "zT" = (/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{dir = 4},/turf/open/floor/plating/nanocarbon,/area/shuttle/personally_bought/luxury_courier)
 "AI" = (/turf/open/floor/carpet/orange,/area/shuttle/personally_bought/luxury_courier)
 "Ba" = (/obj/effect/turf_decal/siding/yellow{dir = 9},/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/obj/effect/turf_decal/tile/dark/diagonal_edge{alpha = 200},/obj/effect/turf_decal/tile/neutral/diagonal_centre{alpha = 200},/turf/open/floor/iron/white/diagonal,/area/shuttle/personally_bought/luxury_courier)
@@ -147,6 +147,6 @@ FmHPLTandUMcaATVjUjUnGjUjUakRXaJaKRXZtalnVNmfY
 pZnIgkuNpHMcazahMcmWmWmWZbmWMcMcMcUoUoUoUoUoLq
 FmOAHPcoRHxljUNsMcVefWcVgrkAkAsIRJSNagSrVkFWfY
 FaFaiXBbBbMcMcjpabactqBaNFKEadiENBPeaeFvafUoUo
-FaFaFatEFaNYMcaaMcXQTZPZEpHlHlMclBfYzEfYlBHOFa
+FaFaFatEFaNYMcaaMcXQTZPZEpHlHlMclBfYajfYlBHOFa
 FaavIuTYZvFafslTkjTSezLzLzLzezgsFaFaFaFaFaFaFa
 "}
