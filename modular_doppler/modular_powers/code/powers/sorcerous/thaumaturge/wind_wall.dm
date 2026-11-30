@@ -1,6 +1,6 @@
 /*
 	Creates a 1x5 wall of wind (blocked by walls and other full tile movement blockers).
-	Stops any and all projectiles from passing through, slows down anyone passing through the area, and prevents atmos from passing through this tile. Holofan mini!
+	Stops any and all projectiles from passing through, briefly immobilizes anyone passing through the area without active magboots, and prevents atmos from passing through this tile. Holofan mini!
 	In no-grav, it pushes the mob back rather than let them pass through.
 	Duration 30 + (30 * (affinity - 3)) seconds.
 	Has target previews!
@@ -12,7 +12,7 @@ GLOBAL_VAR(wind_wall_sound_controller)
 
 /datum/power/thaumaturge/wind_wall
 	name = "Wall of Wind"
-	desc = "Creates a turbulent wall of wind at a point that you can see. This stops any and all projectiles or thrown objects from passing through, slows down anyone trying to pass through, and prevent atmos from passing through any affected spaces.\
+	desc = "Creates a turbulent wall of wind at a point that you can see. This stops any and all projectiles or thrown objects from passing through, briefly immobilizes anyone trying to pass through without active magboots, and prevent atmos from passing through any affected spaces.\
 	\nCreatures that remain standing in the area are deafened and take steady amounts of ear damage. Blocks mobs without gravity from passing through.\
 	\nLasts for 30 seconds. Right-click to rotate during placement mode. Wind spell projectiles pass through without complications.\
 	\nRequires Affinity 3. Excess affinity increases duration by 30 seconds per point."
@@ -140,8 +140,8 @@ GLOBAL_VAR(wind_wall_sound_controller)
 	resistance_flags = FIRE_PROOF | FREEZE_PROOF
 	mouse_opacity = MOUSE_OPACITY_TRANSPARENT
 
-	/// Raw sound damage per second. Ear damage multiplies are weird, so this roughly compounds to 0.5 per second.
-	var/ear_damage = 15
+	/// Raw sound damage per second. Ear damage multiplies are weird, so this roughly compounds to 1 per second.
+	var/ear_damage = 30
 	/// Temporary deafness added to an unprotected occupant each processing tick.
 	var/deafen_duration = 2 SECONDS
 	/// Wind projectiles that are allowed to pass through the barrier.
@@ -170,8 +170,6 @@ GLOBAL_VAR(wind_wall_sound_controller)
 	for(var/atom/movable/contained_atom as anything in loc)
 		if(!isliving(contained_atom))
 			continue
-		var/mob/living/occupant = contained_atom
-		occupant.remove_movespeed_modifier(/datum/movespeed_modifier/thaumaturge_wind_wall)
 	air_update_turf(TRUE, FALSE)
 	return ..()
 
@@ -191,19 +189,11 @@ GLOBAL_VAR(wind_wall_sound_controller)
 		if(!moving_living.has_gravity())
 			moving_living.balloon_alert(moving_living, "no gravity!")
 			return FALSE
+		if(!HAS_TRAIT(moving_living, TRAIT_NEGATES_GRAVITY))
+			moving_living.balloon_alert(moving_living, "staggered!")
+			moving_living.Immobilize(0.5 SECONDS)
 		return TRUE
 	return TRUE
-
-/obj/effect/thaumaturge_wind_wall/Entered(atom/movable/arrived, atom/old_loc, list/atom/old_locs)
-	. = ..()
-	if(isliving(arrived))
-		apply_movement_slowdown(arrived)
-
-/obj/effect/thaumaturge_wind_wall/Exited(atom/movable/gone, direction)
-	. = ..()
-	if(isliving(gone))
-		var/mob/living/departing_living = gone
-		departing_living.remove_movespeed_modifier(/datum/movespeed_modifier/thaumaturge_wind_wall)
 
 /// BLASTS YOUR BLOODY EARS OUT FOR BEING IN A WIND TURBINE
 /obj/effect/thaumaturge_wind_wall/process(seconds_per_tick)
@@ -211,7 +201,6 @@ GLOBAL_VAR(wind_wall_sound_controller)
 		if(!isliving(contained_atom))
 			continue
 		var/mob/living/occupant = contained_atom
-		apply_movement_slowdown(occupant)
 		apply_ear_effects(occupant, seconds_per_tick)
 
 /// Applies ear-damage to those inside the wall.
@@ -219,12 +208,6 @@ GLOBAL_VAR(wind_wall_sound_controller)
 	if(occupant.get_ear_protection() >= 1)
 		return
 	occupant.sound_damage(ear_damage * seconds_per_tick, deafen_duration)
-
-/// Applies the slowdown effect to the mob.
-/obj/effect/thaumaturge_wind_wall/proc/apply_movement_slowdown(mob/living/occupant)
-	if(!occupant || !occupant.has_gravity())
-		return
-	occupant.add_movespeed_modifier(/datum/movespeed_modifier/thaumaturge_wind_wall)
 
 /// Stops projectiles fired from inside the wall as they attempt to leave its turf.
 /obj/effect/thaumaturge_wind_wall/proc/on_turf_exited(datum/source, atom/movable/leaving_atom, direction)
@@ -251,9 +234,6 @@ GLOBAL_VAR(wind_wall_sound_controller)
 	impact_projectile_on_floor(hitting_projectile, def_zone, piercing_hit, blocked)
 	. = ..()
 	return BULLET_ACT_BLOCK
-
-/datum/movespeed_modifier/thaumaturge_wind_wall
-	multiplicative_slowdown = 1
 
 /atom/movable/screen/fullscreen/cursor_catcher/wind_wall
 
