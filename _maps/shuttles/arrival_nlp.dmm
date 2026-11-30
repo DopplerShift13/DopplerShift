@@ -57,7 +57,7 @@
 	dir = 4
 	},
 /obj/structure/shuttle_decoration/bullbar/directional/west,
-/obj/structure/engine_covers/thruster_nozzle{
+/obj/structure/engine_covers/ion_plate{
 	dir = 8
 	},
 /turf/closed/wall/mineral/aluminum,
@@ -208,7 +208,7 @@
 	dir = 8
 	},
 /obj/structure/shuttle_decoration/bullbar/directional/west,
-/obj/structure/engine_covers/thruster_nozzle{
+/obj/structure/engine_covers/ion_plate{
 	dir = 8
 	},
 /turf/open/floor/plating/nanocarbon,
