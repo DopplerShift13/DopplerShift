@@ -9,34 +9,24 @@
 	},
 /turf/open/floor/plating,
 /area/station/hallway/secondary/entry)
-"c" = (
-/obj/docking_port/stationary{
-	dir = 8;
-	dwidth = 12;
-	height = 27;
-	name = "SS13: Auxiliary Dock, Station-Port";
-	shuttle_id = "whiteship_home_bigboy";
-	width = 33
-	},
-/turf/open/space/openspace,
-/area/space)
 "d" = (
 /obj/effect/turf_decal/stripes/line,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"f" = (
+"e" = (
+/turf/open/space/basic,
+/area/template_noop)
+"g" = (
 /obj/effect/turf_decal/stripes/line,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"h" = (
-/obj/structure/chair,
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
+"i" = (
+/obj/effect/turf_decal/stripes/line,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
 "j" = (
@@ -57,8 +47,12 @@
 	},
 /turf/open/floor/plating,
 /area/station/hallway/secondary/entry)
-"m" = (
-/turf/closed/wall,
+"n" = (
+/obj/machinery/light/directional/south,
+/obj/effect/turf_decal/stripes/line,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
 "o" = (
 /obj/effect/turf_decal/stripes/line{
@@ -66,46 +60,18 @@
 	},
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"r" = (
-/obj/effect/spawner/structure/window/reinforced,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/turf/open/floor/plating,
-/area/station/hallway/secondary/entry)
-"t" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
+"p" = (
+/obj/machinery/camera/directional/south{
+	c_tag = "Arrivals - Middle Arm - Far"
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/status_display/evac/directional/south,
+/obj/effect/turf_decal/stripes/line,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"u" = (
-/obj/structure/lattice/catwalk,
-/obj/structure/marker_beacon/olive,
-/obj/item/instrument/musicalmoth{
-	name = "Syl Labee"
-	},
-/turf/open/space/basic,
-/area/space/nearstation)
-"v" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/structure/chair,
-/turf/open/floor/iron,
-/area/station/hallway/secondary/entry)
-"B" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 9
-	},
-/turf/open/floor/iron,
-/area/station/hallway/secondary/entry)
-"C" = (
-/obj/machinery/status_display/evac/directional/north,
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
+"q" = (
+/obj/effect/turf_decal/stripes/line,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 4
 	},
@@ -113,12 +79,34 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
-"E" = (
-/obj/effect/turf_decal/stripes/line{
+"r" = (
+/obj/effect/spawner/structure/window/reinforced,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
+/turf/open/floor/plating,
+/area/station/hallway/secondary/entry)
+"s" = (
+/obj/effect/turf_decal/stripes/line,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
+/turf/open/floor/iron,
+/area/station/hallway/secondary/entry)
+"v" = (
+/obj/docking_port/stationary{
+	dir = 8;
+	dwidth = 13;
+	height = 30;
+	name = "SS13: Auxiliary Dock, Station-Port";
+	shuttle_id = "whiteship_home_bigboy";
+	width = 27
+	},
+/turf/open/space/basic,
+/area/space)
+"w" = (
+/obj/effect/turf_decal/stripes/corner{
 	dir = 1
 	},
-/obj/machinery/light/directional/north,
-/obj/structure/chair,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
 /turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
 "G" = (
@@ -127,28 +115,6 @@
 	dir = 8
 	},
 /turf/open/floor/plating,
-/area/station/hallway/secondary/entry)
-"H" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 10
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
-/area/station/hallway/secondary/entry)
-"J" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer5,
-/turf/open/floor/iron,
-/area/station/hallway/secondary/entry)
-"K" = (
-/obj/structure/sign/warning/vacuum/external/directional/south,
-/obj/effect/turf_decal/stripes/line,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/turf/open/floor/iron,
 /area/station/hallway/secondary/entry)
 "V" = (
 /obj/machinery/door/airlock/external{
@@ -161,10 +127,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /turf/open/floor/plating,
 /area/station/hallway/secondary/entry)
-"W" = (
-/obj/effect/turf_decal/stripes/line,
-/turf/open/floor/iron,
-/area/station/hallway/secondary/entry)
 "Z" = (
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
@@ -172,325 +134,91 @@
 
 (1,1,1) = {"
 a
-a
-c
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+v
+e
+e
 "}
 (2,1,1) = {"
 Z
 k
 k
 Z
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 "}
 (3,1,1) = {"
 Z
 b
 j
 Z
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 "}
 (4,1,1) = {"
 Z
 k
 V
 G
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 "}
 (5,1,1) = {"
 Z
-B
-H
+o
+d
 r
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-u
 "}
 (6,1,1) = {"
 Z
-v
-f
+o
+g
 r
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 "}
 (7,1,1) = {"
-m
-E
-f
-m
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+Z
+o
+g
+Z
 "}
 (8,1,1) = {"
 Z
-v
-f
+o
+g
 Z
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
 "}
 (9,1,1) = {"
-Z
-o
-f
-Z
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+i
 a
 "}
 (10,1,1) = {"
-m
-o
-f
-Z
 a
 a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+i
 a
 "}
 (11,1,1) = {"
 a
 a
-f
-Z
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+n
 a
 "}
 (12,1,1) = {"
 a
 a
-f
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+i
 a
 "}
 (13,1,1) = {"
 a
 a
-f
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+p
 a
 "}
 (14,1,1) = {"
 a
 a
-K
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+q
 a
 "}
 (15,1,1) = {"
 a
-h
-f
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-"}
-(16,1,1) = {"
-a
-J
-d
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-"}
-(17,1,1) = {"
-a
-C
-W
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-"}
-(18,1,1) = {"
-a
-t
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+w
+s
 a
 "}

@@ -41,7 +41,7 @@ trait_name = "Station"
 map_files = ["metastation_bigboydock.dmm"]
 directory = "_maps/doppler/automapper/templates/metastation/"
 required_map = "MetaStation.dmm"
-coordinates = [27, 132, 1]
+coordinates = [30, 129, 1]
 trait_name = "Station"
 
 # DELTASTATION MAP EDITS
