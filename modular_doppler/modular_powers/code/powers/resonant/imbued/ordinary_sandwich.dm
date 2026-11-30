@@ -24,11 +24,11 @@
 /obj/structure/closet/secure_closet/freezer/after_open(mob/living/user, force)
 	. = ..()
 
-	if(!user)
+	if(isnull(user))
 		return
 
 	var/datum/power/imbued/ordinary_sandwich/sandwich_power = user.get_power(/datum/power/imbued/ordinary_sandwich)
-	if(!sandwich_power || !COOLDOWN_FINISHED(sandwich_power, sandwich_cooldown))
+	if(isnull(sandwich_power) || !COOLDOWN_FINISHED(sandwich_power, sandwich_cooldown))
 		return
 
 	new /obj/item/food/sandwich/cheese/grilled/ordinary(drop_location())
@@ -84,13 +84,13 @@
 	// The best of the best, for only the blandest.
 	if(tastiness == FOOD_QUALITY_TOP)
 		living_eater.add_mood_event("ordinary_sandwich_favorite", /datum/mood_event/favorite_food)
-		if(!delighted_eaters || !(REF(living_eater) in delighted_eaters))
+		if(isnull(delighted_eaters) || !(REF(living_eater) in delighted_eaters))
 			to_chat(living_eater, span_notice("This is the best [name] I have ever had!"))
 			LAZYADD(delighted_eaters, REF(living_eater))
 	// Imagine being a munchkin
-	else if(!tastiness)
+	else if(tastiness <= 0)
 		living_eater.add_mood_event("ordinary_sandwich_bland", /datum/mood_event/disgusting_food)
-		if(!warned_eaters || !(REF(living_eater) in warned_eaters))
+		if(isnull(warned_eaters) || !(REF(living_eater) in warned_eaters))
 			to_chat(living_eater, span_warning("This is revoltingly bland and ordinary!"))
 			LAZYADD(warned_eaters, REF(living_eater))
 
