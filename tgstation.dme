@@ -7740,6 +7740,7 @@
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\twisted_pious_touch.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\unholy_sight.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\_ceremony.dm"
+#include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\april_fools.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\creative.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\exercise.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\feast.dm"

@@ -14,8 +14,7 @@
 
 /// You're barred if you don't like hugs. Wow. You must be a fun person.
 /datum/ceremonial_objective/hug/eligible()
-	return !HAS_PERSONALITY(holder, /datum/personality/aloof) \
-		&& !HAS_PERSONALITY(holder, /datum/personality/aromantic)
+	return !HAS_PERSONALITY(holder, /datum/personality/aloof) && !HAS_PERSONALITY(holder, /datum/personality/aromantic)
 
 /// Chooses a required hug count and begins tracking the help action.
 /datum/ceremonial_objective/hug/New(datum/power/theologist/ceremony/new_ceremony_power)

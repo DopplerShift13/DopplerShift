@@ -3,13 +3,11 @@
 */
 /datum/ceremonial_objective/sacrifice
 	name = "Sacrifice"
-	description = "Sacrifice a living creature inside the Chapel. Extremely weak and frail creatures do not count."
+	description = "Sacrifice a living creature inside the Chapel. Extremely weak and frail creatures, such as rats and butterflies, do not count. Most other animals, including most pets, do."
 
 /// Only people that are less bothered by death. Or just plain evil.
 /datum/ceremonial_objective/sacrifice/eligible()
-	return HAS_PERSONALITY(holder, /datum/personality/callous) \
-		|| HAS_PERSONALITY(holder, /datum/personality/apathetic) \
-		|| HAS_TRAIT(holder, TRAIT_EVIL)
+	return HAS_PERSONALITY(holder, /datum/personality/callous) || HAS_PERSONALITY(holder, /datum/personality/apathetic) || HAS_TRAIT(holder, TRAIT_EVIL)
 
 /// Registers the global death listener used to identify eligible sacrifices.
 /datum/ceremonial_objective/sacrifice/New(datum/power/theologist/ceremony/new_ceremony_power)

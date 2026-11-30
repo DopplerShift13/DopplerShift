@@ -2,7 +2,7 @@
 /datum/power/theologist/ceremony
 	name = "Ceremony"
 	desc = "You are invested in performing the deeds, rituals and rites that you have faith in.\
-	\nYou have ceremonial objectives: these are drawn from a random list, up to a maximum of 5. Every objective completed increases the maximum piety restored by Faithful Prayer by 5, as well as its chance to restore Piety and its speed at which it does so.\
+	\nYou have ceremonial objectives: these are drawn from a random list, up to a maximum of 5. Every objective completed increases the maximum piety restored by Faithful Prayer by 5, as well as the rate at which you gain Piety from praying.\
 	\nThe objectives given are largely driven by your personality, though quirks and powers may influence it as well."
 	security_record_text = "Subject fuels their powers through ceremonies, rite and rituals, often in the chapel."
 	value = 2
@@ -14,12 +14,12 @@
 	/// Maptext overlay displaying the Ceremony-modified Faithful Prayer cap.
 	var/mutable_appearance/faithful_prayer_cap_overlay
 
-/// Rolls this mob's ceremonial objectives when the power is gained.
-/datum/power/theologist/ceremony/add(client/client_source)
+/// Rolls objectives
+/datum/power/theologist/ceremony/post_add()
 	roll_objectives()
 	return ..()
 
-/// Deletes this mob's ceremonial objectives when the power is removed.
+/// Deletes all objectives and cleans the overlay
 /datum/power/theologist/ceremony/remove()
 	QDEL_LIST(objectives)
 	clear_ceremony_cap_overlay()
@@ -73,7 +73,7 @@
 	update_ceremony_cap_overlay()
 	return .
 
-/// Assigns eligible concrete ceremonial objectives.
+/// Assigns eligible ceremonial objectives. Keeps rolling til we have 5 or have none left.
 /datum/power/theologist/ceremony/proc/roll_objectives()
 	var/list/remaining_objective_types = list()
 	for(var/datum/ceremonial_objective/objective_type as anything in subtypesof(/datum/ceremonial_objective))
@@ -89,7 +89,7 @@
 			continue
 		objectives += objective
 
-/// Gets relevant date from all the objectives.
+/// Bundles objective data (to pass to the UI)
 /datum/power/theologist/ceremony/proc/get_objective_data()
 	var/list/objective_data = list()
 	for(var/datum/ceremonial_objective/objective as anything in objectives)

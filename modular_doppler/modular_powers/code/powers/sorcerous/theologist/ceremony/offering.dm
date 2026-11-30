@@ -1,5 +1,5 @@
 /*
-* Present a valuable item at the Chapel's Altar of the Gods.
+* Present a valuable item at the Chapel's Altar
 */
 /datum/ceremonial_objective/offering
 	abstract_type = /datum/ceremonial_objective/offering
@@ -36,20 +36,41 @@
 		qdel(offered_item)
 
 /*
-* Offer considerable monetary wealth.
+* Offer several paychecks worth of wealth.
 */
 /datum/ceremonial_objective/offering/wealth
-	name = "Offering of Wealth"
+	name = "Tithe"
 
-	/// The credit value the offering must meet or exceed.
-	var/required_credits
+	/// The credit value the offering must meet or exceed. The default value is only used if the owner does not have a paycheck.
+	var/required_credits = 100
+	/// How many paychecks worth must we pay?
+	var/paycheck_mult = 5
+	/// How much must people with the Rich powers pay (proportional to how much their power gives, in fractions).
+	var/tax_the_rich = 0.3
 
-/// Sets the required offering value from the mob's assigned job salary.
+/// Determines how much tithe we need to pay.
 /datum/ceremonial_objective/offering/wealth/New(datum/power/theologist/ceremony/new_ceremony_power)
 	. = ..()
 	var/datum/job/holder_job = holder?.mind?.assigned_role
-	required_credits = holder_job?.paycheck * 5
-	description = "Offer at least [required_credits] credits at the Chapel altar."
+
+	// Mark 12:41-44
+	// “Truly I tell you, this poor widow has put more into the treasury than all the others. They all gave out of their wealth; but she, out of her poverty, put in everything—all she had to live on.”
+	// This is to say: the richer you are, the more you must pay for it to mean something.
+
+	// If you have a paycheck, scale it off of that.
+	if(holder_job?.paycheck)
+		required_credits = holder_job?.paycheck * paycheck_mult
+
+	// Having the rich power makes it cost more proportionally.
+	// [insert gif of Homer poking Mr Burns with the money basket]
+	var/datum/power/irregular/rich/rich_power = holder?.get_power(/datum/power/irregular/rich)
+	if(rich_power)
+		required_credits += rich_power.riches * tax_the_rich
+		var/datum/power/irregular/filthy_rich/stinking_rich_power = holder?.get_power(/datum/power/irregular/filthy_rich)
+		if(stinking_rich_power)
+			required_credits += stinking_rich_power.riches * tax_the_rich
+
+	description = "Offer [required_credits] credits or more at the Chapel altar."
 
 /datum/ceremonial_objective/offering/wealth/is_valid_offering(obj/item/offered_item)
 	return offered_item.get_item_credit_value() >= required_credits
@@ -58,7 +79,7 @@
 * Offer a precious forged weapon.
 */
 /datum/ceremonial_objective/offering/armaments
-	name = "Offering of Armaments"
+	name = "Relic"
 	/// The forged weapon type required for this offering.
 	var/obj/item/required_weapon_type
 	/// The material required for the forged weapon.

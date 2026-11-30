@@ -4,6 +4,8 @@
 /datum/ceremonial_objective/hallow
 	/// The Hallow conversion this objective tracks.
 	var/datum/hallow_conversion/recipe
+	/// How much total piety cost are we aiming for here?
+	var/piety_goal = 25
 	/// The number of matching object conversions or reagent units completed so far.
 	var/conversions_completed = 0
 	/// The number of matching object conversions or reagent units needed to complete this objective.
@@ -41,7 +43,7 @@
 			continue
 		var/recipe_cost = initial(recipe_type.cost)
 		var/recipe_result = initial(recipe_type.result_type)
-		if(!recipe_cost || recipe_cost > 25 || !recipe_result)
+		if(!recipe_cost || recipe_cost > piety_goal || !recipe_result)
 			continue
 		eligible_recipe_types += recipe_type
 
@@ -59,7 +61,7 @@
 		var/datum/reagent/result_reagent = reagent_recipe.result_type
 		original_name = initial(original_reagent.name)
 		result_name = initial(result_reagent.name)
-		conversions_required = max(1, round(25 * reagent_recipe.reagents_per_cost / recipe.cost))
+		conversions_required = max(1, round(piety_goal * reagent_recipe.reagents_per_cost / recipe.cost))
 		description = "Convert [conversions_required] units of [original_name] into [result_name] using Hallow."
 	else
 		var/datum/hallow_conversion/object/object_recipe = recipe
@@ -67,7 +69,7 @@
 		var/obj/result_object = object_recipe.result_type
 		original_name = initial(original_object.name)
 		result_name = initial(result_object.name)
-		conversions_required = max(1, round(25 / recipe.cost))
+		conversions_required = max(1, round(piety_goal / recipe.cost))
 		var/conversion_count_text = conversions_required == 1 ? "time" : "times"
 		description = "Convert [original_name] into [result_name] [conversions_required] [conversion_count_text] using Hallow."
 	name = "Hallow [original_name]"

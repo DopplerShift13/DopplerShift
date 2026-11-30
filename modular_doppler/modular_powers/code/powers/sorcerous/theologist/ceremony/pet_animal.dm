@@ -4,7 +4,7 @@
 */
 /datum/ceremonial_objective/pet_animal
 	name = "Pet Animal"
-	description = "Pet an animal, and remain happy for it for at least 10 minutes."
+	description = "Pet an animal, and retain the moodlet from it for at least 10 minutes."
 
 	/// The type of creature we enjoy
 	var/enjoyed_creature = "animal"
@@ -15,20 +15,18 @@
 
 /// Animal-based personality types only
 /datum/ceremonial_objective/pet_animal/eligible()
-	return HAS_PERSONALITY(holder, /datum/personality/animal_friend) \
-		|| HAS_PERSONALITY(holder, /datum/personality/cat_fan) \
-		|| HAS_PERSONALITY(holder, /datum/personality/dog_fan)
+	return HAS_PERSONALITY(holder, /datum/personality/animal_friend) || HAS_PERSONALITY(holder, /datum/personality/cat_fan) || HAS_PERSONALITY(holder, /datum/personality/dog_fan)
 
 /// Changes the objective depending on if we're a fan of cats, dogs or animals as w hole.
 /datum/ceremonial_objective/pet_animal/New(datum/power/theologist/ceremony/new_ceremony_power)
 	. = ..()
 	if(HAS_PERSONALITY(holder, /datum/personality/cat_fan))
 		name = "Pet Cat"
-		description = "Pet a cat, and remain happy for it for at least 10 minutes."
+		description = "Pet a cat, and retain the moodlet from it for at least 10 minutes."
 		enjoyed_creature = "cat"
 	else if(HAS_PERSONALITY(holder, /datum/personality/dog_fan))
 		name = "Pet Dog"
-		description = "Pet a dog, and remain happy for it for at least 10 minutes."
+		description = "Pet a dog, and retain the moodlet from it for at least 10 minutes."
 		enjoyed_creature = "dog"
 
 	RegisterSignal(holder, COMSIG_CARBON_MOOD_UPDATE, PROC_REF(on_mood_updated))

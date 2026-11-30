@@ -82,8 +82,7 @@
 
 /// Only habitual drinkers
 /datum/ceremonial_objective/status_effect/hedonism/eligible()
-	return holder.has_quirk(/datum/quirk/item_quirk/addict/alcoholic) \
-		|| HAS_PERSONALITY(holder, /datum/personality/bibulous)
+	return holder.has_quirk(/datum/quirk/item_quirk/addict/alcoholic) || HAS_PERSONALITY(holder, /datum/personality/bibulous)
 
 /*
  * Remain drugged for an extended period.
