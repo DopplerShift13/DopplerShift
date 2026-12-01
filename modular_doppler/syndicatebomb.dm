@@ -28,7 +28,7 @@
 			found_wires += color_to_add
 			wires_revealed++
 	// Failed to find any sort of wires.
-	if(wires_revealed == 0)
+	if(wires_revealed <= 0)
 		to_chat(user, span_danger("You fail to deduce the location of any detonation wires..."))
 		return
 	// Return early for a different message for only finding one wire.
