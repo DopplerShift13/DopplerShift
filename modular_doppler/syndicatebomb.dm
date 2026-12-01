@@ -7,8 +7,8 @@
 /// Called when an explosive expert examines the bomb
 /obj/machinery/syndicatebomb/proc/expert_examine(mob/user)
 	// One expert can at most reveal half of the detonation wires
-	for(var/i in examined_bomb)
-		if(i == user)
+	for(var/expert in examined_bomb)
+		if(expert == user)
 			return
 	var/datum/wires/syndicatebomb/bomb_wires = wires
 	var/wires_revealed = 0
