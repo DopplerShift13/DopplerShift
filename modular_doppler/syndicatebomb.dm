@@ -23,7 +23,7 @@
 			boom_wires -= dud_wires
 	// Go through every wire and roll to see if it's revealed unless we've already revealed half of the wires.
 	for(var/wire in bomb_wires.wires)
-		if((bomb_wires.parse_wire(wire ) == WIRE_BOOM) && (wires_revealed < floor(boom_wires / 2) && prob(50)))
+		if((bomb_wires.parse_wire(wire) == WIRE_BOOM) && (wires_revealed < floor(boom_wires / 2) && prob(50)))
 			var/color_to_add = bomb_wires.get_color_of_wire(wire)
 			found_wires += color_to_add
 			wires_revealed++
@@ -46,6 +46,7 @@
 
 /obj/machinery/syndicatebomb/activate()
 	. = ..()
+	// Clears out the list of who examined the bomb when it's activated to ensure the new wires can be rediscovered.
 	examined_bomb = list()
 
 /obj/machinery/syndicatebomb/examine(mob/user)
