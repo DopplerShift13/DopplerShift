@@ -168,11 +168,15 @@
 		return
 	duration += 1 SECONDS // Cooldown reduction on hit
 	var/condemnation_added = damage * contributing_action.condemnation_rate
-	condemnation += condemnation_added
+	add_condemnation(condemnation_added, contributing_action)
+
+/// Increases the count of condemnation and hands out Piety.
+/datum/status_effect/power/burden_condemned/proc/add_condemnation(amount, datum/action/cooldown/power/theologist/theologist_root/condemned/contributing_action = condemning_action)
+	condemnation += amount
 	update_condemnation_alert()
 	// Gives piety if the target was already unholy, is not dead and is condemned.
 	if(owner.stat != DEAD && (was_unholy || contributing_action != condemning_action)) // piggybacking off of others is valid!
-		contributing_action.adjust_piety(condemnation_added * contributing_action.piety_per_unholy_condemnation_built)
+		contributing_action.adjust_piety(amount * contributing_action.piety_per_unholy_condemnation_built)
 
 /// Builds Condemnation from a projectile that has reached this effect's owner.
 /datum/status_effect/power/burden_condemned/proc/build_projectile_condemnation(mob/living/source, obj/projectile/projectile)

@@ -258,6 +258,10 @@
 /// Args: (list/healing_threshold_modifiers)
 #define COMSIG_THEOLOGIST_TWISTED_HEALING_THRESHOLD_MODIFIERS "theologist_twisted_healing_threshold_modifiers"
 
+/// Fired by modular_doppler\modular_powers\code\powers\sorcerous\theologist\holy_silver.dm to signal we're dealing bonus damage with it.
+/// Args: (mob/living/attacker, mob/living/target, amount, obj/item/silver_weapon, list/damage_modifiers)
+#define COMSIG_HOLY_SILVER_BONUS_DAMAGE "holy_silver_bonus_damage"
+
 // Standard Theologian costs
 #define THEOLOGIST_PIETY_TRIVIAL (THEOLOGIST_PIETY_MAX / 100)
 #define THEOLOGIST_PIETY_MINOR (THEOLOGIST_PIETY_MAX / 10)
