@@ -138,12 +138,8 @@
 		Someone appears to have tampered with the identifier."
 	department = "security"
 	region_access = REGION_SECURITY
-	// DOPPLER EDIT - Access Audit
-	// owner_trim = /datum/id_trim/job/head_of_security
-	owner_trim = /datum/id_trim/job/warden
-	our_domain = list(
-		/area/station/security,
-	)
+	owner_trim = /datum/id_trim/job/warden /// DOPPLER EDIT - Access Audit ORIGINAL - owner_trim = /datum/id_trim
+	our_domain = list( /area/station/security )
 
 /obj/item/door_remote/quartermaster
 	name = "cargo door remote"
