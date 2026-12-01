@@ -22,9 +22,9 @@
 			dud_wires = floor(boom_wires / 2)
 			boom_wires -= dud_wires
 	// Go through every wire and roll to see if it's revealed unless we've already revealed half of the wires.
-	for(var/i in bomb_wires.wires)
-		if((bomb_wires.parse_wire(i) == WIRE_BOOM) && (wires_revealed < floor(boom_wires / 2) && prob(50)))
-			var/color_to_add = bomb_wires.get_color_of_wire(i)
+	for(var/wire in bomb_wires.wires)
+		if((bomb_wires.parse_wire(wire ) == WIRE_BOOM) && (wires_revealed < floor(boom_wires / 2) && prob(50)))
+			var/color_to_add = bomb_wires.get_color_of_wire(wire)
 			found_wires += color_to_add
 			wires_revealed++
 	// Failed to find any sort of wires.
