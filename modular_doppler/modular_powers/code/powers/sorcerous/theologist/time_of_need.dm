@@ -34,7 +34,6 @@
 			continue
 	// power failed if no cooldowns
 	if(!cooldown_reduced)
-		user.balloon_alert(user, "no cooldowns!")
 		return FALSE
 
 	// effects

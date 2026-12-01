@@ -6,7 +6,7 @@
 	security_record_text = "Subject's power usage frequency grealty increases after a kill."
 	security_threat = POWER_THREAT_MAJOR
 	value = 2
-	required_powers = list(/datum/power/theologist/root/condemned, /datum/power/theologist/time_of_need)
+	required_powers = list(/datum/power/theologist/time_of_need, /datum/power/theologist/root/condemned)
 
 	menu_icon = 'icons/obj/clothing/head/helmet.dmi'
 	menu_icon_state = "gladiator"
