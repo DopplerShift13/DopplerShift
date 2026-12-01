@@ -2,16 +2,6 @@
 "aa" = (
 /turf/template_noop,
 /area/template_noop)
-"aG" = (
-/obj/item/tether_anchor{
-	anchored = 1
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 1
-	},
-/obj/structure/shuttle_decoration/wall_plate/silver_foil,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
 "be" = (
 /obj/structure/cable,
 /obj/effect/turf_decal/delivery/white,
@@ -22,20 +12,31 @@
 /area/shuttle/personally_bought/mothership)
 "bf" = (
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/texture/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "bg" = (
-/obj/machinery/chem_dispenser/spice_machine,
+/obj/machinery/porta_turret/centcom_shuttle/weak{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"bm" = (
+/obj/structure/shuttle_decoration/headlight/directional/south,
+/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/area/shuttle/personally_bought/mothership)
+"br" = (
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/biogenerator/organic_printer{
+	biomass = 5000
+	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "bs" = (
-/obj/structure/marker_beacon/burgundy,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 5
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/machinery/door/poddoor/preopen/personal_shuttle_windows,
+/turf/open/floor/plating,
 /area/shuttle/personally_bought/mothership)
 "bu" = (
 /obj/structure/secure_safe/directional/west,
@@ -52,12 +53,36 @@
 /obj/item/storage/box/mothic_rations,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"co" = (
-/obj/structure/marker_beacon/bronze,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 6
+"ca" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/delivery/white,
+/obj/machinery/door/airlock/research,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"cj" = (
+/obj/effect/turf_decal/bot_white,
+/obj/structure/cable,
+/obj/machinery/computer/camera_advanced/shuttle_docker/personally_bought/mothership{
+	dir = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/primary_colour,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"cm" = (
+/obj/structure/railing/eva_handhold/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/gold_foil,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"co" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "cq" = (
 /obj/machinery/vending/cola/black,
@@ -69,48 +94,28 @@
 /obj/machinery/sleeper,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"cv" = (
-/obj/machinery/computer/exoscanner_control{
-	dir = 8
-	},
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/camera/autoname/directional/east,
-/obj/effect/mapping_helpers/apc/unlocked,
-/obj/effect/mapping_helpers/apc/cell_10k,
-/obj/machinery/power/apc/auto_name/directional/east,
-/obj/structure/cable,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
-	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
 "cA" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 8
+/obj/item/tether_anchor{
+	anchored = 1
 	},
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
+/obj/structure/shuttle_decoration/wall_plate/gold_foil,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 1
 	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"cC" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
-/area/shuttle/personally_bought/mothership)
-"cG" = (
-/obj/structure/shuttle_decoration/landing_engine/directional/south,
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
+"cC" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/cryopod/prison/directional/east,
+/turf/open/floor/iron/colony/texture/nanocarbon,
+/area/shuttle/personally_bought/mothership)
 "cL" = (
-/obj/machinery/modular_computer/preset/research{
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
 	dir = 8
 	},
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/airalarm/directional/east,
-/obj/effect/mapping_helpers/airalarm/all_access,
-/turf/open/floor/iron/colony/nanocarbon,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "cQ" = (
 /obj/machinery/computer/crew{
@@ -121,25 +126,44 @@
 /obj/effect/turf_decal/bot_white,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
+"cV" = (
+/obj/machinery/exoscanner/shuttle_part/sensors_blister/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
 "da" = (
 /obj/structure/window/reinforced/plasma/spawner/directional/west,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "dj" = (
-/obj/machinery/power/shuttle_engine/propulsion/salvage{
-	dir = 8
-	},
-/obj/structure/engine_covers/thruster_nozzle{
-	dir = 8
-	},
-/turf/open/floor/plating/nanocarbon,
+/obj/structure/shuttle_decoration/landing_engine/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/gold_foil,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
-"dA" = (
-/obj/structure/railing/eva_handhold/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
-	dir = 1
+"dp" = (
+/obj/effect/turf_decal/box/white/corners{
+	dir = 4
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/structure/closet/crate/secure/radiation,
+/obj/item/mod/control/pre_equipped/security,
+/obj/item/mod/control/pre_equipped/security,
+/obj/item/mod/control/pre_equipped/security,
+/obj/item/mod/control/pre_equipped/security,
+/obj/item/mod/control/pre_equipped/security,
+/obj/item/mod/control/pre_equipped/security,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "dJ" = (
 /obj/structure/cable,
@@ -151,20 +175,30 @@
 /obj/structure/shuttle_decoration/wall_plate/plastamic{
 	dir = 1
 	},
-/turf/closed/wall/mineral/aluminum,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "dR" = (
 /obj/structure/closet/crate/freezer/blood,
 /obj/machinery/iv_drip,
 /obj/effect/turf_decal/bot_white,
-/obj/machinery/button/door/personal_shuttle_windows/directional/south,
+/obj/machinery/newscaster/directional/east,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"dT" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 8
+	},
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/camera/autoname/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
+	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "dV" = (
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
-	dir = 8
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/machinery/rnd/production/protolathe/department/science,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "dZ" = (
 /obj/effect/turf_decal/stripes/white/line{
@@ -172,42 +206,35 @@
 	},
 /turf/open/floor/plating/nanocarbon/exterior/black,
 /area/shuttle/personally_bought/mothership)
-"en" = (
-/obj/machinery/exoscanner/shuttle_part/sensors_blister/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 1
-	},
+"ee" = (
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
-"eq" = (
-/obj/structure/tank_dispenser/oxygen,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/red/dim/directional/north,
-/obj/item/radio/intercom/directional/north,
-/obj/machinery/camera/autoname/directional/north,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
+"ei" = (
+/obj/machinery/porta_turret/centcom_shuttle/weak{
+	dir = 4
+	},
+/obj/structure/shuttle_decoration/headlight/directional/east,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
-"ex" = (
-/obj/machinery/rnd/production/circuit_imprinter/department/science,
-/turf/open/floor/iron/colony/nanocarbon,
+"en" = (
+/obj/structure/marker_beacon/olive,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 10
+	},
+/turf/closed/wall/mineral/nanocarbon/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"eq" = (
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "eB" = (
-/obj/item/tether_anchor{
-	anchored = 1
-	},
-/obj/structure/shuttle_decoration/wall_plate/gold_foil,
+/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
 /obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
 	dir = 1
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"eE" = (
-/obj/structure/curtain,
-/obj/machinery/stasis,
-/obj/effect/turf_decal/bot_white,
-/obj/item/radio/intercom/directional/east,
-/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "eM" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -215,9 +242,8 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "eV" = (
-/obj/structure/shuttle_decoration/wall_plate/armor,
-/obj/structure/shuttle_decoration/wall_plate/armor{
-	dir = 1
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 10
 	},
 /turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
@@ -229,18 +255,16 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "fk" = (
-/obj/structure/marker_beacon/olive,
-/obj/structure/shuttle_decoration/wall_plate/armor,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
-/area/shuttle/personally_bought/mothership)
-"fs" = (
 /obj/effect/turf_decal/bot_white,
-/obj/machinery/light/red/dim/directional/south,
+/obj/machinery/light/cold/directional/north,
+/obj/structure/closet/firecloset/shuttle/tools,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"fn" = (
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/button/door/personal_shuttle_bay_two/directional/south,
 /obj/machinery/camera/autoname/directional/west,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/obj/structure/closet/firecloset/shuttle,
+/obj/structure/closet/emcloset,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "fP" = (
@@ -251,13 +275,27 @@
 /turf/closed/wall/mineral/nanocarbon/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "fR" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 4
-	},
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
+/obj/machinery/rnd/production/colony_lathe,
+/obj/machinery/light/cold/directional/east,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"fZ" = (
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle,
+/obj/effect/mapping_helpers/airlock/cyclelink_helper{
 	dir = 8
 	},
-/turf/closed/wall/mineral/aluminum,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"ga" = (
+/obj/structure/tank_dispenser/oxygen,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/red/dim/directional/north,
+/obj/item/radio/intercom/directional/north,
+/obj/machinery/camera/autoname/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "gd" = (
 /obj/machinery/portable_atmospherics/canister/air,
@@ -274,34 +312,24 @@
 /turf/open/floor/iron/colony/texture/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "gp" = (
-/obj/structure/window/reinforced/plasma/spawner/directional/west,
-/obj/machinery/camera/autoname/directional/east,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "gr" = (
-/obj/structure/shuttle_decoration/wall_plate/silver_foil,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/obj/structure/cable,
+/obj/machinery/power/terminal,
+/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "gs" = (
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "gw" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"gD" = (
-/obj/machinery/button/door/personal_shuttle_bay_one/directional/south,
-/obj/effect/turf_decal/box/white/corners,
-/obj/machinery/portable_atmospherics/canister/air,
-/turf/open/floor/plating/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"gO" = (
-/obj/structure/secure_safe/directional/east,
-/obj/structure/extinguisher_cabinet/directional/south,
-/obj/structure/closet/sleeping_compartment,
-/turf/open/floor/iron/colony/white,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 5
+	},
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "hc" = (
 /obj/structure/cable,
@@ -317,14 +345,25 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "he" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 8
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/structure/curtain,
+/obj/machinery/stasis,
+/obj/effect/turf_decal/bot_white,
+/obj/item/radio/intercom/directional/east,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"hj" = (
+"hB" = (
 /obj/structure/cable,
-/obj/machinery/camera/autoname/directional/east,
+/obj/item/radio/intercom/directional/north,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"hQ" = (
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle,
+/obj/effect/mapping_helpers/airlock/cyclelink_helper{
+	dir = 1
+	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/colony/nanocarbon,
@@ -336,22 +375,23 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "hV" = (
-/obj/structure/window/fulltile/salvage_shuttle,
-/obj/machinery/door/poddoor/preopen/personal_shuttle_windows,
-/obj/structure/cable,
-/obj/structure/grille,
-/turf/open/floor/plating,
+/obj/structure/table/reinforced,
+/obj/machinery/recharger,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 4
+	},
+/obj/item/mod/control/pre_equipped/advanced,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "hW" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/plating/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "hZ" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "ie" = (
 /obj/structure/table/reinforced,
@@ -360,21 +400,19 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "if" = (
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/red/dim/directional/east,
-/obj/structure/extinguisher_cabinet/directional/north,
+/obj/structure/secure_safe/directional/east,
+/obj/structure/closet/sleeping_compartment,
+/turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
+"iv" = (
+/obj/structure/table/reinforced,
 /obj/machinery/camera/autoname/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
-	},
-/obj/machinery/recharge_station,
+/obj/machinery/burner_plate,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"io" = (
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
-	dir = 4
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+"iC" = (
+/obj/structure/closet/crate/mod,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "iD" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -389,24 +427,19 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "jb" = (
-/obj/structure/window/reinforced/plasma/spawner/directional/south,
-/obj/item/storage/box/bodybags,
-/obj/item/clothing/gloves/latex/nitrile,
-/obj/item/clothing/gloves/latex/nitrile,
-/obj/item/clothing/gloves/latex/nitrile,
-/obj/item/storage/pill_bottle/painkiller,
+/obj/machinery/shower/directional/south,
+/obj/structure/curtain,
 /obj/effect/turf_decal/bot_white,
-/obj/structure/rack,
-/turf/open/floor/iron/colony/nanocarbon,
+/turf/open/floor/noslip,
 /area/shuttle/personally_bought/mothership)
 "jl" = (
-/obj/structure/railing/eva_handhold/directional/north,
-/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 1
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 4
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 8
+	},
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "jq" = (
 /obj/structure/sink/kitchen/directional/west,
@@ -426,14 +459,17 @@
 /obj/machinery/autolathe/colony_amenities,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"jF" = (
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/telecomms/allinone,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
 "jL" = (
-/obj/structure/shuttle_decoration/landing_engine/directional/north,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/item/tether_anchor{
+	anchored = 1
+	},
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "jR" = (
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
@@ -451,9 +487,11 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "ke" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/closet/firecloset/shuttle,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/marker_beacon/bronze,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 6
+	},
+/turf/closed/wall/mineral/nanocarbon/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "kl" = (
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
@@ -462,9 +500,12 @@
 /turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "kp" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/obj/machinery/exoscanner/shuttle_part/sensors_blister/directional/south,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/structure/extinguisher_cabinet/directional/south,
+/obj/item/radio/intercom/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
+	},
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "ku" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -479,20 +520,25 @@
 /turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "kA" = (
-/obj/structure/shuttle_decoration/wall_plate/gold_foil{
-	dir = 8
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 4
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/machinery/suit_storage_unit/industrial/personal_shuttle,
+/obj/machinery/button/door/personal_shuttle_bay_two/directional/east,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"kT" = (
-/obj/structure/shuttle_decoration/wall_plate/silver_foil,
-/obj/structure/shuttle_decoration/wall_plate/silver_foil{
-	dir = 8
-	},
-/turf/closed/wall/mineral/aluminum,
+"kG" = (
+/obj/structure/window/reinforced/plasma/spawner/directional/west,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"kM" = (
+/obj/machinery/atmospherics/components/unary/portables_connector/visible/layer2,
+/obj/machinery/portable_atmospherics/canister,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"kY" = (
+/obj/structure/window/reinforced/plasma/spawner/directional/west,
+/obj/machinery/camera/autoname/directional/east,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "lk" = (
 /obj/structure/cable,
@@ -503,9 +549,10 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "lq" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/plating/nanocarbon,
+/obj/structure/cable,
+/obj/machinery/power/smes/ship,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "lu" = (
 /obj/structure/railing/eva_handhold/directional/south,
@@ -513,46 +560,48 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "lH" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/meter/layer4,
-/obj/structure/extinguisher_cabinet/directional/east,
-/turf/open/floor/plating/nanocarbon,
+/obj/structure/shuttle_decoration/wall_plate/gold_foil{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "lJ" = (
 /obj/effect/turf_decal/box/white/corners,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"lX" = (
-/obj/structure/cable,
-/obj/effect/mapping_helpers/airalarm/all_access,
-/obj/machinery/airalarm/directional/east,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
 "mm" = (
-/obj/structure/shuttle_decoration/radiator/directional/south,
-/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+/obj/structure/shuttle_decoration/wall_plate/armor,
+/obj/structure/shuttle_decoration/wall_plate/armor{
 	dir = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "ms" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/camera/autoname/directional/west,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 4
+	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
+"mK" = (
+/obj/structure/marker_beacon/burgundy,
+/obj/structure/shuttle_decoration/headlight/directional/north,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
 "mO" = (
-/obj/machinery/camera/autoname/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 1
-	},
-/obj/machinery/recharge_station,
-/obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/white,
+/obj/structure/shuttle_decoration/landing_engine/directional/south,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"mR" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "nm" = (
 /obj/effect/turf_decal/bot_white,
@@ -561,20 +610,16 @@
 /obj/machinery/sleeper,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"nE" = (
-/obj/structure/window/fulltile/salvage_shuttle,
-/obj/structure/cable,
-/obj/structure/grille,
-/turf/open/floor/plating,
-/area/shuttle/personally_bought/mothership)
-"nG" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
 "nH" = (
 /obj/structure/railing/eva_handhold/directional/north,
 /obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
 	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"nJ" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 4
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
@@ -589,14 +634,6 @@
 	dir = 1
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"nW" = (
-/obj/machinery/iv_drip/saline,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/digital_clock/directional/east,
-/obj/machinery/camera/autoname/directional/east,
-/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "nY" = (
 /obj/machinery/ore_silo,
@@ -613,24 +650,37 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "of" = (
-/turf/closed/wall/mineral/aluminum,
+/obj/machinery/computer/operating{
+	dir = 8
+	},
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/newscaster/directional/east,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "oq" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
+/obj/machinery/chem_dispenser/spice_machine,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "ou" = (
-/obj/machinery/rnd/production/colony_lathe,
-/obj/machinery/light/cold/directional/east,
-/obj/effect/turf_decal/bot_white,
+/obj/structure/table/reinforced,
+/obj/item/cutting_board/modern,
+/obj/item/knife/lizard_kitchen,
+/obj/item/kitchen/rollingpin/press,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"oz" = (
-/obj/structure/window/reinforced/plasma/spawner/directional/west,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+"oF" = (
+/obj/machinery/iv_drip/saline,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/digital_clock/directional/east,
+/obj/machinery/camera/autoname/directional/east,
 /turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"oO" = (
+/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+	dir = 8
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "oQ" = (
 /obj/structure/closet/crate/hydroponics,
@@ -652,26 +702,11 @@
 /obj/item/seeds/carrot/parsnip,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"oU" = (
-/obj/structure/railing/eva_handhold/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/gold_foil,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 1
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"oV" = (
-/obj/machinery/computer/rdconsole{
+"oT" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
 	dir = 8
 	},
-/obj/item/radio/intercom/directional/north,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"pk" = (
-/obj/structure/table/reinforced,
-/obj/machinery/camera/autoname/directional/east,
-/obj/machinery/burner_plate,
-/turf/open/floor/iron/colony/nanocarbon,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "pq" = (
 /obj/machinery/button/door/personal_shuttle_bay_one/directional/south,
@@ -698,40 +733,21 @@
 /obj/machinery/ntnet_relay,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"pK" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/machinery/door/airlock/mining,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"pR" = (
-/obj/effect/turf_decal/bot_white,
-/obj/effect/spawner/random/structure/tank_holder,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"qb" = (
-/obj/structure/shuttle_decoration/radiator/directional/north,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
-/area/shuttle/personally_bought/mothership)
 "qc" = (
-/obj/structure/table/reinforced,
-/obj/item/cutting_board/modern,
-/obj/item/knife/lizard_kitchen,
-/obj/item/kitchen/rollingpin/press,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/texture/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "qd" = (
-/obj/machinery/porta_turret/centcom_shuttle/weak{
-	dir = 4
-	},
-/obj/structure/shuttle_decoration/headlight/directional/east,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron/colony/texture/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "qf" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 4
-	},
-/turf/closed/wall/mineral/aluminum,
+/obj/effect/turf_decal/bot_white,
+/obj/structure/closet/emcloset,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "qh" = (
 /obj/machinery/computer/rdservercontrol{
@@ -763,76 +779,61 @@
 /obj/item/flatpacked_machine,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"qw" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 8
-	},
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 8
-	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"qx" = (
-/obj/structure/marker_beacon/burgundy,
-/obj/structure/shuttle_decoration/wall_plate/armor{
-	dir = 1
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
-/area/shuttle/personally_bought/mothership)
 "qy" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 1
 	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"qB" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+"qA" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/meter/layer4,
+/obj/structure/extinguisher_cabinet/directional/east,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"qE" = (
-/obj/structure/shuttle_decoration/wall_plate/armor,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+"qB" = (
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
-"qJ" = (
-/obj/structure/shuttle_decoration/headlight/directional/north,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"qK" = (
-/obj/structure/marker_beacon/olive,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 6
-	},
-/turf/closed/wall/mineral/nanocarbon/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"qQ" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
+"qO" = (
+/obj/structure/chair/comfy/shuttle{
 	dir = 8
 	},
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 4
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
 	},
-/turf/closed/wall/mineral/aluminum,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"qQ" = (
+/obj/structure/shuttle_decoration/headlight/directional/south,
+/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "rl" = (
-/obj/effect/turf_decal/bot_red,
-/obj/machinery/holopad,
+/obj/machinery/vending/wallmed/directional/east,
+/obj/effect/turf_decal/bot_white,
+/obj/item/storage/backpack/duffelbag/deforest_surgical/stocked,
+/obj/item/storage/backpack/duffelbag/deforest_medkit/stocked,
+/obj/item/mod/control/pre_equipped/rescue,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "rp" = (
-/obj/structure/secure_safe/directional/east,
-/obj/structure/closet/sleeping_compartment,
-/turf/open/floor/iron/colony/white,
+/obj/effect/turf_decal/bot_white,
+/obj/item/radio/intercom/directional/north,
+/obj/machinery/light/red/dim/directional/north,
+/obj/machinery/camera/autoname/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
+/obj/machinery/recharge_station,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "rt" = (
-/obj/structure/marker_beacon/olive,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 10
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/primary_colour,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "rA" = (
 /obj/structure/table/reinforced,
@@ -841,35 +842,31 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "rH" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 4
-	},
+/obj/machinery/rnd/production/colony_lathe,
 /obj/effect/turf_decal/bot_white,
-/obj/machinery/camera/autoname/directional/west,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 4
-	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"rN" = (
-/obj/structure/window/reinforced/plasma/spawner/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "rR" = (
-/obj/structure/marker_beacon/burgundy,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 9
-	},
-/turf/closed/wall/mineral/nanocarbon/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"sQ" = (
 /obj/effect/turf_decal/bot_white,
 /obj/machinery/light/red/dim/directional/south,
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
 	},
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"rS" = (
+/obj/structure/marker_beacon/burgundy,
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/personally_bought/mothership)
+"tn" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "tp" = (
@@ -879,22 +876,47 @@
 /turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "tq" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 8
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
-	dir = 4
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/cable,
+/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "tt" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 8
+	},
 /obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "tv" = (
+/obj/effect/turf_decal/box/white/corners{
+	dir = 4
+	},
+/obj/structure/closet/crate/secure/radiation,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/engineering,
+/obj/item/mod/control/pre_equipped/atmospheric,
+/obj/item/mod/control/pre_equipped/atmospheric,
+/obj/item/mod/control/pre_equipped/atmospheric,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"ty" = (
+/obj/structure/cable,
+/obj/machinery/power/smes/ship,
 /obj/effect/turf_decal/bot_white,
-/obj/structure/closet/emcloset,
+/obj/machinery/light_switch/directional/north,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "tz" = (
@@ -906,21 +928,11 @@
 	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"tH" = (
-/obj/effect/turf_decal/stripes/white/line{
-	dir = 1
-	},
-/turf/open/floor/plating/nanocarbon/exterior/black,
-/area/shuttle/personally_bought/mothership)
 "tL" = (
+/obj/structure/closet/crate/freezer/blood,
+/obj/machinery/iv_drip,
 /obj/effect/turf_decal/bot_white,
-/obj/machinery/light/red/dim/directional/east,
-/obj/structure/extinguisher_cabinet/directional/south,
-/obj/machinery/camera/autoname/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
-	},
-/obj/machinery/recharge_station,
+/obj/machinery/button/door/personal_shuttle_windows/directional/south,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "tV" = (
@@ -929,48 +941,7 @@
 	},
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"tY" = (
-/obj/effect/turf_decal/box/white/corners,
-/obj/structure/closet/crate/secure/radiation,
-/obj/item/mod/control/pre_equipped/medical,
-/obj/item/mod/control/pre_equipped/medical,
-/obj/item/mod/control/pre_equipped/medical,
-/obj/item/mod/control/pre_equipped/medical,
-/obj/item/mod/control/pre_equipped/medical,
-/obj/item/mod/control/pre_equipped/medical,
-/obj/item/mod/control/pre_equipped/mining,
-/obj/item/mod/control/pre_equipped/mining,
-/obj/item/mod/control/pre_equipped/mining,
-/obj/item/mod/control/pre_equipped/mining,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/turf/open/floor/plating/nanocarbon,
-/area/shuttle/personally_bought/mothership)
 "ub" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"un" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"uw" = (
-/obj/structure/window/fulltile/salvage_shuttle,
-/obj/structure/cable,
-/obj/machinery/door/poddoor/preopen/personal_shuttle_windows,
-/obj/structure/grille,
-/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
-/turf/open/floor/plating,
-/area/shuttle/personally_bought/mothership)
-"uz" = (
 /obj/machinery/suit_storage_unit/industrial/personal_shuttle,
 /obj/effect/turf_decal/bot_white,
 /obj/machinery/light/red/dim/directional/south,
@@ -979,6 +950,19 @@
 	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
+"uw" = (
+/obj/structure/marker_beacon/burgundy,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 5
+	},
+/turf/closed/wall/mineral/nanocarbon/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"uz" = (
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 1
+	},
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/personally_bought/mothership)
 "uQ" = (
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
 /obj/machinery/computer/cargo,
@@ -986,25 +970,33 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "uU" = (
-/obj/structure/cable,
-/obj/machinery/power/smes/ship,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light_switch/directional/north,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"uX" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/texture/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"uZ" = (
-/obj/structure/cable,
+/obj/item/tether_anchor{
+	anchored = 1
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
 	dir = 1
 	},
-/obj/structure/shuttle_decoration/wall_plate/silver_foil,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"uX" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 4
+	},
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"uZ" = (
+/obj/machinery/camera/autoname/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 1
+	},
+/obj/machinery/recharge_station,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "vb" = (
 /obj/structure/chair/comfy/shuttle{
@@ -1020,7 +1012,7 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "vs" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
@@ -1041,37 +1033,35 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "vJ" = (
-/obj/structure/shuttle_decoration/landing_engine/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/gold_foil,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/structure/marker_beacon/burgundy,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 9
+	},
+/turf/closed/wall/mineral/nanocarbon/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "vL" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"vW" = (
-/obj/item/tether_anchor{
-	anchored = 1
+"vX" = (
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle,
+/obj/effect/mapping_helpers/airlock/cyclelink_helper,
+/obj/docking_port/mobile/personally_bought{
+	dir = 2;
+	port_direction = 8
 	},
-/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 1
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "wb" = (
 /obj/effect/turf_decal/bot_white,
 /obj/machinery/autolathe,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"wc" = (
-/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+"wp" = (
+/obj/structure/shuttle_decoration/wall_plate/gold_foil{
 	dir = 1
-	},
-/obj/structure/shuttle_decoration/wall_plate/silver_foil{
-	dir = 8
 	},
 /turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
@@ -1081,6 +1071,11 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"wB" = (
+/obj/structure/marker_beacon/olive,
+/obj/structure/shuttle_decoration/wall_plate/armor,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "wN" = (
 /obj/effect/turf_decal/stripes/red/corner{
@@ -1098,13 +1093,15 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "wS" = (
-/obj/machinery/power/shuttle_engine/heater/salvage{
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/red/dim/directional/east,
+/obj/structure/extinguisher_cabinet/directional/south,
+/obj/machinery/camera/autoname/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
 	},
-/obj/structure/engine_covers/heater_cover{
-	dir = 4
-	},
-/turf/open/floor/plating/nanocarbon,
+/obj/machinery/recharge_station,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "wT" = (
 /obj/structure/closet/crate/cargo,
@@ -1119,11 +1116,12 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "wY" = (
-/obj/item/radio/intercom/directional/north,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
-/obj/machinery/recharge_station,
-/obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/white,
+/obj/item/storage/belt/utility/full,
+/obj/item/borg_restart_board,
+/obj/item/borg_restart_board,
+/obj/machinery/button/door/personal_shuttle_windows/directional/south,
+/obj/structure/rack,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "xo" = (
 /obj/structure/table/reinforced,
@@ -1131,11 +1129,11 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "xC" = (
-/obj/machinery/modular_computer/preset/civilian{
-	dir = 4
+/obj/machinery/computer/crew{
+	dir = 8
 	},
-/obj/machinery/light/cold/directional/west,
-/obj/machinery/camera/autoname/directional/west,
+/obj/effect/turf_decal/bot_white,
+/obj/structure/extinguisher_cabinet/directional/south,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "xH" = (
@@ -1143,6 +1141,11 @@
 	dir = 8
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"xM" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "xP" = (
 /obj/structure/window/reinforced/plasma/spawner/directional/east,
@@ -1152,20 +1155,17 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "xT" = (
-/obj/machinery/suit_storage_unit/industrial/personal_shuttle,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/red/dim/directional/north,
-/obj/item/radio/intercom/directional/north,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/marker_beacon/olive,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 6
+	},
+/turf/closed/wall/mineral/nanocarbon/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "xY" = (
-/obj/item/storage/belt/utility/full,
-/obj/item/borg_restart_board,
-/obj/item/borg_restart_board,
-/obj/machinery/button/door/personal_shuttle_windows/directional/south,
-/obj/structure/rack,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/lattice/catwalk,
+/obj/structure/railing/eva_handhold/directional/north,
+/obj/machinery/exoscanner,
+/turf/open/floor/plating/nanocarbon/exterior/black,
 /area/shuttle/personally_bought/mothership)
 "yb" = (
 /obj/effect/turf_decal/bot_white,
@@ -1206,11 +1206,11 @@
 /turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "zw" = (
-/obj/structure/cable,
-/obj/item/radio/intercom/directional/north,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/railing/eva_handhold/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "zG" = (
 /obj/item/storage/toolbox/emergency,
@@ -1220,12 +1220,26 @@
 /obj/machinery/camera/autoname/directional/west,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
+"zS" = (
+/obj/structure/shuttle_decoration/radiator/directional/north,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/personally_bought/mothership)
 "zT" = (
 /obj/structure/shuttle_decoration/wall_plate/silver_foil,
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
 	dir = 4
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/personally_bought/mothership)
+"zW" = (
+/obj/structure/railing/eva_handhold/directional/north,
+/obj/item/tether_anchor{
+	anchored = 1
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "Ad" = (
 /obj/structure/chair/comfy/shuttle,
@@ -1235,16 +1249,13 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "An" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/cable,
-/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Ar" = (
-/obj/machinery/vending/deforest_medvend,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 4
+	},
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "Aw" = (
 /obj/structure/cable,
@@ -1254,23 +1265,18 @@
 /obj/machinery/power/micro_reactor,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"AU" = (
-/obj/structure/secure_safe/directional/west,
-/obj/machinery/newscaster/directional/south,
-/obj/structure/closet/sleeping_compartment,
-/turf/open/floor/iron/colony/white,
+"Bb" = (
+/obj/structure/railing/eva_handhold/directional/north,
+/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
-"Bh" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/delivery/white,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Bq" = (
-/obj/machinery/light/cold/directional/east,
-/turf/open/floor/iron/colony/white,
+"Bf" = (
+/obj/structure/shuttle_decoration/wall_plate/silver_foil,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "By" = (
 /obj/effect/turf_decal/stripes/red/corner{
@@ -1282,11 +1288,13 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "BB" = (
-/obj/effect/turf_decal/box/white/corners{
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
 	dir = 4
 	},
-/obj/machinery/portable_atmospherics/canister/air,
-/turf/open/floor/plating/nanocarbon,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "BD" = (
 /obj/machinery/porta_turret/centcom_shuttle/weak{
@@ -1294,33 +1302,33 @@
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
-"BE" = (
+"BI" = (
+/obj/machinery/rnd/production/colony_lathe,
+/obj/structure/extinguisher_cabinet/directional/west,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"BU" = (
+/obj/structure/cable,
+/obj/machinery/camera/autoname/directional/east,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"BX" = (
+/obj/structure/cable,
+/obj/machinery/camera/autoname/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
+/turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
+"Cf" = (
 /obj/structure/chair/comfy/shuttle{
 	dir = 8
 	},
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/white,
-/area/shuttle/personally_bought/mothership)
-"BI" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 10
-	},
-/turf/closed/wall/mineral/aluminum,
-/area/shuttle/personally_bought/mothership)
-"BX" = (
-/obj/machinery/rnd/server/master,
 /obj/effect/turf_decal/bot_white,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 8
+	},
 /turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Ci" = (
-/obj/structure/cable,
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/computer/cryopod/directional/east,
-/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Cj" = (
 /obj/structure/secure_safe/directional/west,
@@ -1329,6 +1337,15 @@
 	},
 /obj/structure/closet/sleeping_compartment,
 /turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
+"Cl" = (
+/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+	dir = 1
+	},
+/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+	dir = 8
+	},
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "Cm" = (
 /obj/machinery/computer/operating{
@@ -1342,25 +1359,20 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "CB" = (
-/obj/item/tether_anchor{
-	anchored = 1
-	},
 /obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 8
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
 	dir = 4
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/personally_bought/mothership)
+"CE" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "CH" = (
-/obj/structure/toilet{
-	dir = 1
-	},
-/obj/structure/curtain,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/newscaster/directional/south,
-/turf/open/floor/noslip,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "CI" = (
 /obj/structure/railing/eva_handhold/directional/south,
@@ -1370,40 +1382,46 @@
 /obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
-"CT" = (
-/obj/machinery/shower/directional/south,
+"CN" = (
 /obj/structure/curtain,
+/obj/machinery/stasis,
 /obj/effect/turf_decal/bot_white,
-/turf/open/floor/noslip,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"CT" = (
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "CU" = (
-/obj/item/tether_anchor{
-	anchored = 1
+/obj/structure/secure_safe/directional/west,
+/obj/machinery/newscaster/directional/south,
+/obj/structure/closet/sleeping_compartment,
+/turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
+"Df" = (
+/obj/structure/cable,
+/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+	dir = 1
 	},
-/obj/structure/shuttle_decoration/wall_plate/gold_foil{
-	dir = 8
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 4
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/structure/shuttle_decoration/wall_plate/silver_foil,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "Dl" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper{
-	dir = 8
-	},
+/obj/machinery/autolathe,
+/obj/effect/turf_decal/bot_white,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Dt" = (
-/obj/effect/turf_decal/delivery,
-/obj/machinery/door/poddoor/preopen/personal_bay_one,
-/obj/machinery/atmos_shield_gen/active{
-	dir = 4;
-	max_range = 7
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 9
 	},
-/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/personally_bought/mothership)
+"Du" = (
+/obj/structure/cable,
+/obj/effect/mapping_helpers/airalarm/all_access,
+/obj/machinery/airalarm/directional/east,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "DC" = (
@@ -1446,8 +1464,9 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "DZ" = (
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/structure/railing/eva_handhold/directional/south,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "Ea" = (
 /obj/effect/turf_decal/stripes/red/line{
@@ -1456,31 +1475,47 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ee" = (
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 4
+/obj/machinery/button/door/personal_shuttle_bay_one/directional/south,
+/obj/machinery/light/cold/directional/south,
+/obj/structure/chair/comfy/shuttle{
+	dir = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"EP" = (
-/obj/structure/shuttle_decoration/landing_engine/directional/south,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+"Eo" = (
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/telecomms/allinone,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Fv" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 8
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 4
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"FF" = (
+"ED" = (
+/obj/structure/cable,
 /obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper,
+/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"EG" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/biogenerator/organic_printer{
+	biomass = 5000
+	},
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"EP" = (
+/obj/item/radio/intercom/directional/east,
+/obj/machinery/camera/autoname/directional/east,
+/obj/structure/closet/emcloset,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Fv" = (
+/obj/machinery/light/cold/directional/west,
+/obj/structure/extinguisher_cabinet/directional/west,
+/obj/machinery/camera/autoname/directional/west,
+/turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "FH" = (
 /obj/structure/railing/eva_handhold/directional/south,
@@ -1488,11 +1523,8 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "FS" = (
-/obj/structure/cable,
+/obj/machinery/recharge_station,
 /obj/effect/turf_decal/bot_white,
-/obj/machinery/biogenerator/organic_printer{
-	biomass = 5000
-	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "FV" = (
@@ -1503,10 +1535,11 @@
 /turf/open/floor/iron/freezer,
 /area/shuttle/personally_bought/mothership)
 "FX" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 1
+/obj/machinery/computer/rdconsole{
+	dir = 8
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/item/radio/intercom/directional/north,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "FY" = (
 /obj/structure/chair/comfy/shuttle,
@@ -1514,38 +1547,48 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Gj" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper{
-	dir = 1
+/obj/effect/turf_decal/bot_white,
+/obj/structure/tank_dispenser,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
 	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Gq" = (
-/obj/effect/turf_decal/delivery,
-/obj/machinery/door/poddoor/preopen/personal_bay_one,
-/obj/machinery/atmos_shield_gen/active{
-	dir = 8;
-	max_range = 7
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 8
 	},
-/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"Gt" = (
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/camera/autoname/directional/east,
+/obj/structure/closet/crate/medical,
+/obj/item/circuitboard/machine/techfab/department/medical,
+/obj/item/storage/backpack/duffelbag/deforest_surgical/stocked,
+/obj/item/storage/backpack/duffelbag/deforest_medkit/stocked,
+/obj/item/defibrillator/compact/loaded,
+/obj/item/storage/medkit/robotic_repair/preemo/stocked,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Gw" = (
-/obj/structure/railing/eva_handhold/directional/north,
 /obj/item/tether_anchor{
 	anchored = 1
 	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
+/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
 	dir = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "GI" = (
-/obj/structure/closet/crate/freezer/blood,
-/obj/machinery/iv_drip,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/newscaster/directional/east,
+/obj/machinery/mecha_part_fabricator{
+	dir = 4
+	},
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "GL" = (
@@ -1607,73 +1650,20 @@
 /obj/effect/turf_decal/bot_white,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"HR" = (
-/obj/machinery/porta_turret/centcom_shuttle/weak{
-	dir = 10
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
-/area/shuttle/personally_bought/mothership)
-"HS" = (
-/obj/structure/closet/crate/mod,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
 "HT" = (
-/obj/effect/turf_decal/bot_white,
-/obj/item/radio/intercom/directional/north,
-/obj/machinery/light/red/dim/directional/north,
-/obj/machinery/camera/autoname/directional/north,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
-/obj/machinery/recharge_station,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 6
+	},
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "HV" = (
-/obj/machinery/vending/wallmed/directional/east,
-/obj/effect/turf_decal/bot_white,
-/obj/item/storage/backpack/duffelbag/deforest_surgical/stocked,
-/obj/item/storage/backpack/duffelbag/deforest_medkit/stocked,
-/obj/item/mod/control/pre_equipped/rescue,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"HX" = (
-/obj/machinery/suit_storage_unit/industrial/personal_shuttle,
-/obj/machinery/button/door/personal_shuttle_bay_two/directional/east,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Ib" = (
-/obj/effect/turf_decal/box/white/corners{
-	dir = 4
-	},
-/obj/structure/closet/crate/secure/radiation,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/engineering,
-/obj/item/mod/control/pre_equipped/atmospheric,
-/obj/item/mod/control/pre_equipped/atmospheric,
-/obj/item/mod/control/pre_equipped/atmospheric,
-/turf/open/floor/plating/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Ie" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 4
-	},
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 4
-	},
+/obj/machinery/rnd/production/circuit_imprinter/department/science,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ix" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 9
-	},
-/turf/closed/wall/mineral/aluminum,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "Iy" = (
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
@@ -1684,12 +1674,47 @@
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
+"II" = (
+/obj/effect/turf_decal/box/white/corners,
+/obj/structure/closet/crate/secure/radiation,
+/obj/item/mod/control/pre_equipped/medical,
+/obj/item/mod/control/pre_equipped/medical,
+/obj/item/mod/control/pre_equipped/medical,
+/obj/item/mod/control/pre_equipped/medical,
+/obj/item/mod/control/pre_equipped/medical,
+/obj/item/mod/control/pre_equipped/medical,
+/obj/item/mod/control/pre_equipped/mining,
+/obj/item/mod/control/pre_equipped/mining,
+/obj/item/mod/control/pre_equipped/mining,
+/obj/item/mod/control/pre_equipped/mining,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/obj/item/mod/control/pre_equipped/standard,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/personally_bought/mothership)
 "IS" = (
 /obj/structure/extinguisher_cabinet/directional/north,
 /obj/structure/chair/comfy/shuttle,
 /obj/structure/cable,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"IW" = (
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
+"IZ" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/delivery/white,
+/obj/machinery/door/airlock/medical,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Jc" = (
@@ -1707,21 +1732,25 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ji" = (
-/obj/structure/railing/eva_handhold/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 1
-	},
-/obj/structure/shuttle_decoration/wall_plate/silver_foil,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/machinery/door/poddoor/preopen/personal_shuttle_windows,
+/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+/turf/open/floor/plating,
 /area/shuttle/personally_bought/mothership)
 "Jm" = (
-/obj/structure/marker_beacon/burgundy,
-/obj/structure/shuttle_decoration/headlight/directional/north,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/machinery/rnd/server/master,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Jn" = (
 /obj/machinery/light/blacklight/directional/west,
 /turf/open/floor/iron/colony/texture/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Jp" = (
+/obj/structure/marker_beacon/bronze,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 5
+	},
+/turf/closed/wall/mineral/nanocarbon/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "Js" = (
 /obj/structure/cable,
@@ -1730,12 +1759,17 @@
 /obj/structure/closet/firecloset/shuttle/tools,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"JM" = (
-/obj/structure/marker_beacon/olive,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/secondary_colour{
-	dir = 6
+"JH" = (
+/obj/effect/spawner/structure/electrified_grille,
+/obj/structure/window/fulltile/salvage_shuttle,
+/turf/open/floor/plating,
+/area/shuttle/personally_bought/mothership)
+"JW" = (
+/obj/structure/shuttle_decoration/wall_plate/silver_foil,
+/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+	dir = 8
 	},
-/turf/closed/wall/mineral/nanocarbon/secondary_colour,
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "JX" = (
 /obj/effect/turf_decal/stripes/red/corner,
@@ -1743,25 +1777,6 @@
 	dir = 8
 	},
 /turf/open/floor/plating/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Ke" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 8
-	},
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/camera/autoname/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
-	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Kl" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 1
-	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "Kp" = (
 /obj/structure/window/fulltile/salvage_shuttle,
@@ -1776,32 +1791,68 @@
 /obj/structure/reagent_dispensers/watertank,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"KS" = (
-/obj/machinery/porta_turret/centcom_shuttle/weak{
-	dir = 6
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"KY" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/delivery/white,
-/obj/machinery/door/airlock/research,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Lc" = (
-/obj/structure/marker_beacon/burgundy,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 5
-	},
-/turf/closed/wall/mineral/nanocarbon/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"Lu" = (
-/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+"Kw" = (
+/obj/machinery/computer/exoscanner_control{
 	dir = 8
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/camera/autoname/directional/east,
+/obj/effect/mapping_helpers/apc/unlocked,
+/obj/effect/mapping_helpers/apc/cell_10k,
+/obj/machinery/power/apc/auto_name/directional/east,
+/obj/structure/cable,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 8
+	},
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Kx" = (
+/obj/machinery/vending/deforest_medvend,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"KS" = (
+/obj/structure/window/reinforced/plasma/spawner/directional/south,
+/obj/item/storage/box/bodybags,
+/obj/item/clothing/gloves/latex/nitrile,
+/obj/item/clothing/gloves/latex/nitrile,
+/obj/item/clothing/gloves/latex/nitrile,
+/obj/item/storage/pill_bottle/painkiller,
+/obj/effect/turf_decal/bot_white,
+/obj/structure/rack,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"KY" = (
+/obj/machinery/power/shuttle_engine/propulsion/salvage{
+	dir = 8
+	},
+/obj/structure/engine_covers/thruster_nozzle{
+	dir = 8
+	},
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"KZ" = (
+/obj/machinery/button/door/personal_shuttle_bay_one/directional/south,
+/obj/effect/turf_decal/box/white/corners,
+/obj/machinery/portable_atmospherics/canister/air,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Lc" = (
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/red/dim/directional/south,
+/obj/machinery/camera/autoname/directional/west,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 1
+	},
+/obj/structure/closet/firecloset/shuttle,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Ld" = (
+/obj/machinery/suit_storage_unit/industrial/personal_shuttle,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/red/dim/directional/north,
+/obj/item/radio/intercom/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "LC" = (
 /obj/structure/toilet{
@@ -1814,18 +1865,24 @@
 /area/shuttle/personally_bought/mothership)
 "LH" = (
 /obj/structure/cable,
-/obj/effect/turf_decal/delivery/white,
-/obj/machinery/door/airlock/medical,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/texture/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"LS" = (
-/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+"LL" = (
+/obj/structure/railing/eva_handhold/directional/north,
 /obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
 	dir = 1
 	},
+/obj/structure/shuttle_decoration/wall_plate/silver_foil,
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/area/shuttle/personally_bought/mothership)
+"LR" = (
+/obj/structure/marker_beacon/olive,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/secondary_colour{
+	dir = 6
+	},
+/turf/closed/wall/mineral/nanocarbon/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "LT" = (
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
@@ -1834,14 +1891,16 @@
 /obj/structure/shuttle_decoration/wall_plate/silver_foil,
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
-"Mb" = (
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/camera/autoname/directional/north,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 4
-	},
-/obj/structure/closet/firecloset/full,
+"Ma" = (
+/obj/effect/turf_decal/bot_red,
+/obj/machinery/holopad,
 /turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Mb" = (
+/obj/machinery/door/poddoor/preopen/personal_shuttle_windows,
+/obj/effect/spawner/structure/electrified_grille,
+/obj/structure/window/fulltile/salvage_shuttle,
+/turf/open/floor/plating,
 /area/shuttle/personally_bought/mothership)
 "Ml" = (
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
@@ -1857,10 +1916,11 @@
 /turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "Mq" = (
-/obj/item/radio/intercom/directional/east,
-/obj/machinery/camera/autoname/directional/east,
-/obj/structure/closet/emcloset,
-/obj/effect/turf_decal/bot_white,
+/obj/machinery/modular_computer/preset/civilian{
+	dir = 4
+	},
+/obj/machinery/light/cold/directional/west,
+/obj/machinery/camera/autoname/directional/west,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Mt" = (
@@ -1878,15 +1938,20 @@
 /obj/machinery/chem_dispenser/big_drink_machine,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"MB" = (
-/obj/machinery/rnd/production/colony_lathe,
-/obj/structure/extinguisher_cabinet/directional/west,
+"MH" = (
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/camera/autoname/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/obj/structure/closet/firecloset/full,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "MI" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/iron/colony/texture/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/item/radio/intercom/directional/east,
+/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "MU" = (
 /obj/machinery/modular_computer/preset/engineering{
@@ -1895,6 +1960,14 @@
 /obj/structure/secure_safe/directional/west,
 /obj/machinery/light/cold/directional/west,
 /obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"MW" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/delivery/white,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "MZ" = (
@@ -1932,41 +2005,24 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Nr" = (
-/obj/structure/cable,
-/obj/machinery/power/terminal,
-/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Nv" = (
-/obj/item/tether_anchor{
-	anchored = 1
+/obj/machinery/porta_turret/centcom_shuttle/weak{
+	dir = 10
 	},
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour,
-/obj/structure/shuttle_decoration/wall_plate/silver_foil{
-	dir = 1
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "Nw" = (
-/obj/machinery/button/door/personal_shuttle_bay_one/directional/south,
-/obj/machinery/light/cold/directional/south,
-/obj/structure/chair/comfy/shuttle{
-	dir = 1
-	},
 /obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Nx" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/spawner/random/structure/tank_holder,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Nz" = (
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/structure/shuttle_decoration/headlight/directional/north,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "NA" = (
 /obj/structure/cable,
@@ -1982,12 +2038,9 @@
 /obj/machinery/portable_atmospherics/canister/air,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"NO" = (
-/obj/structure/chair/comfy/shuttle{
-	dir = 8
-	},
-/obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/nanocarbon,
+"NS" = (
+/obj/structure/shuttle_decoration/landing_engine/directional/north,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "Oa" = (
 /obj/machinery/power/smes/battery_pack/large/precharged,
@@ -1996,10 +2049,13 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Oq" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 5
+/obj/structure/toilet{
+	dir = 1
 	},
-/turf/closed/wall/mineral/aluminum,
+/obj/structure/curtain,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/newscaster/directional/south,
+/turf/open/floor/noslip,
 /area/shuttle/personally_bought/mothership)
 "Ot" = (
 /turf/open/floor/iron/colony/white,
@@ -2010,24 +2066,21 @@
 /turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
 "OA" = (
-/obj/structure/railing/eva_handhold/directional/south,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/effect/turf_decal/delivery,
+/obj/machinery/door/poddoor/preopen/personal_bay_one,
+/obj/machinery/atmos_shield_gen/active{
+	dir = 8;
+	max_range = 7
+	},
+/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "OB" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
+/obj/structure/marker_beacon/burgundy,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/secondary_colour{
+	dir = 5
 	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/turf_decal/siding/thinplating_new/dark{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/thinplating_new/dark{
-	dir = 8
-	},
-/turf/open/floor/plating/nanocarbon/exterior/black,
+/turf/closed/wall/mineral/nanocarbon/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "OO" = (
 /obj/item/surgery_tray/full/deployed,
@@ -2041,62 +2094,57 @@
 /turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Pa" = (
-/obj/structure/window/fulltile/salvage_shuttle,
-/obj/structure/cable,
-/obj/machinery/door/poddoor/preopen/personal_shuttle_windows,
-/obj/structure/grille,
-/turf/open/floor/plating,
-/area/shuttle/personally_bought/mothership)
-"Pb" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle,
+/obj/effect/mapping_helpers/airlock/cyclelink_helper{
 	dir = 1
 	},
-/turf/open/floor/plating/nanocarbon,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Pi" = (
-/obj/structure/cable,
-/obj/machinery/camera/autoname/directional/north,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
-/turf/open/floor/iron/colony/white,
+"Pe" = (
+/obj/machinery/modular_computer/preset/research{
+	dir = 8
+	},
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/airalarm/directional/east,
+/obj/effect/mapping_helpers/airalarm/all_access,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Pt" = (
-/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
-	dir = 1
+/obj/item/tether_anchor{
+	anchored = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/structure/shuttle_decoration/wall_plate/gold_foil{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "PE" = (
 /obj/effect/turf_decal/stripes/white/line,
 /turf/open/floor/plating/nanocarbon/exterior/black,
 /area/shuttle/personally_bought/mothership)
+"PI" = (
+/obj/item/radio/intercom/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+/obj/machinery/recharge_station,
+/obj/effect/turf_decal/bot_white,
+/turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
 "PP" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic{
-	dir = 6
-	},
-/turf/closed/wall/mineral/aluminum,
-/area/shuttle/personally_bought/mothership)
-"Qf" = (
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/camera/autoname/directional/east,
-/obj/structure/closet/crate/medical,
-/obj/item/circuitboard/machine/techfab/department/medical,
-/obj/item/storage/backpack/duffelbag/deforest_surgical/stocked,
-/obj/item/storage/backpack/duffelbag/deforest_medkit/stocked,
-/obj/item/defibrillator/compact/loaded,
-/obj/item/storage/medkit/robotic_repair/preemo/stocked,
-/turf/open/floor/plating/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Qi" = (
-/obj/structure/extinguisher_cabinet/directional/south,
-/obj/item/radio/intercom/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/turf/open/floor/plating/nanocarbon,
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle,
+/obj/effect/mapping_helpers/airlock/cyclelink_helper,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Qk" = (
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 1
+	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "Qn" = (
@@ -2106,10 +2154,14 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Qr" = (
-/obj/machinery/atmospherics/components/unary/portables_connector/visible/layer2,
-/obj/machinery/portable_atmospherics/canister,
-/obj/effect/turf_decal/bot_white,
-/turf/open/floor/plating/nanocarbon,
+/obj/effect/turf_decal/delivery,
+/obj/machinery/door/poddoor/preopen/personal_bay_one,
+/obj/machinery/atmos_shield_gen/active{
+	dir = 4;
+	max_range = 7
+	},
+/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Qs" = (
 /obj/effect/turf_decal/stripes/red/line{
@@ -2125,58 +2177,52 @@
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "QG" = (
-/obj/structure/marker_beacon/bronze,
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 8
+	},
+/turf/open/floor/plating/nanocarbon/exterior/black,
+/area/shuttle/personally_bought/mothership)
+"QL" = (
+/obj/machinery/light/cold/directional/east,
+/turf/open/floor/iron/colony/white,
+/area/shuttle/personally_bought/mothership)
+"Rc" = (
+/obj/structure/window/reinforced/plasma/spawner/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
+/turf/open/floor/iron/colony/nanocarbon,
+/area/shuttle/personally_bought/mothership)
+"Re" = (
+/obj/structure/marker_beacon/burgundy,
 /obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
 	dir = 5
 	},
-/turf/closed/wall/mineral/nanocarbon/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"QZ" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/item/radio/intercom/directional/east,
-/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Re" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "Rf" = (
 /obj/effect/turf_decal/bot_white,
 /obj/structure/closet/firecloset/full,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Ri" = (
-/obj/effect/turf_decal/box/white/corners{
-	dir = 4
-	},
-/obj/structure/closet/crate/secure/radiation,
-/obj/item/mod/control/pre_equipped/security,
-/obj/item/mod/control/pre_equipped/security,
-/obj/item/mod/control/pre_equipped/security,
-/obj/item/mod/control/pre_equipped/security,
-/obj/item/mod/control/pre_equipped/security,
-/obj/item/mod/control/pre_equipped/security,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/obj/item/mod/control/pre_equipped/standard,
-/turf/open/floor/plating/nanocarbon,
+"Rl" = (
+/obj/structure/shuttle_decoration/landing_engine/directional/south,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/area/shuttle/personally_bought/mothership)
+"Rr" = (
+/obj/structure/table/optable,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ry" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cable,
-/obj/machinery/computer/camera_advanced/shuttle_docker/personally_bought/mothership{
-	dir = 1
-	},
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "RP" = (
 /obj/structure/shuttle_decoration/wall_plate/plastamic,
@@ -2186,33 +2232,22 @@
 /turf/closed/wall/mineral/aluminum,
 /area/shuttle/personally_bought/mothership)
 "RV" = (
-/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
-	dir = 1
+/obj/machinery/power/shuttle_engine/heater/salvage{
+	dir = 8
 	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
-/area/shuttle/personally_bought/mothership)
-"Sm" = (
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+/obj/structure/engine_covers/heater_cover{
 	dir = 4
 	},
-/turf/open/floor/iron/colony/white,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"So" = (
-/obj/structure/table/optable,
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/cold/directional/west,
-/obj/item/radio/intercom/directional/west,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+"RZ" = (
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/mineral_door/manual_colony_door/shuttle/interior,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Sv" = (
-/obj/structure/shuttle_decoration/wall_plate/armor{
-	dir = 1
-	},
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
-/area/shuttle/personally_bought/mothership)
-"SA" = (
+"Sm" = (
 /obj/item/storage/medkit/robotic_repair/preemo/stocked,
 /obj/item/storage/medkit/robotic_repair/preemo/stocked,
 /obj/item/storage/medkit/frontier/stocked,
@@ -2221,20 +2256,17 @@
 /obj/structure/rack,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"SF" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/colony/white,
-/area/shuttle/personally_bought/mothership)
-"SL" = (
-/obj/machinery/rnd/production/colony_lathe,
+"So" = (
+/obj/structure/table/optable,
 /obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/light/cold/directional/west,
+/obj/item/radio/intercom/directional/west,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
-"Ti" = (
-/obj/structure/curtain,
-/obj/machinery/stasis,
+"SF" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 8
+	},
 /obj/effect/turf_decal/bot_white,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
@@ -2253,21 +2285,27 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Uc" = (
-/obj/structure/lattice/catwalk,
-/obj/structure/railing/eva_handhold/directional/north,
-/obj/machinery/exoscanner,
-/turf/open/floor/plating/nanocarbon/exterior/black,
+/obj/effect/turf_decal/bot_white,
+/obj/machinery/light/red/dim/directional/east,
+/obj/structure/extinguisher_cabinet/directional/north,
+/obj/machinery/camera/autoname/directional/east,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
+	},
+/obj/machinery/recharge_station,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ud" = (
 /obj/structure/cable,
-/obj/machinery/power/smes/ship,
-/obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Uj" = (
-/obj/structure/shuttle_decoration/headlight/directional/south,
-/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
+"Ue" = (
+/obj/effect/turf_decal/delivery/white,
+/obj/machinery/door/airlock/mining,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ur" = (
 /obj/effect/turf_decal/delivery/white,
@@ -2281,14 +2319,14 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Ux" = (
-/obj/structure/table/optable,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/porta_turret/centcom_shuttle/weak{
+	dir = 6
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "UR" = (
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/light/cold/directional/north,
-/obj/structure/closet/firecloset/shuttle/tools,
-/turf/open/floor/plating/nanocarbon,
+/obj/structure/shuttle_decoration/wall_plate/armor,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "US" = (
 /obj/machinery/oven,
@@ -2302,9 +2340,12 @@
 /obj/effect/turf_decal/bot_white,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Vm" = (
-/obj/machinery/rnd/production/protolathe/department/science,
-/turf/open/floor/iron/colony/nanocarbon,
+"Vl" = (
+/obj/structure/shuttle_decoration/radiator/directional/south,
+/obj/structure/shuttle_decoration/wall_plate/silver_foil{
+	dir = 1
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
 /area/shuttle/personally_bought/mothership)
 "Vq" = (
 /obj/effect/turf_decal/bot_white,
@@ -2325,8 +2366,14 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "VH" = (
-/obj/structure/shuttle_decoration/wall_plate/plastamic,
-/turf/closed/wall/mineral/aluminum,
+/obj/item/tether_anchor{
+	anchored = 1
+	},
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 1
+	},
+/obj/structure/shuttle_decoration/wall_plate/silver_foil,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "VK" = (
 /obj/structure/cable,
@@ -2336,15 +2383,14 @@
 /turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "VU" = (
-/obj/machinery/autolathe,
-/obj/effect/turf_decal/bot_white,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/structure/secure_safe/directional/east,
+/obj/structure/extinguisher_cabinet/directional/south,
+/obj/structure/closet/sleeping_compartment,
+/turf/open/floor/iron/colony/white,
 /area/shuttle/personally_bought/mothership)
-"Wh" = (
+"Wg" = (
 /obj/effect/turf_decal/bot_white,
-/obj/machinery/button/door/personal_shuttle_bay_two/directional/south,
-/obj/machinery/camera/autoname/directional/west,
-/obj/structure/closet/emcloset,
+/obj/structure/closet/firecloset/shuttle,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Wl" = (
@@ -2355,22 +2401,21 @@
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Wt" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/tank_dispenser,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 8
-	},
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/airalarm/directional/east,
+/obj/effect/mapping_helpers/airalarm/all_access,
+/obj/machinery/atmospherics/components/tank/air/layer4,
+/turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Wz" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"WH" = (
-/obj/machinery/airalarm/directional/east,
-/obj/effect/mapping_helpers/airalarm/all_access,
-/obj/machinery/atmospherics/components/tank/air/layer4,
+"WC" = (
+/obj/effect/turf_decal/box/white/corners{
+	dir = 4
+	},
+/obj/machinery/portable_atmospherics/canister/air,
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Xa" = (
@@ -2380,69 +2425,48 @@
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Xs" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/cryopod/prison/directional/east,
-/turf/open/floor/iron/colony/texture/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"XA" = (
-/obj/structure/table/reinforced,
-/obj/machinery/recharger,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 4
+/obj/effect/turf_decal/stripes/white/line{
+	dir = 1
 	},
-/obj/item/mod/control/pre_equipped/advanced,
-/turf/open/floor/iron/colony/nanocarbon,
+/turf/open/floor/plating/nanocarbon/exterior/black,
 /area/shuttle/personally_bought/mothership)
 "XP" = (
-/obj/machinery/light/cold/directional/west,
-/obj/structure/extinguisher_cabinet/directional/west,
-/obj/machinery/camera/autoname/directional/west,
-/turf/open/floor/iron/colony/white,
-/area/shuttle/personally_bought/mothership)
-"XT" = (
-/obj/machinery/porta_turret/centcom_shuttle/weak{
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
 	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/area/shuttle/personally_bought/mothership)
+"XS" = (
+/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/primary_colour{
+	dir = 1
 	},
 /turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "XU" = (
+/obj/structure/cable,
+/obj/machinery/light/cold/directional/east,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 4
-	},
-/turf/open/floor/plating/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Ym" = (
-/obj/machinery/computer/crew{
-	dir = 8
-	},
-/obj/effect/turf_decal/bot_white,
-/obj/structure/extinguisher_cabinet/directional/south,
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/computer/cryopod/directional/east,
+/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Yu" = (
-/obj/structure/marker_beacon/burgundy,
-/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal/secondary_colour{
-	dir = 5
+/obj/structure/shuttle_decoration/eva_catwalks/directional/north,
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/secondary_colour{
+	dir = 1
 	},
-/turf/closed/wall/mineral/nanocarbon/secondary_colour,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
 /area/shuttle/personally_bought/mothership)
 "YE" = (
-/obj/structure/shuttle_decoration/headlight/directional/south,
-/obj/structure/shuttle_decoration/eva_catwalks/directional/south,
-/turf/closed/wall/mineral/nanocarbon/nodiagonal/secondary_colour,
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/obj/machinery/exoscanner/shuttle_part/sensors_blister/directional/south,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/primary_colour,
 /area/shuttle/personally_bought/mothership)
 "YR" = (
 /obj/structure/cable,
 /obj/effect/turf_decal/bot_white,
 /obj/machinery/power/micro_reactor,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"YW" = (
-/obj/machinery/recharge_station,
-/obj/effect/turf_decal/bot_white,
 /turf/open/floor/iron/colony/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "Zl" = (
@@ -2459,42 +2483,10 @@
 	},
 /turf/open/floor/plating/nanocarbon,
 /area/shuttle/personally_bought/mothership)
-"Zr" = (
-/obj/machinery/mecha_part_fabricator{
-	dir = 4
-	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"Zu" = (
-/obj/effect/turf_decal/bot_white,
-/obj/machinery/biogenerator/organic_printer{
-	biomass = 5000
-	},
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
 "Zz" = (
-/obj/machinery/computer/operating{
-	dir = 8
-	},
-/obj/machinery/light/cold/directional/east,
-/obj/machinery/newscaster/directional/east,
-/turf/open/floor/iron/colony/nanocarbon,
-/area/shuttle/personally_bought/mothership)
-"ZA" = (
-/obj/structure/shuttle_decoration/wall_plate/gold_foil{
-	dir = 1
-	},
-/turf/closed/wall/mineral/aluminum,
-/area/shuttle/personally_bought/mothership)
-"ZI" = (
-/obj/effect/turf_decal/delivery/white,
-/obj/structure/mineral_door/manual_colony_door/shuttle,
-/obj/effect/mapping_helpers/airlock/cyclelink_helper,
-/obj/docking_port/mobile/personally_bought{
-	dir = 2;
-	port_direction = 8
-	},
-/turf/open/floor/iron/colony/nanocarbon,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/catwalk_floor/colony_fabricator/nanocarbon,
 /area/shuttle/personally_bought/mothership)
 "ZK" = (
 /obj/structure/shuttle_decoration/wall_plate/silver_foil{
@@ -2513,11 +2505,11 @@ aa
 aa
 aa
 aa
-eV
+mm
 dZ
 dZ
 dZ
-eV
+mm
 aa
 aa
 aa
@@ -2529,19 +2521,19 @@ aa
 "}
 (2,1,1) = {"
 aa
-eV
+mm
 dZ
 dZ
 dZ
-Sv
-dj
-dj
-dj
-qE
+Qk
+KY
+KY
+KY
+UR
 dZ
 dZ
 dZ
-eV
+mm
 aa
 aa
 aa
@@ -2549,19 +2541,19 @@ aa
 "}
 (3,1,1) = {"
 aa
-qx
-dj
-dj
-dj
-Qk
-wS
-wS
-wS
-Qk
-dj
-dj
-dj
-fk
+rS
+KY
+KY
+KY
+CH
+RV
+RV
+RV
+CH
+KY
+KY
+KY
+wB
 aa
 aa
 aa
@@ -2569,339 +2561,339 @@ aa
 "}
 (4,1,1) = {"
 aa
-qb
-wS
-wS
-wS
-gr
+zS
+RV
+RV
+RV
+Bf
 YR
 Hl
 YR
 QD
-wS
-wS
-wS
-mm
+RV
+RV
+RV
+Vl
 aa
 aa
 aa
 aa
 "}
 (5,1,1) = {"
-rR
+vJ
 zT
-Qr
+kM
 eM
 Rf
 QD
 Aw
 Wz
 YR
-uZ
+Df
 dJ
-Nr
+gr
 Oa
 Iy
-rt
+en
 aa
 aa
 aa
 "}
 (6,1,1) = {"
-aG
+VH
 Hm
 DV
 iD
 gd
 LT
 hc
-XU
+CE
 lk
 ZK
-UR
-Nr
+fk
+gr
 Oa
 yb
-Nv
+uU
 aa
 aa
 aa
 "}
 (7,1,1) = {"
-Ji
+LL
 DV
-WH
-lH
-QZ
-ms
+Wt
+qA
+MI
+tn
 yv
-lq
+Nr
 GR
-qB
+RZ
+xM
+co
 vs
-Pb
-hW
-Qi
+kp
 Zl
 aa
 aa
 aa
 "}
 (8,1,1) = {"
-Lc
-Lu
+uw
+oO
 kl
 kl
 kl
-kT
-uU
-oq
-Ud
-wc
-hV
-hV
-hV
-Lu
-qK
+JW
+ty
+bf
+lq
+Cl
+Mb
+Mb
+Mb
+oO
+xT
 aa
 aa
 aa
 "}
 (9,1,1) = {"
-tH
-en
+Xs
+cV
 Oy
 Jn
 Oy
-of
+CT
 Ml
-un
+ED
 Ml
-VH
+Ry
 Xa
-XA
+hV
 Tr
-kp
+YE
 PE
 aa
 aa
 aa
 "}
 (10,1,1) = {"
-tH
-en
-wY
+Xs
+cV
+PI
 gl
-mO
-VH
+uZ
+Ry
 Mu
-uX
-uX
-Bh
-lX
+LH
+LH
+MW
+Du
 hR
 DC
-kp
+YE
 PE
 aa
 aa
 aa
 "}
 (11,1,1) = {"
-rR
+vJ
 GL
-of
+CT
 ws
-qf
-VH
+CB
+Ry
 rA
-bf
+qd
 US
-Oq
-BI
-cv
-Ym
+gw
+eV
+Kw
+xC
 GL
 xH
-rt
+en
 aa
 aa
 "}
 (12,1,1) = {"
 nH
 Vq
-VH
+Ry
 Nc
-Ie
+uX
 RP
-qc
-hZ
+ou
+Ud
 jv
-SL
-Oq
-fR
-fR
-VH
+rH
+gw
+jl
+jl
+Ry
 Vq
 CI
 aa
 aa
 "}
 (13,1,1) = {"
-ZI
+vX
 vL
-Nx
+hQ
 Nc
-Re
+Zz
 Nc
-Re
+Zz
 VK
 vL
-MI
+qc
 OV
 vL
-MI
-FF
+qc
+PP
 vL
-Gj
+Pa
 aa
 aa
 "}
 (14,1,1) = {"
-dA
-tL
-VH
-NO
-cA
-bg
-pk
+zw
+wS
+Ry
+SF
+qO
+oq
+iv
+EG
+qd
+Cf
 FS
-bf
-qw
-YW
-Ke
+dT
 Tw
-VH
-if
-OA
+Ry
+Uc
+DZ
 aa
 aa
 "}
 (15,1,1) = {"
-jL
-of
-of
+NS
+CT
+CT
 qi
 qi
-fR
-fR
+jl
+jl
 qi
 be
-fR
+jl
 qi
-qQ
+An
 qi
-qf
-qQ
-Nz
-EP
+CB
+An
+qB
+Rl
 aa
 "}
 (16,1,1) = {"
 wO
 bu
 Cj
-AU
-VH
-rH
-Ie
+CU
+Ry
+ms
+uX
 RP
-bf
-Wh
+qd
+fn
 GQ
-Mb
-VH
+MH
+Ry
 cQ
 MU
 zG
-Nz
-HR
+qB
+Nv
 "}
 (17,1,1) = {"
-dA
+zw
 yH
 ju
 ju
-qB
-MI
-oq
-Ci
-Xs
+RZ
+qc
 bf
+XU
+cC
+qd
 Hd
-hZ
+Ud
 Hd
 Vx
 DN
 FY
 tz
-OA
+DZ
 "}
 (18,1,1) = {"
 wO
-rp
+if
 ju
-gO
-of
-qQ
+VU
+CT
+An
 Ur
-qf
-of
+CB
+CT
 cq
-VH
-Wt
-nE
-HX
-xo
-rl
 Ry
-hV
+Gj
+JH
+kA
+xo
+Ma
+cj
+Mb
 "}
 (19,1,1) = {"
-Gw
-of
+zW
+CT
+RZ
+CT
+CT
+ga
+Ud
+ub
+CT
+CT
+CB
+jl
+jl
 qB
-of
-of
-eq
-hZ
-uz
-of
-of
-qf
-fR
-fR
-Nz
-hV
-hV
-hV
-qd
+Mb
+Mb
+Mb
+ei
 "}
 (20,1,1) = {"
 wO
-CT
+jb
 FV
 LC
-of
-fR
+CT
+jl
 Mt
-Oq
-qf
-PP
+gw
+CB
+HT
 bA
 ND
 pq
-YE
+bm
 aa
 aa
 aa
@@ -2909,36 +2901,36 @@ aa
 "}
 (21,1,1) = {"
 nH
-CT
+jb
 jq
-CH
-VH
+Oq
+Ry
 Tw
-bf
-tv
+qd
+qf
 Kp
 Tw
-Ib
+tv
 iX
-tY
-Dt
+II
+Qr
 aa
 aa
 aa
 aa
 "}
 (22,1,1) = {"
-Lc
+uw
 GL
-qf
-qf
-VH
+CB
+CB
+Ry
 wT
-hZ
-ub
-pK
-ub
-ub
+Ud
+hW
+Ue
+hW
+hW
 qy
 gs
 Nm
@@ -2949,15 +2941,15 @@ aa
 "}
 (23,1,1) = {"
 aa
-RV
+eB
 Nq
 xo
 RP
 nY
-hZ
+Ud
 vb
 GQ
-tv
+qf
 Kq
 DJ
 tV
@@ -2969,15 +2961,15 @@ aa
 "}
 (24,1,1) = {"
 aa
-RV
+eB
 uQ
 xP
 jR
-rN
-gw
+Rc
+hZ
 vb
-dN
-qQ
+uz
+An
 qm
 Jc
 oQ
@@ -2989,16 +2981,16 @@ aa
 "}
 (25,1,1) = {"
 aa
-vW
+Gw
 Ea
 wN
 jT
 gs
-hZ
-Nw
+Ud
+Ee
 GQ
-pR
-Ri
+Nw
+dp
 Cn
 lJ
 Nm
@@ -3009,12 +3001,12 @@ aa
 "}
 (26,1,1) = {"
 aa
-jl
+Bb
 By
 MZ
 JX
 gs
-hZ
+Ud
 ze
 yB
 ze
@@ -3029,19 +3021,19 @@ aa
 "}
 (27,1,1) = {"
 aa
-RV
+eB
 Zn
 vt
 Qs
 gs
-hZ
+Ud
 wb
 Kp
 Tw
 Wl
 Ha
 tV
-Gq
+OA
 aa
 aa
 aa
@@ -3049,19 +3041,19 @@ aa
 "}
 (28,1,1) = {"
 aa
-RV
+eB
 jX
 da
-gp
-oz
-bf
-Zu
-Ix
-BI
-BB
-Qf
-gD
-Uj
+kY
+kG
+qd
+br
+Dt
+eV
+WC
+Gt
+KZ
+qQ
 aa
 aa
 aa
@@ -3069,41 +3061,41 @@ aa
 "}
 (29,1,1) = {"
 BD
-cC
-VU
-ou
-Ix
-qQ
+eq
+Dl
+fR
+Dt
+An
 Ur
-qQ
-of
-qf
-qQ
+An
+CT
+CB
+An
 vv
-qQ
+An
 vn
-dV
+oT
 lu
 aa
 aa
 "}
 (30,1,1) = {"
-Yu
-io
-tq
-tq
-Nz
-xT
-hZ
-fs
+OB
+XP
+BB
+BB
+qB
+Ld
+Ud
+Lc
 GQ
 cr
-XP
+Fv
 UT
 So
 Cm
-FX
-JM
+dN
+LR
 aa
 aa
 "}
@@ -3112,37 +3104,37 @@ aa
 aa
 aa
 aa
-Pt
-fR
+Yu
+jl
 Mt
-qQ
-PP
+An
+HT
 nm
 Ot
 UT
 Ot
 OO
-Pa
+Mb
 aa
 aa
 aa
 "}
 (32,1,1) = {"
 aa
-Uc
-OB
-OB
-qJ
+xY
+QG
+QG
+Nz
 HI
-uX
-Pa
-Ar
-SA
+LH
+bs
+Kx
 Sm
-jb
+IW
+KS
 ku
 hd
-Pa
+Mb
 aa
 aa
 aa
@@ -3152,37 +3144,37 @@ aa
 aa
 aa
 aa
-uw
+Ji
 Qn
-oq
-LH
-SF
-SF
-SF
-tt
-tt
+bf
+IZ
+gp
+gp
+gp
+Ix
+Ix
 Mp
-Pa
+Mb
 aa
 aa
 aa
 "}
 (34,1,1) = {"
 aa
-Uc
-OB
-OB
-Pa
+xY
+QG
+QG
+bs
 Js
-oq
-Pa
-eE
-HV
-Ti
-nW
-GI
+bf
+bs
+he
+rl
+CN
+oF
 dR
-FX
+tL
+dN
 fP
 aa
 aa
@@ -3192,37 +3184,37 @@ aa
 aa
 aa
 aa
-uw
-ke
+Ji
+Wg
 Hp
-dN
-fR
-fR
-fR
-fR
-fR
-fR
-Nz
+uz
+jl
+jl
+jl
+jl
+jl
+jl
+qB
 lu
 aa
 aa
 "}
 (36,1,1) = {"
 aa
-Uc
-OB
-OB
-Jm
-VH
-zw
-Pa
-MB
-Vm
-ex
-xC
-Zr
-HS
-Pa
+xY
+QG
+QG
+mK
+Ry
+hB
+bs
+BI
+dV
+HV
+Mq
+GI
+iC
+Mb
 aa
 aa
 aa
@@ -3232,131 +3224,131 @@ aa
 aa
 aa
 aa
-LS
+XS
 Ad
-oq
-KY
-SF
-SF
-SF
-SF
-tt
+bf
+ca
+gp
+gp
+gp
+gp
+Ix
 Mp
-Pa
+Mb
 aa
 aa
 aa
 "}
 (38,1,1) = {"
-rR
+vJ
 DX
 DX
 DX
-nG
+ee
 NA
-oq
-Pa
+bf
+bs
 ie
 kz
-Mq
+EP
 nN
 tp
 DO
-Pa
+Mb
 aa
 aa
 aa
 "}
 (39,1,1) = {"
-eB
+cA
 oe
 qh
 fe
 zl
 IS
-MI
+qc
 GQ
-oV
-cL
+FX
+Pe
 RP
-Zz
-Ux
-xY
-Kl
+of
+Rr
+wY
+rt
 aa
 aa
 aa
 "}
 (40,1,1) = {"
-oU
-Pi
-BE
+cm
+BX
+tt
 Nd
-An
-hj
-Re
-dN
-he
-Fv
+tq
+BU
+Zz
+uz
+cL
+Gq
 GL
-he
-Fv
-he
+cL
+Gq
+cL
 CI
 aa
 aa
 aa
 "}
 (41,1,1) = {"
-vJ
-BX
+dj
+Jm
 tp
 pz
-ZA
-qQ
+wp
+An
 Jf
-qf
-DZ
+CB
+mR
 aa
-XT
-co
+bg
+ke
 aa
 nR
-cG
+mO
 aa
 aa
 aa
 "}
 (42,1,1) = {"
-oU
-BX
-Bq
-jF
+cm
+Jm
+QL
+Eo
 zl
-HT
-Re
-sQ
+rp
+Zz
+rR
 FH
 aa
 aa
 aa
 aa
-QG
-KS
+Jp
+Ux
 aa
 aa
 aa
 "}
 (43,1,1) = {"
-bs
-CU
-kA
-kA
-Ee
-Fv
-Dl
-CB
-KS
+Re
+Pt
+lH
+lH
+nJ
+Gq
+fZ
+jL
+Ux
 aa
 aa
 aa
