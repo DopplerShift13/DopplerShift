@@ -49,6 +49,8 @@
 	to_chat(user, span_notice("You imbue [name] onto your weapon!"))
 	playsound(user, 'modular_doppler/modular_powers/sounds/smite/smite_charge.ogg', 50, TRUE, MEDIUM_RANGE_SOUND_EXTRARANGE)
 	// TODO: Lingering effect on the mob to indicate they are currently ready to SMITE a fool
+	SEND_SIGNAL(user, COMSIG_THEOLOGIST_CAST_SMITE, user, smite_item, src)
+	current_smite.RegisterSignal(user, COMSIG_THEOLOGIST_CAST_SMITE, TYPE_PROC_REF(/datum/component/theologist_smite, on_smite_cast))
 	RegisterSignal(current_smite, COMSIG_QDELETING, PROC_REF(on_smite_deleted))
 	return TRUE
 
@@ -129,7 +131,7 @@ Component below
 	if(parent)
 		UnregisterSignal(parent, list(COMSIG_ITEM_AFTERATTACK, COMSIG_ITEM_POST_UNEQUIP))
 	if(holder)
-		UnregisterSignal(holder, COMSIG_PROJECTILE_FIRER_BEFORE_FIRE)
+		UnregisterSignal(holder, list(COMSIG_PROJECTILE_FIRER_BEFORE_FIRE, COMSIG_THEOLOGIST_CAST_SMITE))
 	if(fired_projectile)
 		UnregisterSignal(fired_projectile, list(COMSIG_PROJECTILE_SELF_ON_HIT, COMSIG_QDELETING))
 	if(source_action)
@@ -199,6 +201,14 @@ Component below
 /datum/component/theologist_smite/proc/on_source_action_deleted()
 	SIGNAL_HANDLER
 
+	qdel(src)
+
+/// Removes the smite when another smite is cast by the user.
+/datum/component/theologist_smite/proc/on_smite_cast(mob/living/user, obj/item/smite_item, datum/action/cooldown/power/theologist/smite/smite_action)
+	SIGNAL_HANDLER
+
+	if(smite_item == parent && smite_action == source_action)
+		return
 	qdel(src)
 
 /obj/effect/temp_visual/theologist_smite

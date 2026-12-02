@@ -178,7 +178,7 @@
 
 	to_chat(holder, "<font color='[POWER_COLOR_THEOLOGIST]'<b>You have completed the [name] ceremonial objective!</b></font>")
 	to_chat(holder, "<font color='[POWER_COLOR_THEOLOGIST]'<b>Your Faithful Prayer grows stronger!</b></font>")
-	user.playsound_local(target, 'modular_doppler/modular_powers/sounds/ceremoney/objective_complete.ogg', 50, FALSE)
+	holder.playsound_local(target, 'modular_doppler/modular_powers/sounds/ceremoney/objective_complete.ogg', 50, FALSE)
 	SStgui.update_uis(ceremony_power)
 	return TRUE
 

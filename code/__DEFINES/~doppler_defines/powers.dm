@@ -263,6 +263,10 @@
 /// Sent after Hallow successfully completes a conversion: (datum/hallow_conversion/recipe, piety_cost)
 #define COMSIG_THEOLOGIST_HALLOW_CONVERSION "theologist_hallow_conversion"
 
+/// Sent when we place a Smite onto an object.
+/// Args: (mob/living/owner, obj/item/object, /datum/action/cooldown/power/theologist/smite/smite_action)
+#define COMSIG_THEOLOGIST_CAST_SMITE "cast_smite"
+
 // Standard Theologian costs
 #define THEOLOGIST_PIETY_TRIVIAL (THEOLOGIST_PIETY_MAX / 100)
 #define THEOLOGIST_PIETY_MINOR (THEOLOGIST_PIETY_MAX / 10)
