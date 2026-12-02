@@ -23,7 +23,9 @@
 		to_chat(target_client, "Selected object '[relocate_atom]'")
 		return
 	if(LAZYACCESS(modifiers, RIGHT_CLICK))
-		if(relocate_atom)
-			var/atom/loc = get_turf(object)
-			relocate_atom.forceMove(loc)
-			log_admin("Build Mode: [key_name(target_client)] relocated [relocate_atom] at [object] ([AREACOORD(object)])")
+		if(isnull(relocate_atom))
+			to_chat(target_client, "Select object to relocate first!")
+			return
+		var/atom/loc = get_turf(object)
+		relocate_atom.forceMove(loc)
+		log_admin("Build Mode: [key_name(target_client)] relocated [relocate_atom] at [object] ([AREACOORD(object)])")
