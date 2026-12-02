@@ -56,7 +56,7 @@
 /datum/preferences/proc/rename_and_remove_theologist_powers(list/save_data)
 	rename_saved_power(save_data, "Purify", "Hallow")
 	rename_saved_power(save_data, "Pious Prayer", "Faithful")
-	rename_saved_power(save_adta, "Fixed Fate", "Congregate Burdens")
+	rename_saved_power(save_data, "Fixed Fate", "Congregate Burdens")
 
 	remove_saved_power(save_data, "Entropic Mending")
 	remove_saved_power(save_data, "Smiting Strike")
