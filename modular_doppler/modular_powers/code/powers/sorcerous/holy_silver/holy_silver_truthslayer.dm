@@ -8,6 +8,9 @@
 	security_record_text = "Subject deals massively increased damage to the fauna on Truth when wielding a silver weapon."
 	value = 2
 
+	menu_icon = 'modular_doppler/modular_powers/icons/items/weapons.dmi'
+	menu_icon_state = "truthslayer"
+
 	required_powers = list(/datum/power/theologist/holy_silver)
 
 	/// The silver power we're attached to
