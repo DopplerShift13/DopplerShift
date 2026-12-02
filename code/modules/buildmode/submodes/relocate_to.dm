@@ -21,6 +21,7 @@
 			return
 		relocate_atom = object
 		to_chat(target_client, "Selected object '[relocate_atom]'")
+		return
 	if(LAZYACCESS(modifiers, RIGHT_CLICK))
 		if(relocate_atom)
 			var/atom/loc = get_turf(object)
