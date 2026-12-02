@@ -2,9 +2,10 @@
 
 /datum/power/theologist/smite/lightning_smite
 	name = "Lightning Smite"
-	desc = "Imbues your currently held weapon with an explosive amount of energy, causing a lightning bolt to strike the target on hit and release a wave of thunder. Your next melee or ranged attack that connects onto a living target creates a small explosion, dealing \
-	damage to the target and anyone (besides you) that is adjacent to the target. The smite deals 5 + (Piety * 0.3) damage to the main target, split equally between brute and burn. Adjacent targets only take the brute damage. The burn damage is resisted by ENERGY armor, and the brute damage is resisted by BOMB armor and targets a random bodypart.\
-	\nKnock back the target 1 space, stunning them if they collide with a wall. If you are at or above 25 Piety, the main target is knocked back an extra space and adjacent targets are knocked back 1 space away from the primary target. Ranged smites made at this threshold will have their projectiles travel instantly.\
+	desc = "Imbues your currently held weapon with an explosive amount of energy, causing a lightning bolt to strike the target on hit and release a wave of thunder. \
+	\nYour next melee attack that connects onto a living target creates a small explosion, dealing 	damage to the target and anyone (besides you) that is adjacent to the target. \
+	\n The smite deals 5 + (Piety * 0.3) damage to the main target, split equally between brute and burn. Adjacent targets only take the brute damage. The burn damage is resisted by ENERGY armor, and the brute damage is resisted by BOMB armor and targets a random bodypart.\
+	\nKnock back the target 1 space, stunning them if they collide with a wall. If you are at or above 25 Piety, the main target is knocked back an extra space and adjacent targets are knocked back 1 space away from the primary target.\
 	\nUnholy targets take 50% more damage and are knocked back 1 more space each.\
 	\nIf the smiting weapon ever leaves your hands, it ends the smiting effect. Goes on a lengthy cooldown on hit."
 	security_record_text = "Subject can smite foes with a holy explosion when wielding either a melee weapon or firearm, dealing high amounts of knockback to the target and adjacent targets."

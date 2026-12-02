@@ -7,6 +7,8 @@
 	action_path = /datum/action/cooldown/power/theologist/smite
 
 	gives_unholy_sight = TRUE
+	/// Whether this smite can modify a projectile fired from its imbued weapon.
+	var/can_ranged_smite = FALSE
 
 /datum/action/cooldown/power/theologist/smite
 	name = "abstract smite action"
@@ -49,8 +51,11 @@
 	to_chat(user, span_notice("You imbue [name] onto your weapon!"))
 	playsound(user, 'modular_doppler/modular_powers/sounds/smite/smite_charge.ogg', 50, TRUE, MEDIUM_RANGE_SOUND_EXTRARANGE)
 	// TODO: Lingering effect on the mob to indicate they are currently ready to SMITE a fool
+
+	/// Removes other lingering smites that hte user has
 	SEND_SIGNAL(user, COMSIG_THEOLOGIST_CAST_SMITE, user, smite_item, src)
 	current_smite.RegisterSignal(user, COMSIG_THEOLOGIST_CAST_SMITE, TYPE_PROC_REF(/datum/component/theologist_smite, on_smite_cast))
+
 	RegisterSignal(current_smite, COMSIG_QDELETING, PROC_REF(on_smite_deleted))
 	return TRUE
 
@@ -154,6 +159,9 @@ Component below
 	SHOULD_CALL_PARENT(TRUE)
 
 	if(fired_from != parent)
+		return
+	var/datum/power/theologist/smite/smite_power = source_action?.origin_power
+	if(!smite_power?.can_ranged_smite)
 		return
 	if(!source_action?.projectile_fired(projectile, original_target))
 		return

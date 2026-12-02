@@ -2,9 +2,10 @@
 
 /datum/power/theologist/smite/combusting_smite
 	name = "Combusting Smite"
-	desc = "Imbues your currently held weapon with flames. Your next melee or ranged attack that connects onto a living target sets the target ablaze. \
-	dealing high amounts of burn damage to the target and setitng them on fire. The smite deals 5 + (Piety * 0.3) burn damage to the target, resisted by FIRE armor. The target then is set aflame and receives fire stacks equal to (Piety * 0.1).\
-	\nIf you are at or above 25 Piety, the formula for fire stacks becomes (Piety * 0.15) instead. Ranged smites made at this threshold leave a trail of fire in their wake.\
+	desc = "Imbues your currently held weapon with flames. Your next melee attack that connects onto a living target sets the target ablaze, \
+	dealing high amounts of burn damage to the target and setting them on fire. \
+	\nThe smite deals 5 + (Piety * 0.3) burn damage to the target, resisted by FIRE armor. The target then is set aflame and receives fire stacks equal to (Piety * 0.1).\
+	\nIf you are at or above 25 Piety, the formula for fire stacks becomes (Piety * 0.15) instead.\
 	\nAfter succesfuly smiting a creature, you are immune to being set on fire (but not to burn damage) for 5 seconds.\
 	\nUnholy targets take 50% more damage and fire stacks. \
 	\nIf the smiting weapon ever leaves your hands, it ends the smiting effect. Goes on a lengthy cooldown on hit."
@@ -19,7 +20,7 @@
 
 /datum/action/cooldown/power/theologist/smite/combusting_smite
 	name = "Combusting Smite"
-	desc = "Imbue your weapon with flames. Your next melee or ranged attack that connects onto a living target sets the target ablaze, damaging them and setting them on fire,\
+	desc = "Imbue your weapon with flames. Your next melee attack that connects onto a living target sets the target ablaze, damaging them and setting them on fire,\
 	 scaling with your stored Piety. The smite effect ends if the item leaves your hand."
 	button_icon = 'modular_doppler/modular_powers/icons/powers/actions_icons.dmi'
 	button_icon_state = "combusting_smite"
