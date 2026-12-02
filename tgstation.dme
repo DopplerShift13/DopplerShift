@@ -7527,6 +7527,7 @@
 #include "modular_doppler\modular_powers\code\misc\antiresonant_cuffs.dm"
 #include "modular_doppler\modular_powers\code\misc\reality_anchor.dm"
 #include "modular_doppler\modular_powers\code\misc\stomach_resource_conversion.dm"
+#include "modular_doppler\modular_powers\code\misc\syndicatebomb.dm"
 #include "modular_doppler\modular_powers\code\misc\thaumaturgic_supplies.dm"
 #include "modular_doppler\modular_powers\code\misc\erasure_event\erasure_controller.dm"
 #include "modular_doppler\modular_powers\code\misc\erasure_event\erasure_delam.dm"
