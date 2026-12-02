@@ -24,9 +24,10 @@
 	obj_flags = CONDUCTS_ELECTRICITY
 	sharpness = SHARP_EDGED
 	w_class = WEIGHT_CLASS_BULKY
-	force = 25
-	throwforce = 25
-	block_chance = 25
+	force = 30
+	throwforce = 30
+	block_chance = 30
+	armour_penetration = 30
 	hitsound = 'sound/items/weapons/bladeslice.ogg'
 	block_sound = 'sound/items/weapons/parry.ogg'
 	attack_verb_continuous = list("attacks", "slashes", "slices", "tears", "lacerates", "rips", "dices", "rends")
