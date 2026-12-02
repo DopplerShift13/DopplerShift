@@ -1,4 +1,4 @@
-/* Silver weapons work REALLY well against
+/* Silver weapons work REALLY well against mining mobs. Also has a secret.
 */
 /datum/power/theologist/holy_silver_truthslayer
 	name = "Truthslayer"
