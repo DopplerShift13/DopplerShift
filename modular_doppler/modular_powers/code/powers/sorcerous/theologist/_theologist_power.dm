@@ -25,6 +25,7 @@
 				break
 		if(!has_unholy_sight)
 			grant_action(/datum/action/cooldown/power/theologist/unholy_sight)
+	ValidatePietyComponent()
 	. = ..()
 
 /// Since Theologist has both 3 roots and a persistent resource system, we use a component for handling Piety
