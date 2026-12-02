@@ -29,6 +29,7 @@
 		/obj/item/stack/tile/mineral/silver,
 		/obj/item/reagent_containers/cup/glass/trophy/silver_cup,
 		/obj/item/melee/baton/telescopic/silver,
+		/obj/item/melee/truthslayer,
 	)
 
 	/// Weak references to items carrying this power's holy-silver component.

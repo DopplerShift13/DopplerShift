@@ -2,7 +2,7 @@
 */
 /datum/power/theologist/holy_silver_truthslayer
 	name = "Truthslayer"
-	desc = "An ancient mythos surrounds Truth, of an old hunter who long ago had culled the hordes of the unholy to the minute numbers of today, \
+	desc = "An mythos surrounds Truth, of an old hunter who long ago had culled the hordes of the unholy to the minute numbers of today, \
 	identifyable only by their silvered longsword. You draw from power from this myth.\
 	\nMining mobs take 500% more burn damage from Holy Silver."
 	security_record_text = "Subject deals massively increased damage to the fauna on Truth when wielding a silver weapon."
@@ -18,6 +18,11 @@
 /datum/power/theologist/holy_silver_truthslayer/post_add()
 	. = ..()
 	RegisterSignal(power_holder, COMSIG_HOLY_SILVER_BONUS_DAMAGE, PROC_REF(on_silver_damage_applied))
+	power_holder.mind?.teach_crafting_recipe(/datum/crafting_recipe/truthslayer)
+
+/datum/power/theologist/holy_silver_truthslayer/remove()
+	power_holder.mind?.forget_crafting_recipe(/datum/crafting_recipe/truthslayer)
+	return ..()
 
 /// Spikes the damage on mining mobs.
 /datum/power/theologist/holy_silver_truthslayer/proc/on_silver_damage_applied(mob/living/attacker, mob/living/target, amount, obj/item/silver_weapon, list/damage_modifiers)

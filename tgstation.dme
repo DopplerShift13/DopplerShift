@@ -7685,6 +7685,7 @@
 #include "modular_doppler\modular_powers\code\powers\sorcerous\holy_silver\holy_silver.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\holy_silver\holy_silver_condemn.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\holy_silver\holy_silver_truthslayer.dm"
+#include "modular_doppler\modular_powers\code\powers\sorcerous\holy_silver\truthslayer_weapon.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\thaumaturge\_thaumaturge_action.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\thaumaturge\_thaumaturge_component.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\thaumaturge\_thaumaturge_datum.dm"
