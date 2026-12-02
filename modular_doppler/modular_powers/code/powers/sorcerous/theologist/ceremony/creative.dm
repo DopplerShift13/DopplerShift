@@ -3,7 +3,8 @@
  */
 /datum/ceremonial_objective/creative
 	name = "Artistry"
-	description = "Indulge in and enjoy creative efforts for 5 minutes."
+	description = "Indulge in and enjoy creative efforts for 5 minutes. \
+	This includes any positive moodlets gained from interacting with or creating art."
 
 	/// The number of seconds the mob has retained a qualifying creative moodlet.
 	var/time_creative = 0

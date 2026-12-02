@@ -12,9 +12,9 @@
 	/// Humanoids already counted toward this objective.
 	var/list/mob/living/carbon/human/hugged_humanoids = list()
 
-/// You're barred if you don't like hugs. Wow. You must be a fun person.
+/// Only good huggers.
 /datum/ceremonial_objective/hug/eligible()
-	return !HAS_PERSONALITY(holder, /datum/personality/aloof) && !HAS_PERSONALITY(holder, /datum/personality/aromantic)
+	return holder.has_quirk(/datum/quirk/friendly)
 
 /// Chooses a required hug count and begins tracking the help action.
 /datum/ceremonial_objective/hug/New(datum/power/theologist/ceremony/new_ceremony_power)

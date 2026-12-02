@@ -9,9 +9,9 @@
 /datum/power/thaumaturge/magus_sanctus
 	name = "Magus Sanctus"
 	desc = "You practice miracles, and your versatility in sorcery allows your magical domains to overlap, greatly empowering your healing.\
-	\nYou gain 5% increased healing effectiveness for every point of Affinity you have."
+	\nYou gain 5% more healing effectiveness for every point of Affinity you have. This bonus is multiplicative."
 	value = 2
-	required_powers = list(/datum/power/theologist/root, /datum/power/thaumaturge/root/spell_preparation)
+	required_powers = list(/datum/power/thaumaturge/root/spell_preparation, /datum/power/theologist)
 	required_allow_subtypes = TRUE
 
 	menu_icon = 'icons/obj/weapons/guns/magic.dmi'
@@ -37,5 +37,5 @@
 	if(!istype(source))
 		return
 
-	additive_healing_modifiers += bonus_per_affinity * get_affinity(source)
+	multiplicative_healing_modifiers += bonus_per_affinity * get_affinity(source)
 	return

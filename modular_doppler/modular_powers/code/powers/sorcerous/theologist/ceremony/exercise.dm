@@ -3,7 +3,7 @@
  */
 /datum/ceremonial_objective/exercise
 	name = "Exercise"
-	description = "Reach at least Journeyman in Athletics and exercise at least once this shift."
+	description = "Reach at least Master in Athletics and exercise at least once this shift."
 
 /// Limits it only to THOSE WHO LIFT
 /datum/ceremonial_objective/exercise/eligible()
@@ -21,7 +21,7 @@
 /datum/ceremonial_objective/exercise/proc/try_complete()
 	var/datum/mood/holder_mood = holder?.mob_mood
 	var/datum/mood_event/exercise/exercise_moodlet = holder_mood?.mood_events["exercise"]
-	if(holder?.mind?.get_skill_level(/datum/skill/athletics) >= SKILL_LEVEL_JOURNEYMAN && exercise_moodlet)
+	if(holder?.mind?.get_skill_level(/datum/skill/athletics) >= SKILL_LEVEL_MASTER && exercise_moodlet)
 		complete()
 
 /// Checks the objective's requirements whenever the holder's moodlets change.

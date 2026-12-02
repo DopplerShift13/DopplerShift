@@ -2,7 +2,7 @@
 	Also heals twice as fast so it gets the job done quick.
 */
 /datum/power/theologist/twisted_fixed_fate
-	name = "Fixed Fate"
+	name = "Congregate Burdens"
 	desc = "Rather than twisting grievous injuries into many smaller injuries, you instead twist them into one singular, larger injury. Choose a damage type besides suffocation.\
 	\nA Burden Twisted no longer heals that damage-type, instead converting all other damage besides suffocation into that type instead, regardless of how much damage that damage-type had.\
 	\nA Burden Twisted's base healing is doubled: this does not affect the damage conversion ratio."
