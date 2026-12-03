@@ -7,7 +7,7 @@
 	relocate_atom = null
 	return ..()
 
-/datum/buildmode_mode/proccall/show_help(client/builder)
+/datum/buildmode_mode/relocate_to/show_help(client/builder)
 	to_chat(builder, span_purple(boxed_message(
 		"[span_bold("Select")] -> Left Mouse Button on obj/mob\n\
 		[span_bold("Relocate")] -> Right Mouse Button on turf/obj/mob"))
