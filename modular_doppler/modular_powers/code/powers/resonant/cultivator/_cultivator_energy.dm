@@ -33,6 +33,8 @@
 		install_energy_hud(parent)
 	else
 		RegisterSignal(attached_mob, COMSIG_MOB_HUD_CREATED, PROC_REF(on_hud_created))
+	if(HAS_TRAIT(attached_mob, TRAIT_BITRUNNER_AVATAR))
+		energy = max_energy // to prevent "meditate for 5 minutes in the starting room before each run" gameplay
 
 /datum/component/cultivator_energy/UnregisterFromParent()
 	. = ..()
