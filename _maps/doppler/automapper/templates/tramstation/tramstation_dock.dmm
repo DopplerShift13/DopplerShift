@@ -1,0 +1,29 @@
+"a" = (/obj/effect/spawner/structure/window/reinforced,/turf/open/floor/plating,/area/station/hallway/secondary/entry)
+"b" = (/turf/open/space/openspace,/area/space)
+"d" = (/turf/template_noop,/area/template_noop)
+"e" = (/obj/docking_port/stationary{dir = 8; dwidth = 12; height = 33; name = "SS13: 2nd Auxiliary Dock, Station-Port"; shuttle_id = "whiteship_home"; width = 33},/turf/open/space/openspace,/area/space)
+"g" = (/obj/structure/lattice,/turf/open/space/openspace,/area/space/nearstation)
+"h" = (/obj/structure/lattice,/obj/structure/grille,/turf/open/space/openspace,/area/space/nearstation)
+"i" = (/obj/structure/lattice,/obj/structure/grille,/turf/open/space/basic,/area/space/nearstation)
+"j" = (/obj/effect/spawner/structure/window/reinforced,/obj/machinery/atmospherics/pipe/layer_manifold/cyan/hidden{dir = 8},/turf/open/floor/plating,/area/station/hallway/secondary/entry)
+"s" = (/turf/closed/wall,/area/station/hallway/secondary/entry)
+"t" = (/obj/machinery/door/airlock/external{name = "Auxiliary Airlock"},/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{cycle_id = "whiteship-dock"},/turf/open/floor/plating,/area/station/hallway/secondary/entry)
+"u" = (/obj/effect/turf_decal/stripes/line{dir = 8},/turf/open/floor/plating,/area/station/hallway/secondary/entry)
+"v" = (/obj/machinery/door/airlock/external{name = "Auxiliary Airlock"},/obj/effect/mapping_helpers/airlock/cyclelink_helper_multi{cycle_id = "whiteship-dock"},/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,/turf/open/floor/plating,/area/station/hallway/secondary/entry)
+"w" = (/obj/effect/turf_decal/tile/blue,/turf/open/floor/iron,/area/station/hallway/secondary/entry)
+"x" = (/obj/effect/turf_decal/tile/blue,/obj/machinery/light/directional/south,/turf/open/floor/iron,/area/station/hallway/secondary/entry)
+"y" = (/obj/machinery/light/small/directional/north,/obj/effect/turf_decal/stripes/line{dir = 8},/turf/open/floor/plating,/area/station/hallway/secondary/entry)
+"z" = (/obj/effect/turf_decal/stripes/line{dir = 1},/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{dir = 4},/turf/open/floor/iron,/area/station/hallway/secondary/entry)
+"A" = (/obj/effect/turf_decal/stripes/line{dir = 1},/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,/turf/open/floor/iron,/area/station/hallway/secondary/entry)
+
+(1,1,1) = {"
+bbbbbbbbbbbbdddddddda
+bbbbbbbbbbbbddddhigga
+bbbbbbbbbbbbbbbaaaaaa
+bbbbbbbbbbbbbbbtytzAA
+bbbbbbbbbbbbbbetuvwxw
+bbbbbbbbbbbbbbbaajasa
+bbbbbbbbbbbbdddhghhgg
+bbbbbbbbbbbbddddddddd
+bbbbbbbbbbbbddddddddd
+"}
