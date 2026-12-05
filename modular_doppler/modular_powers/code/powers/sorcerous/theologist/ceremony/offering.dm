@@ -35,6 +35,10 @@
 	if(is_valid_offering(offered_item) && complete())
 		qdel(offered_item)
 
+/// ==================================
+/// 		OBJECTIVES
+/// ==================================
+
 /*
 * Offer several paychecks worth of wealth.
 */
@@ -76,24 +80,27 @@
 	return offered_item.get_item_credit_value() >= required_credits
 
 /*
-* Offer a precious forged weapon.
+* Offer a forged item made out of silver.
 */
-/datum/ceremonial_objective/offering/armaments
-	name = "Relic"
+/datum/ceremonial_objective/offering/silver_weapon
+	name = "Silver Weapon"
 	/// The forged weapon type required for this offering.
 	var/obj/item/required_weapon_type
 	/// The material required for the forged weapon.
-	var/datum/material/required_material_type
+	var/datum/material/required_material_type = /datum/material/silver
 
-/// Selects a forged weapon type and a precious material for this offering.
-/datum/ceremonial_objective/offering/armaments/New(datum/power/theologist/ceremony/new_ceremony_power)
+/// Have to be big into holy silver
+/datum/ceremonial_objective/offering/silver_weapon/eligible()
+	return holder.get_power(/datum/power/theologist/holy_silver)
+
+/// Selects a forged weapon type
+/datum/ceremonial_objective/offering/silver_weapon/New(datum/power/theologist/ceremony/new_ceremony_power)
 	. = ..()
 	required_weapon_type = pick(subtypesof(/obj/item/forging/reagent_weapon))
-	required_material_type = pick(/datum/material/silver, /datum/material/gold)
 	description = "Offer a [initial(required_material_type.name)] [initial(required_weapon_type.name)] at the Chapel altar."
 
-/// Returns whether an item is the selected forged weapon made from the selected material.
-/datum/ceremonial_objective/offering/armaments/is_valid_offering(obj/item/offered_item)
+/// Returns whether an item is the selected forged weapon made from the right material.
+/datum/ceremonial_objective/offering/silver_weapon/is_valid_offering(obj/item/offered_item)
 	if(!istype(offered_item, required_weapon_type))
 		return FALSE
 	return offered_item.custom_materials?[GET_MATERIAL_REF(required_material_type)]

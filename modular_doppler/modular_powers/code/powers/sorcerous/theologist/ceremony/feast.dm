@@ -10,9 +10,9 @@
 	/// Whether this objective is currently accumulating time.
 	var/tracking_feast = FALSE
 
-/// Fine dining only.
+/// Fine dining or binge eaters only.
 /datum/ceremonial_objective/feast/eligible()
-	return HAS_PERSONALITY(holder, /datum/personality/gourmand)
+	return HAS_PERSONALITY(holder, /datum/personality/gourmand) || holder.has_quirk(/datum/quirk/voracious)
 
 /datum/ceremonial_objective/feast/New(datum/power/theologist/ceremony/new_ceremony_power)
 	. = ..()

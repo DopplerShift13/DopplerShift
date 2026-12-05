@@ -6,7 +6,7 @@
 /datum/ceremonial_objective/location/dorms4
 	name = "Escapism"
 	description = "Spend 10 minutes in Dormitory 4 (or just, the Dormitories in general)."
-	area_type = /area/station/commons/dorms
+	area_type = list(/area/station/commons/dorms)
 	location_name = "Dormitory 4"
 
 /// A joke's only funny if its not made too often. I don't want to code in rarity just for this edge-case.
