@@ -22,6 +22,7 @@ GLOBAL_LIST_INIT(ai_status_display_emotes, list(
 // Mapping from AI core display options to new status display icon states
 // This allows AI status displays to show the same choice as AI core displays
 GLOBAL_LIST_INIT(ai_core_to_status_display_mapping, list(
+	"4CA" = "ai_status_4CA",
 	"Alien" = "ai_status_alien",
 	"Angel" = "ai_status_angel",
 	"Banned" = "ai_status_banned",

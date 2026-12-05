@@ -127,10 +127,17 @@
 	sign_change_name = "Blank Sign"
 
 /obj/structure/sign/nanotrasen
+	name = "\improper 4CA logo sign"
+	sign_change_name = "National Logo - 4CA"
+	desc = "A sign with the 4th Celestial Alignment flag on it. Glory to the 4CA!"
+	icon_state = "nanotrasen"
+	is_editable = TRUE
+
+/obj/structure/sign/rnanotrasen
 	name = "\improper Nanotrasen logo sign"
 	sign_change_name = "Corporate Logo - Nanotrasen"
 	desc = "A sign with the Nanotrasen logo on it. Glory to Nanotrasen!"
-	icon_state = "nanotrasen"
+	icon_state = "rnanotrasen"
 	is_editable = TRUE
 
 /obj/structure/sign/logo
