@@ -8,6 +8,8 @@
 
 	/// The number of seconds the mob has retained a qualifying creative moodlet.
 	var/time_creative = 0
+	/// The number of seconds the mob must spend in the tracked area.
+	var/required_time = 600 SECONDS
 	/// Whether this objective is currently accumulating creative-enjoyment time.
 	var/tracking_creativity = FALSE
 	/// Creative moodlets which lack the art event flag but are given by the personality trait.
@@ -77,11 +79,12 @@
 		stop_tracking()
 		return
 
-	time_creative += seconds_per_tick
-	if(time_creative >= 5 MINUTES / 1 SECONDS)
+	// We multiply with seconds so we can use time defines in the required_time var.
+	time_creative += (seconds_per_tick * (1 SECONDS))
+	if(time_creative >= required_time)
 		complete()
 		stop_tracking()
 	SStgui.update_uis(ceremony_power)
 
 /datum/ceremonial_objective/creative/get_progress_text()
-	return "Time spent enjoying creative efforts: [round(time_creative)] seconds."
+	return "Time spent enjoying creative efforts: [round(time_creative / (1 SECONDS))] seconds."

@@ -13,23 +13,17 @@
 
 /// Returns whether the mob has Hallow available for this objective.
 /datum/ceremonial_objective/hallow/eligible()
-	return !!holder?.get_power(/datum/power/theologist/hallow)
+	return holder.get_power(/datum/power/theologist/hallow)
 
-/// Chooses an eligible Hallow recipe and registers its Hallow action listener.
+/// Chooses an eligible Hallow recipe and registers the conversion listener.
 /datum/ceremonial_objective/hallow/New(datum/power/theologist/ceremony/new_ceremony_power)
 	. = ..()
 	select_recipe()
-	var/datum/power/theologist/hallow/hallow_power = holder?.get_power(/datum/power/theologist/hallow)
-	var/datum/action/cooldown/power/theologist/hallow/hallow_action = hallow_power?.action_path
-	if(hallow_action)
-		RegisterSignal(hallow_action, COMSIG_THEOLOGIST_HALLOW_CONVERSION, PROC_REF(on_hallow_conversion))
+	RegisterSignal(holder, COMSIG_THEOLOGIST_HALLOW_CONVERSION, PROC_REF(on_hallow_conversion))
 
-/// Removes this objective's Hallow action listener.
+/// Removes the conversion listener.
 /datum/ceremonial_objective/hallow/Destroy()
-	var/datum/power/theologist/hallow/hallow_power = holder?.get_power(/datum/power/theologist/hallow)
-	var/datum/action/cooldown/power/theologist/hallow/hallow_action = hallow_power?.action_path
-	if(hallow_action)
-		UnregisterSignal(hallow_action, COMSIG_THEOLOGIST_HALLOW_CONVERSION)
+	UnregisterSignal(holder, COMSIG_THEOLOGIST_HALLOW_CONVERSION)
 	return ..()
 
 /// Selects a random Hallow conversion.

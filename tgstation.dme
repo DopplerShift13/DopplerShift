@@ -7757,6 +7757,7 @@
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\creative.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\exercise.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\feast.dm"
+#include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\flagellate.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\hallow.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\hug.dm"
 #include "modular_doppler\modular_powers\code\powers\sorcerous\theologist\ceremony\location.dm"

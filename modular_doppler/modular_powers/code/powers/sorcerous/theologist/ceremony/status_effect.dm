@@ -11,7 +11,7 @@
 	/// The number of seconds the mob has spent under the required effect.
 	var/time_affected = 0
 	/// The number of seconds required to complete this objective.
-	var/required_time = 5 MINUTES / 1 SECONDS
+	var/required_time = 6 MINUTES
 	/// Whether this objective is currently accumulating status-effect time.
 	var/tracking_effect_time = FALSE
 
@@ -62,34 +62,39 @@
 
 /// Accumulates time while the mob has the required status effect.
 /datum/ceremonial_objective/status_effect/process(seconds_per_tick)
-	time_affected += seconds_per_tick
+	// We multiply with seconds so we can use time defines in the required_time var.
+	time_affected += (seconds_per_tick * (1 SECONDS))
 	if(time_affected >= required_time)
 		complete()
 		stop_tracking()
 	SStgui.update_uis(ceremony_power)
 
 /datum/ceremonial_objective/status_effect/get_progress_text()
-	return "Time spent [effect_name]: [round(time_affected)] seconds."
+	return "Time spent [effect_name]: [round(time_affected) / (1 SECONDS)] seconds."
+
+/// ==================================
+/// 		OBJECTIVES
+/// ==================================
 
 /*
  * Remain drunk for an extended period.
  */
 /datum/ceremonial_objective/status_effect/hedonism
 	name = "Hedonism"
-	description = "Be drunk for a total of 5 minutes."
+	description = "Be drunk for a total of 6 minutes."
 	required_effect = /datum/status_effect/inebriated/drunk
 	effect_name = "drunk"
 
-/// Only habitual drinkers
+/// Only habitual drinkers and people that heal from alcohol.
 /datum/ceremonial_objective/status_effect/hedonism/eligible()
-	return holder.has_quirk(/datum/quirk/item_quirk/addict/alcoholic) || HAS_PERSONALITY(holder, /datum/personality/bibulous)
+	return holder.has_quirk(/datum/quirk/item_quirk/addict/alcoholic) || HAS_PERSONALITY(holder, /datum/personality/bibulous) || holder.has_quirk(/datum/quirk/drunkhealing)
 
 /*
  * Remain drugged for an extended period.
  */
 /datum/ceremonial_objective/status_effect/substances
 	name = "Substances"
-	description = "Be drugged for a total of 5 minutes."
+	description = "Be drugged for a total of 6 minutes."
 	required_effect = /datum/status_effect/drugginess
 	effect_name = "drugged"
 
