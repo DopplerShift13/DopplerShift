@@ -10,7 +10,7 @@
 	action_path = /datum/action/cooldown/power/theologist/doctors_sight
 	value = 2
 
-	required_powers = list(/datum/power/theologist_root)
+	required_powers = list(/datum/power/theologist/root)
 	required_allow_subtypes = TRUE
 
 	menu_icon = 'icons/obj/clothing/glasses.dmi'
