@@ -24,7 +24,5 @@
 	if(has_been_imprinted)
 		return
 
-	// Should this adapt dynamically to cases where only one of
-	// `saved_identification` or `saved_job` are set? Is that even possible?
 	name = "[saved_identification]'s [initial_name] ([saved_job])"
 	has_been_imprinted = TRUE
