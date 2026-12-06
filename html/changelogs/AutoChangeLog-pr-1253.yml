@@ -1,7 +1,0 @@
-author: "TheOneAndOnlyCreeperJoe"
-delete-after: True
-changes:
-  - rscadd: "5 new powers, one each for Thaumaturge, Theologist, Cultivator, Aberrant and Imbued. All catered towards engaging folks in melee without needs to worry about being killed by projectiles, at the cost of making you not good or capable of hitting otehrs iwth projectiles."
-  - balance: "Theologist's Divine Protection now spends piety based on damage blocked and has been given a cap of 66%, rather than per second spent mitigation damage."
-  - balance: "Psyker's Deflect has less stamina consumption now and causes a bit less stress."
-  - balance: "Augmented's Precognition Eyes consume less stamina and less quality."
