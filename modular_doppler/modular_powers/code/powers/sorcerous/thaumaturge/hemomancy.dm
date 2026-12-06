@@ -173,15 +173,13 @@
 		return
 
 /// While this hand is held, it contributes +3 affinity to thaumaturge actions.
-/obj/item/melee/channel_blood/proc/on_thaumaturge_affinity_query(mob/living/source, datum/action/cooldown/power/thaumaturge/action)
+/obj/item/melee/channel_blood/proc/on_thaumaturge_affinity_query(mob/living/source, datum/power/thaumaturge/power, affinity_flat_modifiers, affinity_percentage_modifiers)
 	SIGNAL_HANDLER
-	if(!action)
-		return
-	action.affinity += 3
 
+	affinity_flat_modifiers += 3
 	// Checks if we're a hemophage and if so give a +1 bonus to affinity ontop of that.
 	if(ishemophage(source))
-		action.affinity += 1
+		affinity_flat_modifiers += 1
 
 // Handles blood draining and blocks default melee attack behavior.
 /obj/item/melee/channel_blood/pre_attack(atom/target, mob/living/user, list/modifiers, list/attack_modifiers)

@@ -53,7 +53,19 @@
 			if(held_item.affinity > highest_affinity)
 				highest_affinity = held_item.affinity
 
-	// Seed affinity and let external listeners influence affinity.
-	// Generally speaking you should only add and subtract to this number.
-	SEND_SIGNAL(user, COMSIG_THAUMATURGE_AFFINITY_QUERY, src)
+	/// Modifiers to affinity are passed through signal. Accepts numericals, fractions as percentages (additive only)
+	var/list/affinity_flat_modifiers = list()
+	var/list/affinity_percentage_modifiers = list()
+	SEND_SIGNAL(user, COMSIG_THAUMATURGE_AFFINITY_QUERY, src, affinity_flat_modifiers, affinity_percentage_modifiers)
+
+	/// Flats
+	for(var/flat_increase in affinity_flat_modifiers)
+		highest_affinity += flat_increase
+
+	/// Percentages
+	var/total_percentage_increase = 1 // sets the base which is 100%.
+	for(var/percentage_increase in affinity_percentage_modifiers)
+		total_percentage_increase += percentage_increase
+	highest_affinity *= total_percentage_increase
+
 	return max(0, highest_affinity)

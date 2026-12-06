@@ -189,7 +189,7 @@
 #define THAUMATURGE_HEMOMANCY_MAX_AFFINITY 6
 // How much blood cost scales from prep_cost (and UI display) for hemomancy.
 #define THAUMATURGE_HEMOMANCY_BLOOD_COST_MULTIPLIER 4
-/// Sent by thaumaturge get_affinity for external affinity riders: (datum/action/cooldown/power/thaumaturge/action)
+/// Sent by thaumaturge get_affinity for external affinity riders: (mob/living/source, datum/power/thaumaturge/power, affinity_flat_modifiers, affinity_percentage_modifiers)
 #define COMSIG_THAUMATURGE_AFFINITY_QUERY "thaumaturge_affinity_query"
 
 /**

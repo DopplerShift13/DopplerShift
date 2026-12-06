@@ -114,7 +114,7 @@
 */
 /// Gets and reutrns a mob's current highest affinity number.
 /datum/action/cooldown/power/thaumaturge/proc/get_affinity(mob/living/user)
-	var/datum/action/cooldown/power/thaumaturge/thaumaturge_power = origin_power
+	var/datum/power/thaumaturge/thaumaturge_power = origin_power
 	affinity = thaumaturge_power.get_affinity(user)
 	return affinity
 
