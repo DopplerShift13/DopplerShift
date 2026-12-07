@@ -3,6 +3,7 @@
 	desc = "A pouch for your (medi-)pens that goes in your pocket."
 	icon = 'modular_doppler/food_replicator/icons/pouch.dmi'
 	icon_state = "medipen_pouch"
+	slot_flags = ITEM_SLOT_POCKETS
 	w_class = WEIGHT_CLASS_NORMAL
 
 /obj/item/storage/pouch/cin_medipens/update_icon_state()
@@ -25,6 +26,7 @@
 	desc = "A medical case that goes in your pocket. Can be used to store things unrelated to medicine, except for guns, ammo and raw materials."
 	icon = 'modular_doppler/food_replicator/icons/pouch.dmi'
 	icon_state = "cfak"
+	slot_flags = ITEM_SLOT_POCKETS
 	w_class = WEIGHT_CLASS_NORMAL
 
 /obj/item/storage/pouch/cin_medkit/Initialize(mapload)
