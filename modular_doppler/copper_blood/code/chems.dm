@@ -18,7 +18,7 @@
 			affected_mob.adjustOxyLoss(3 * REM * seconds_per_tick, FALSE, required_biotype = affected_biotype, required_respiration_type = affected_respiration_type)
 			affected_mob.losebreath += 1 * REM * seconds_per_tick
 			. = UPDATE_MOB_HEALTH
-			if(prob(5))
+			if(prob(10))
 				to_chat(affected_mob, span_danger("You're finding it incredibly hard to breathe!"))
 
 // Silver-based medicine that would poison tizirans.
@@ -29,7 +29,7 @@
 			affected_mob.adjustOxyLoss(3 * REM * seconds_per_tick, FALSE, required_biotype = affected_biotype, required_respiration_type = affected_respiration_type)
 			affected_mob.losebreath += 1 * REM * seconds_per_tick
 			. = UPDATE_MOB_HEALTH
-			if(prob(5))
+			if(prob(10))
 				to_chat(affected_mob, span_danger("You're finding it incredibly hard to breathe!"))
 	return ..()
 
@@ -41,7 +41,7 @@
 			affected_mob.adjustOxyLoss(3 * REM * seconds_per_tick, FALSE, required_biotype = affected_biotype, required_respiration_type = affected_respiration_type)
 			affected_mob.losebreath += 1 * REM * seconds_per_tick
 			. = UPDATE_MOB_HEALTH
-			if(prob(5))
+			if(prob(10))
 				to_chat(affected_mob, span_danger("You're finding it incredibly hard to breathe!"))
 	return ..()
 
@@ -53,6 +53,6 @@
 			affected_mob.adjustOxyLoss(3 * REM * seconds_per_tick, FALSE, required_biotype = affected_biotype, required_respiration_type = affected_respiration_type)
 			affected_mob.losebreath += 1 * REM * seconds_per_tick
 			. = UPDATE_MOB_HEALTH
-			if(prob(5))
+			if(prob(10))
 				to_chat(affected_mob, span_danger("You're finding it incredibly hard to breathe!"))
 	return ..()
