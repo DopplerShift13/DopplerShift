@@ -32,3 +32,33 @@
     name = "Synth Oil"
     description = "The byproduct of synthetic lifeforms processing oil, giving it a blue hue."
     color = BLOOD_COLOR_SYNTHETIC
+
+// Lead wouldn't poison copper based blood.
+/datum/reagent/lead/on_mob_life(mob/living/carbon/victim)
+	if(islizard(victim))
+		return
+	return ..()
+
+// Silver however would poison copper based blood.
+/datum/reagent/silver/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
+	. = ..()
+	if(islizard(affected_mob))
+		if(!HAS_TRAIT(affected_mob, TRAIT_NOBREATH))
+			affected_mob.adjustOxyLoss(3 * REM * seconds_per_tick, FALSE, required_biotype = affected_biotype, required_respiration_type = affected_respiration_type)
+			affected_mob.losebreath += 1 * REM * seconds_per_tick
+			. = UPDATE_MOB_HEALTH
+			if(prob(5))
+				to_chat(affected_mob, span_danger("You feel a horrible thickness in your blood."))
+
+
+// Also silver adjacent.
+/datum/reagent/medicine/c2/lenturi/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
+	if(islizard(affected_mob) && prob(50))
+		holder.add_reagent(/datum/reagent/silver, pick(0.4,0.8))
+	return ..()
+
+// See above.
+/datum/reagent/toxin/formaldehyde/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
+	if(islizard(affected_mob) && prob(50))
+		holder.add_reagent(/datum/reagent/silver, pick(0.4,0.8))
+	return ..()
