@@ -1812,6 +1812,17 @@
 	},
 /turf/open/floor/wood/parquet,
 /area/awaymission/tranquildrop)
+"rb" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/wood,
+/obj/item/stack/sheet/mineral/wood/fifty{
+	pixel_y = 14;
+	pixel_x = -4
+	},
+/turf/open/floor/wood/parquet,
+/area/awaymission/tranquildrop)
 "rd" = (
 /obj/machinery/door/airlock/wood,
 /turf/open/floor/wood/large,
@@ -2345,9 +2356,6 @@
 	dir = 6
 	},
 /obj/structure/table/wood,
-/obj/item/lighter{
-	pixel_y = 6
-	},
 /turf/open/floor/wood/parquet,
 /area/awaymission/tranquildrop)
 "wl" = (
@@ -2534,6 +2542,10 @@
 	},
 /obj/item/lighter{
 	pixel_y = 6
+	},
+/obj/item/lighter{
+	pixel_y = 6;
+	pixel_x = 8
 	},
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop)
@@ -11608,7 +11620,7 @@ AL
 Ba
 AL
 Qm
-Eh
+rb
 su
 AX
 AX
