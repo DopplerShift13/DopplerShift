@@ -34,7 +34,7 @@
 			SPECIES_PERK_NAME = "Tough Scales",
 			SPECIES_PERK_DESC = "The hardened scales of lizardfolk let them shrug off wounds and \
 				injuries that other people would fall to due their innate 15% resistance to \
-				damage.
+				damage."
 		)
 	)
 

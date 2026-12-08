@@ -33,6 +33,10 @@
     description = "The byproduct of synthetic lifeforms processing oil, giving it a blue hue."
     color = BLOOD_COLOR_SYNTHETIC
 
+/*
+	Edits belows are for tizirans being poisoned by silver and being immune to lead.
+*/
+
 // Lead wouldn't poison copper based blood.
 /datum/reagent/lead/on_mob_life(mob/living/carbon/victim)
 	if(islizard(victim))
@@ -49,13 +53,6 @@
 			. = UPDATE_MOB_HEALTH
 			if(prob(5))
 				to_chat(affected_mob, span_danger("You feel a horrible thickness in your blood."))
-
-
-// Also silver adjacent.
-/datum/reagent/medicine/c2/lenturi/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
-	if(islizard(affected_mob) && prob(50))
-		holder.add_reagent(/datum/reagent/silver, pick(0.4,0.8))
-	return ..()
 
 // See above.
 /datum/reagent/toxin/formaldehyde/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
