@@ -1,4 +1,4 @@
-/area/awaymission/tranquildrop
+/area/awaymission/tranquildrop //Doppler event map by CelineTheYeen. Spa resort on Truth and a few adjacent areas.
 	name = "The Tranquil Drop"
 	icon_state = "away"
 	static_lighting = FALSE
