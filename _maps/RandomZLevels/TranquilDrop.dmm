@@ -179,6 +179,13 @@
 	icon_state = "grass1"
 	},
 /area/awaymission/tranquildrop/outside)
+"bH" = (
+/obj/docking_port/stationary{
+	shuttle_id = "whiteship_event";
+	dir = 4
+	},
+/turf/open/floor/plating/aluminum,
+/area/awaymission/tranquildrop/outside)
 "bK" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
@@ -805,6 +812,12 @@
 /obj/machinery/light/warm/dim/directional/west,
 /turf/open/floor/carpet/black,
 /area/awaymission/tranquildrop)
+"ih" = (
+/obj/docking_port/stationary{
+	shuttle_id = "whiteship_event"
+	},
+/turf/open/floor/plating/aluminum,
+/area/awaymission/tranquildrop/outside)
 "im" = (
 /obj/structure/cable,
 /turf/open/floor/wood/large,
@@ -1649,11 +1662,6 @@
 	},
 /turf/open/floor/carpet/red,
 /area/awaymission/tranquildrop)
-"pk" = (
-/obj/structure/cable,
-/obj/structure/sign/warning/electric_shock/directional/west,
-/turf/open/floor/engine/hull/metal_plating,
-/area/awaymission/tranquildrop/outside)
 "pl" = (
 /obj/structure/flora/bush/pointy/style_random,
 /turf/open/floor/grass{
@@ -2047,6 +2055,18 @@
 "sV" = (
 /obj/structure/flora/grass/both/style_random,
 /turf/open/floor/fake_snow,
+/area/awaymission/tranquildrop/outside)
+"tc" = (
+/obj/structure/cable,
+/obj/structure/sign/warning/electric_shock/directional/west,
+/turf/open/floor/engine/hull/metal_plating,
+/area/awaymission/tranquildrop/outside)
+"td" = (
+/obj/docking_port/stationary{
+	shuttle_id = "whiteship_event";
+	dir = 2
+	},
+/turf/open/floor/plating/aluminum,
 /area/awaymission/tranquildrop/outside)
 "tg" = (
 /obj/structure/railing{
@@ -3680,7 +3700,8 @@
 /area/awaymission/tranquildrop)
 "IE" = (
 /obj/docking_port/stationary{
-	shuttle_id = whiteship_event
+	shuttle_id = "whiteship_event";
+	dir = 8
 	},
 /turf/open/floor/plating/aluminum,
 /area/awaymission/tranquildrop/outside)
@@ -17974,7 +17995,7 @@ zo
 RI
 pO
 pO
-pk
+tc
 pO
 BM
 BM
@@ -20478,7 +20499,7 @@ HR
 sf
 pO
 pO
-pk
+tc
 pO
 BM
 BM
@@ -20936,7 +20957,7 @@ AD
 AD
 AD
 AD
-IE
+bH
 AD
 AD
 AD
@@ -22481,7 +22502,7 @@ BM
 BM
 um
 jB
-IE
+td
 AD
 AD
 AD
@@ -22515,7 +22536,7 @@ AD
 AD
 AD
 AD
-IE
+ih
 rt
 IN
 BM
