@@ -63,11 +63,10 @@
 /turf/open/floor/fake_snow,
 /area/awaymission/tranquildrop)
 "aC" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/style_random,
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass{
 	icon_state = "grass3"
 	},
@@ -115,8 +114,8 @@
 /turf/open/floor/grass/fairy/icemoon,
 /area/awaymission/tranquildrop/outside)
 "bf" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/leavy/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "bg" = (
@@ -235,10 +234,8 @@
 /turf/open/floor/iron/smooth_large,
 /area/awaymission/tranquildrop)
 "ch" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "ci" = (
@@ -249,9 +246,9 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop/outside)
 "co" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/reed/style_random,
 /obj/structure/flora/bush/flowers_pp/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "ct" = (
@@ -294,8 +291,8 @@
 /turf/open/floor/wood/tile,
 /area/awaymission/tranquildrop)
 "cD" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/flowers_yw/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "cK" = (
@@ -335,10 +332,8 @@
 /turf/open/floor/iron/colony/bolts,
 /area/awaymission/tranquildrop/outside)
 "de" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
 /obj/structure/flora/bush/flowers_yw/style_random,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "dh" = (
@@ -354,10 +349,8 @@
 /turf/open/floor/iron/cafeteria,
 /area/awaymission/tranquildrop)
 "dk" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
-/obj/structure/window/reinforced/plasma,
+/obj/structure/window/plasma/spawner/directional/east,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "dq" = (
@@ -403,23 +396,17 @@
 /turf/open/floor/iron/diagonal,
 /area/awaymission/tranquildrop)
 "eh" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/leavy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "ei" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "ej" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass{
 	icon_state = "grass2"
 	},
@@ -469,7 +456,7 @@
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop)
 "eC" = (
-/obj/structure/window/reinforced/plasma,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "eF" = (
@@ -664,10 +651,8 @@
 /turf/open/floor/wood,
 /area/awaymission/tranquildrop)
 "gs" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "gx" = (
@@ -701,8 +686,8 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop)
 "gY" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/lavendergrass/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "hi" = (
@@ -739,10 +724,8 @@
 /turf/open/floor/iron/colony/white/bolts/nanocarbon,
 /area/awaymission/tranquildrop/outside)
 "hr" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/leavy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass{
 	icon_state = "grass2"
 	},
@@ -977,13 +960,9 @@
 /turf/open/floor/wood/tile,
 /area/awaymission/tranquildrop/outside)
 "jp" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/east,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "jq" = (
@@ -1191,13 +1170,9 @@
 /turf/open/floor/iron/white/textured_large,
 /area/awaymission/tranquildrop)
 "lv" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "lB" = (
@@ -1350,13 +1325,9 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop)
 "mH" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/lavendergrass/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "mL" = (
@@ -1669,11 +1640,9 @@
 	},
 /area/awaymission/tranquildrop/outside)
 "pn" = (
-/obj/structure/window/reinforced/plasma,
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
 /obj/structure/flora/bush/sunny/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass{
 	icon_state = "grass2"
 	},
@@ -1753,9 +1722,9 @@
 /turf/open/floor/iron/white/smooth_large,
 /area/awaymission/tranquildrop)
 "qd" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/reed/style_random,
 /obj/structure/flora/bush/flowers_yw/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "qg" = (
@@ -1767,8 +1736,8 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop/outside)
 "qi" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/flowers_pp/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "qm" = (
@@ -1823,10 +1792,8 @@
 /turf/open/floor/wood/tile,
 /area/awaymission/tranquildrop)
 "qT" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/sunny/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "qW" = (
@@ -1892,8 +1859,8 @@
 /turf/open/floor/iron/colony/white/bolts/nanocarbon,
 /area/awaymission/tranquildrop/outside)
 "ru" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass{
 	icon_state = "grass1"
 	},
@@ -1986,6 +1953,11 @@
 "sg" = (
 /turf/open/floor/eighties,
 /area/awaymission/tranquildrop/gas_station)
+"sk" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/weather/snow,
+/turf/open/floor/engine/hull/metal_plating,
+/area/awaymission/tranquildrop/outside)
 "sl" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
@@ -2059,6 +2031,7 @@
 "tc" = (
 /obj/structure/cable,
 /obj/structure/sign/warning/electric_shock/directional/west,
+/obj/effect/turf_decal/weather/snow,
 /turf/open/floor/engine/hull/metal_plating,
 /area/awaymission/tranquildrop/outside)
 "td" = (
@@ -2205,8 +2178,8 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/awaymission/tranquildrop)
 "ur" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/flowers_br/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "uu" = (
@@ -2421,10 +2394,8 @@
 /turf/open/floor/iron/smooth_large,
 /area/awaymission/tranquildrop)
 "wK" = (
-/obj/structure/window/reinforced/plasma,
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
+/obj/structure/window/plasma/spawner/directional/south,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "wM" = (
@@ -2465,8 +2436,8 @@
 /turf/open/floor/fake_snow,
 /area/awaymission/tranquildrop/outside)
 "xb" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass{
 	icon_state = "grass3"
 	},
@@ -2814,8 +2785,8 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop/outside)
 "Aw" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Ax" = (
@@ -2890,11 +2861,9 @@
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop)
 "Bb" = (
-/obj/structure/window/reinforced/plasma,
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Bd" = (
@@ -3103,13 +3072,9 @@
 /turf/open/floor/iron/colony/bolts,
 /area/awaymission/tranquildrop/outside)
 "Do" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/flowers_pp/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Ds" = (
@@ -3192,10 +3157,8 @@
 /turf/open/floor/wood/tile,
 /area/awaymission/tranquildrop)
 "DV" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/flowers_pp/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "DW" = (
@@ -3208,10 +3171,8 @@
 /turf/open/floor/iron/colony/bolts,
 /area/awaymission/tranquildrop/outside)
 "DX" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/flowers_yw/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Ea" = (
@@ -3269,9 +3230,7 @@
 /turf/open/floor/iron/dark/textured_half,
 /area/awaymission/tranquildrop)
 "Eq" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
+/obj/structure/window/plasma/spawner/directional/east,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Eu" = (
@@ -3555,8 +3514,8 @@
 /turf/open/floor/iron/freezer,
 /area/awaymission/tranquildrop)
 "Ha" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/stalky/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Hl" = (
@@ -3663,10 +3622,8 @@
 /turf/open/floor/grass/fairy/icemoon,
 /area/awaymission/tranquildrop/outside)
 "HW" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/leavy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass{
 	icon_state = "grass3"
 	},
@@ -3863,8 +3820,8 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop)
 "Kf" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Kh" = (
@@ -3898,12 +3855,8 @@
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop)
 "KG" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/east,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "KM" = (
@@ -3911,10 +3864,8 @@
 /turf/open/floor/fake_snow,
 /area/awaymission/tranquildrop/outside)
 "KO" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/flowers_yw/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass{
 	icon_state = "grass3"
 	},
@@ -4010,13 +3961,9 @@
 /turf/open/floor/iron/diagonal,
 /area/awaymission/tranquildrop)
 "LF" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
 /obj/structure/flora/bush/flowers_br/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
+/obj/structure/window/plasma/spawner/directional/east,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "LH" = (
@@ -4024,10 +3971,8 @@
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop/employee_housing)
 "LP" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass{
 	icon_state = "grass2"
 	},
@@ -4110,10 +4055,8 @@
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop/employee_housing)
 "MM" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
 /obj/structure/flora/bush/lavendergrass/style_random,
+/obj/structure/window/plasma/spawner/directional/east,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "MN" = (
@@ -4150,10 +4093,8 @@
 /turf/open/floor/iron/freezer,
 /area/awaymission/tranquildrop)
 "Nc" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Nf" = (
@@ -4648,10 +4589,8 @@
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "RH" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/flowers_br/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "RI" = (
@@ -4745,16 +4684,14 @@
 /turf/open/floor/carpet/black,
 /area/awaymission/tranquildrop)
 "SG" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/sunny/style_random,
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "SH" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/sunny/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "SJ" = (
@@ -4970,18 +4907,16 @@
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop/employee_housing)
 "Vb" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/stalky/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass{
 	icon_state = "grass1"
 	},
 /area/awaymission/tranquildrop/outside)
 "Vd" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 4
-	},
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/flowers_br/style_random,
+/obj/structure/window/plasma/spawner/directional/east,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Vh" = (
@@ -5083,8 +5018,8 @@
 /turf/closed/wall/mineral/abductor,
 /area/awaymission/tranquildrop/outside)
 "Wt" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/lavendergrass/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass{
 	icon_state = "grass3"
 	},
@@ -5271,9 +5206,9 @@
 /turf/open/floor/wood/tile,
 /area/awaymission/tranquildrop)
 "XT" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/sunny/style_random,
 /obj/structure/flora/bush/stalky/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass{
 	icon_state = "grass1"
 	},
@@ -5344,10 +5279,8 @@
 	},
 /area/awaymission/tranquildrop)
 "YH" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 8
-	},
 /obj/structure/flora/bush/pointy/style_random,
+/obj/structure/window/plasma/spawner/directional/west,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "YI" = (
@@ -5400,9 +5333,9 @@
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "Zh" = (
-/obj/structure/window/reinforced/plasma,
 /obj/structure/flora/bush/stalky/style_random,
 /obj/structure/flora/bush/sparsegrass/style_random,
+/obj/structure/window/plasma/spawner/directional/south,
 /turf/open/floor/grass{
 	icon_state = "grass2"
 	},
@@ -5494,10 +5427,8 @@
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop/outside)
 "ZQ" = (
-/obj/structure/window/reinforced/plasma{
-	dir = 1
-	},
 /obj/structure/flora/bush/lavendergrass/style_random,
+/obj/structure/window/plasma/spawner/directional/north,
 /turf/open/floor/grass,
 /area/awaymission/tranquildrop/outside)
 "ZR" = (
@@ -17993,8 +17924,8 @@ zE
 Od
 zo
 RI
-pO
-pO
+sk
+sk
 tc
 pO
 BM
@@ -20497,10 +20428,10 @@ OH
 AY
 HR
 sf
-pO
-pO
+sk
+sk
 tc
-pO
+sk
 BM
 BM
 BM
