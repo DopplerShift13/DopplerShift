@@ -1833,7 +1833,9 @@
 /area/awaymission/tranquildrop/outside)
 "pO" = (
 /obj/structure/cable,
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "pP" = (
 /obj/item/storage/box/matches,
@@ -2116,7 +2118,9 @@
 "sk" = (
 /obj/structure/cable,
 /obj/effect/turf_decal/weather/snow,
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "sl" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -2198,7 +2202,9 @@
 /obj/structure/cable,
 /obj/structure/sign/warning/electric_shock/directional/west,
 /obj/effect/turf_decal/weather/snow,
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "td" = (
 /obj/docking_port/stationary{
@@ -2784,7 +2790,9 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
 	},
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "yr" = (
 /obj/effect/turf_decal/siding/wood{
@@ -3269,6 +3277,11 @@
 	},
 /turf/open/floor/iron/checker,
 /area/awaymission/tranquildrop/gas_station)
+"Cy" = (
+/obj/structure/fluff/fake_scrubber,
+/obj/machinery/light/directional/east,
+/turf/open/floor/stone,
+/area/awaymission/tranquildrop)
 "CB" = (
 /obj/structure/sign/painting/library{
 	pixel_x = -32
@@ -3379,7 +3392,9 @@
 	},
 /obj/structure/sign/warning/electric_shock/directional/north,
 /obj/structure/cable,
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "DE" = (
 /obj/structure/reagent_dispensers/water_cooler,
@@ -3669,7 +3684,9 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 9
 	},
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "FR" = (
 /obj/effect/turf_decal/siding/wood{
@@ -3699,12 +3716,6 @@
 /obj/structure/cable,
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop)
-"Gd" = (
-/obj/machinery/door/poddoor/shutters/indestructible,
-/turf/open/floor/iron/colony/white/bolts/nanocarbon{
-	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
-	},
-/area/awaymission/tranquildrop/outside)
 "Gf" = (
 /obj/structure/chair/sofa/bench/left{
 	dir = 1
@@ -3789,7 +3800,9 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 6
 	},
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "GU" = (
 /obj/structure/shelf,
@@ -4050,11 +4063,6 @@
 "Jj" = (
 /obj/machinery/light/warm/dim/directional/east,
 /turf/open/floor/carpet/black,
-/area/awaymission/tranquildrop)
-"Jl" = (
-/obj/structure/fluff/fake_scrubber,
-/obj/machinery/light/directional/east,
-/turf/open/floor/stone,
 /area/awaymission/tranquildrop)
 "Jq" = (
 /obj/structure/sign/departments/restroom/directional/west,
@@ -4925,7 +4933,9 @@
 "Rr" = (
 /obj/structure/sign/warning/electric_shock/directional/south,
 /obj/structure/cable,
-/turf/open/floor/engine/hull/metal_plating,
+/turf/open/floor/engine/hull/metal_plating{
+	initial_gas_mix = "TEMP=265.7"
+	},
 /area/awaymission/tranquildrop/outside)
 "Rt" = (
 /obj/structure/chair/wood{
@@ -5820,6 +5830,12 @@
 /obj/item/pizzabox/vegetable,
 /turf/open/floor/iron/checker,
 /area/awaymission/tranquildrop/gas_station)
+"Zw" = (
+/obj/machinery/door/poddoor/shutters/indestructible,
+/turf/open/floor/iron/colony/white/bolts/nanocarbon{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
+/area/awaymission/tranquildrop/outside)
 "Zx" = (
 /obj/item/kirbyplants/organic/plant12{
 	pixel_x = -8
@@ -10071,7 +10087,7 @@ BM
 Qm
 vo
 vo
-Jl
+Cy
 gT
 Ly
 Ly
@@ -18230,8 +18246,8 @@ HG
 HG
 "}
 (88,1,1) = {"
-Gd
-Gd
+Zw
+Zw
 rG
 rG
 rG
