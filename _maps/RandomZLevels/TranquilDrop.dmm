@@ -184,7 +184,7 @@
 /area/awaymission/tranquildrop/outside)
 "bH" = (
 /obj/docking_port/stationary{
-	shuttle_id = "whiteship_event";
+	shuttle_id = "whiteship_away";
 	dir = 4
 	},
 /turf/open/floor/plating/aluminum,
@@ -832,7 +832,7 @@
 /area/awaymission/tranquildrop)
 "ih" = (
 /obj/docking_port/stationary{
-	shuttle_id = "whiteship_event"
+	shuttle_id = "whiteship_away"
 	},
 /turf/open/floor/plating/aluminum,
 /area/awaymission/tranquildrop/outside)
@@ -2099,7 +2099,7 @@
 /area/awaymission/tranquildrop/outside)
 "td" = (
 /obj/docking_port/stationary{
-	shuttle_id = "whiteship_event";
+	shuttle_id = "whiteship_away";
 	dir = 2
 	},
 /turf/open/floor/plating/aluminum,
@@ -3739,7 +3739,7 @@
 /area/awaymission/tranquildrop)
 "IE" = (
 /obj/docking_port/stationary{
-	shuttle_id = "whiteship_event";
+	shuttle_id = "whiteship_away";
 	dir = 8
 	},
 /turf/open/floor/plating/aluminum,

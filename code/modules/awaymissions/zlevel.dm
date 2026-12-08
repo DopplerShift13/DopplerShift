@@ -77,9 +77,6 @@ GLOBAL_LIST_INIT(potentialConfigRandomZlevels, generate_map_list_from_directory(
 	name = "Underground Outpost 45 away spawn"
 	id = AWAYSTART_UNDERGROUND
 
-/obj/effect/landmark/awaystart/tranquildrop
-	name = "The Tranquil Drop away spawn"
-	id = AWAYSTART_TRANQUILDROP
 
 /proc/generateMapList(filename)
 	. = list()

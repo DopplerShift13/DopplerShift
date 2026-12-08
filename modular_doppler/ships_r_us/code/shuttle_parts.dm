@@ -58,7 +58,7 @@
 	desc = "Used to control the ship its currently in, ideally."
 	circuit = /obj/item/circuitboard/computer/personally_bought
 	shuttleId = "shuttle_personal"
-	possible_destinations = "whiteship_event;whiteship_away;whiteship_home;whiteship_z4;whiteship_waystation;whiteship_lavaland;personal_ship_custom;monestary_dock"
+	possible_destinations = "whiteship_away;whiteship_home;whiteship_z4;whiteship_waystation;whiteship_lavaland;personal_ship_custom;monestary_dock"
 	/// What our GPS tag name is
 	var/shuttle_gps_tag = "Shuttle Homing Beacon"
 

@@ -18,3 +18,7 @@
 /area/awaymission/tranquildrop/employee_housing
 	name = "Employee Quarters"
 	icon_state = "awaycontent3"
+
+/obj/effect/landmark/awaystart/tranquildrop
+	name = "The Tranquil Drop away spawn"
+	id = AWAYSTART_TRANQUILDROP
