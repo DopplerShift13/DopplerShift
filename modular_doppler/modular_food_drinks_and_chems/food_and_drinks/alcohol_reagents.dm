@@ -866,9 +866,3 @@
 	quality = DRINK_GOOD
 	boozepwr = 30
 	taste_description = "light fruit essence and alcohol"
-
-// Silver drink is bad for tizirans.
-/datum/reagent/consumable/ethanol/patron/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
-	if(islizard(affected_mob) && prob(50))
-		holder.add_reagent(/datum/reagent/silver, pick(0.4,0.8))
-	return ..()

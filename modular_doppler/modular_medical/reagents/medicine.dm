@@ -181,9 +181,3 @@
 	. = ..()
 
 	REMOVE_TRAIT(affected_mob, TRAIT_AGEUSIA, REF(src))
-
-// Silver-based medicine that would poison tizirans.
-/datum/reagent/medicine/c2/lenturi/on_mob_life(mob/living/carbon/affected_mob, seconds_per_tick, times_fired)
-	if(islizard(affected_mob) && prob(50))
-		holder.add_reagent(/datum/reagent/silver, pick(0.4,0.8))
-	return ..()
