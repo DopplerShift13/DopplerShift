@@ -60,7 +60,9 @@
 "aB" = (
 /obj/item/food/meatclown,
 /obj/machinery/light/warm/dim/directional/south,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop)
 "aC" = (
 /obj/structure/flora/bush/style_random,
@@ -106,7 +108,9 @@
 /area/awaymission/tranquildrop/gas_station)
 "aX" = (
 /obj/structure/flora/rock/pile/icy/style_2,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "ba" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -200,7 +204,9 @@
 	dir = 8
 	},
 /obj/structure/flora/bush/snow/style_random,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "bN" = (
 /obj/machinery/vending/imported/marsian,
@@ -219,7 +225,9 @@
 /area/awaymission/tranquildrop)
 "bU" = (
 /obj/structure/sign/departments/restroom/directional/south,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "bZ" = (
 /obj/structure/flora/bush/sparsegrass/style_random,
@@ -303,6 +311,17 @@
 	},
 /turf/open/floor/iron/white/textured_large,
 /area/awaymission/tranquildrop)
+"cP" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/wood,
+/obj/item/stack/sheet/mineral/wood/fifty{
+	pixel_y = 14;
+	pixel_x = -4
+	},
+/turf/open/floor/wood/parquet,
+/area/awaymission/tranquildrop)
 "cT" = (
 /obj/structure/chair{
 	dir = 1
@@ -381,12 +400,16 @@
 /obj/structure/flora/bush/snow/style_random{
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "dQ" = (
 /obj/item/food/meatclown,
 /obj/machinery/light/warm/dim/directional/north,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop)
 "dV" = (
 /obj/effect/turf_decal/tile/yellow/diagonal_centre,
@@ -500,7 +523,9 @@
 /obj/structure/flora/tree/pine/style_random{
 	pixel_x = 16
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "eP" = (
 /obj/effect/turf_decal/siding/wood{
@@ -588,7 +613,9 @@
 /obj/structure/flora/grass/both/style_random{
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "fL" = (
 /obj/structure/chair/sofa/middle/maroon{
@@ -682,7 +709,9 @@
 /turf/open/floor/wood,
 /area/awaymission/tranquildrop)
 "gT" = (
-/obj/structure/curtain,
+/obj/structure/curtain{
+	can_atmos_pass = 0
+	},
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop)
 "gY" = (
@@ -737,7 +766,9 @@
 /area/awaymission/tranquildrop)
 "hB" = (
 /obj/item/food/meatclown,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop)
 "hE" = (
 /obj/structure/chair/wood{
@@ -762,7 +793,9 @@
 /obj/structure/flora/tree/dead/style_random{
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "hX" = (
 /obj/effect/turf_decal/tile/dark/diagonal_edge,
@@ -789,7 +822,9 @@
 	dir = 1
 	},
 /obj/structure/railing,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "id" = (
 /obj/machinery/light/warm/dim/directional/west,
@@ -932,7 +967,9 @@
 	pixel_y = 14
 	},
 /obj/structure/railing,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "je" = (
 /obj/structure/chair/sofa/bench/right{
@@ -942,7 +979,9 @@
 /area/awaymission/tranquildrop)
 "jh" = (
 /obj/structure/sign/warning/electric_shock/directional/south,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "ji" = (
 /obj/structure/chair/sofa/corp/left{
@@ -1021,7 +1060,9 @@
 /area/awaymission/tranquildrop/outside)
 "jT" = (
 /obj/structure/flora/tree/dead/style_random,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "jY" = (
 /obj/effect/turf_decal/siding/wood/corner{
@@ -1058,7 +1099,9 @@
 /area/awaymission/tranquildrop/employee_housing)
 "ko" = (
 /obj/structure/fluff/iced_abductor,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "kq" = (
 /obj/structure/fluff/fake_camera{
@@ -1126,7 +1169,9 @@
 /obj/structure/flora/tree/dead/style_random{
 	pixel_x = 16
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "kV" = (
 /obj/effect/turf_decal/siding/wood,
@@ -1164,7 +1209,9 @@
 /obj/structure/flora/tree/pine/style_random{
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "lt" = (
 /turf/open/floor/iron/white/textured_large,
@@ -1179,7 +1226,9 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "lC" = (
 /obj/effect/turf_decal/siding/wood{
@@ -1320,8 +1369,10 @@
 /turf/open/floor/carpet/black,
 /area/awaymission/tranquildrop)
 "mG" = (
-/obj/structure/curtain,
 /obj/machinery/light/floor,
+/obj/structure/curtain{
+	can_atmos_pass = 0
+	},
 /turf/open/floor/stone,
 /area/awaymission/tranquildrop)
 "mH" = (
@@ -1612,7 +1663,9 @@
 	dir = 8
 	},
 /obj/structure/flora/grass/both/style_random,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "pc" = (
 /obj/effect/turf_decal/siding/wood/corner{
@@ -1677,7 +1730,9 @@
 	pixel_x = 16;
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "pI" = (
 /obj/machinery/door/airlock/wood{
@@ -1729,7 +1784,9 @@
 /area/awaymission/tranquildrop/outside)
 "qg" = (
 /obj/structure/closet/crate/trashcart/filled,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "qh" = (
 /obj/structure/table,
@@ -1746,7 +1803,9 @@
 	},
 /obj/structure/flora/grass/both/style_random,
 /obj/structure/railing,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "qp" = (
 /obj/item/kirbyplants/organic/plant23{
@@ -1809,17 +1868,6 @@
 	buildstackamount = 0;
 	color = "#c45c57";
 	dir = 1
-	},
-/turf/open/floor/wood/parquet,
-/area/awaymission/tranquildrop)
-"rb" = (
-/obj/effect/turf_decal/siding/wood{
-	dir = 1
-	},
-/obj/effect/turf_decal/siding/wood,
-/obj/item/stack/sheet/mineral/wood/fifty{
-	pixel_y = 14;
-	pixel_x = -4
 	},
 /turf/open/floor/wood/parquet,
 /area/awaymission/tranquildrop)
@@ -1951,7 +1999,9 @@
 /area/awaymission/tranquildrop)
 "sa" = (
 /obj/structure/flora/tree/stump,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "sd" = (
 /obj/structure/bonfire/dense,
@@ -2008,7 +2058,9 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "sF" = (
 /obj/structure/table/reinforced/rglass,
@@ -2037,7 +2089,9 @@
 /area/awaymission/tranquildrop)
 "sV" = (
 /obj/structure/flora/grass/both/style_random,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "tc" = (
 /obj/structure/cable,
@@ -2441,7 +2495,9 @@
 /area/awaymission/tranquildrop)
 "wZ" = (
 /obj/structure/sign/poster/contraband/silver/directional/east,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "xb" = (
 /obj/structure/flora/bush/sparsegrass/style_random,
@@ -2455,7 +2511,9 @@
 	pixel_x = 16;
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "xp" = (
 /obj/effect/turf_decal/siding/wood{
@@ -2532,7 +2590,9 @@
 /area/awaymission/tranquildrop/outside)
 "yc" = (
 /obj/structure/flora/bush/snow/style_random,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "yd" = (
 /obj/structure/table/wood,
@@ -2660,7 +2720,9 @@
 /obj/structure/flora/tree/stump{
 	dir = 1
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "yT" = (
 /obj/structure/sign/painting/large/library,
@@ -2759,7 +2821,9 @@
 /area/awaymission/tranquildrop)
 "zS" = (
 /obj/structure/flora/rock/pile/icy,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "zY" = (
 /obj/structure/table/reinforced/titaniumglass,
@@ -2828,7 +2892,9 @@
 /area/awaymission/tranquildrop)
 "AO" = (
 /obj/structure/flora/rock/pile/style_2,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "AQ" = (
 /obj/effect/turf_decal/siding/wood,
@@ -2899,7 +2965,9 @@
 /area/awaymission/tranquildrop)
 "Bm" = (
 /obj/item/storage/toolbox/fishing,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "Br" = (
 /obj/effect/turf_decal/siding/wood{
@@ -2939,7 +3007,9 @@
 /turf/open/floor/carpet/red,
 /area/awaymission/tranquildrop)
 "BM" = (
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "BR" = (
 /obj/machinery/shower/directional/west,
@@ -3113,7 +3183,9 @@
 /obj/structure/railing{
 	pixel_y = 14
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "Dz" = (
 /obj/structure/chair/stool/bar/directional/north,
@@ -3873,7 +3945,9 @@
 /area/awaymission/tranquildrop/outside)
 "KM" = (
 /obj/item/crowbar/abductor,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "KO" = (
 /obj/structure/flora/bush/flowers_yw/style_random,
@@ -4048,7 +4122,9 @@
 /area/awaymission/tranquildrop)
 "ME" = (
 /obj/structure/flora/tree/pine/style_random,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "MF" = (
 /obj/effect/spawner/structure/window/ice,
@@ -4113,7 +4189,9 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 4
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "Nh" = (
 /obj/structure/closet/secure_closet/personal,
@@ -4256,7 +4334,9 @@
 /area/awaymission/tranquildrop/employee_housing)
 "OP" = (
 /obj/structure/fluff/fokoff_sign,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "OZ" = (
 /obj/structure/filingcabinet/white{
@@ -4294,10 +4374,12 @@
 /area/awaymission/tranquildrop)
 "Pi" = (
 /obj/structure/sign/warning/directional/east{
-	sign_change_name = "EMPLOYEES ONLY";
+	name = "EMPLOYEES ONLY";
 	desc = "A sign telling you you shouldn't go inside if you aren't an employee here. You probably aren't but chances are that won't stop you, will it?"
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "Pl" = (
 /obj/structure/table/reinforced/titaniumglass,
@@ -4384,7 +4466,9 @@
 /obj/structure/flora/tree/stump{
 	pixel_x = 16
 	},
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "PY" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -4647,7 +4731,9 @@
 	dir = 1
 	},
 /obj/structure/sign/poster/contraband/lusty_xenomorph/directional/north,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "Sv" = (
 /obj/structure/shelf,
@@ -4986,7 +5072,9 @@
 /area/awaymission/tranquildrop)
 "VI" = (
 /obj/structure/fluff/streetlamp,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "VJ" = (
 /obj/effect/turf_decal/siding/wood{
@@ -5029,6 +5117,13 @@
 "Wl" = (
 /turf/closed/wall/mineral/abductor,
 /area/awaymission/tranquildrop/outside)
+"Wo" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/item/kirbyplants/organic/plant21,
+/turf/open/floor/wood/tile,
+/area/awaymission/tranquildrop)
 "Wt" = (
 /obj/structure/flora/bush/lavendergrass/style_random,
 /obj/structure/window/plasma/spawner/directional/south,
@@ -5038,7 +5133,9 @@
 /area/awaymission/tranquildrop/outside)
 "Wv" = (
 /obj/item/fishing_rod/mob_fisher/athletic,
-/turf/open/floor/fake_snow,
+/turf/open/misc/asteroid/snow/temperatre{
+	initial_gas_mix = "o2=22;n2=82;TEMP=265.15"
+	},
 /area/awaymission/tranquildrop/outside)
 "Wy" = (
 /obj/machinery/light/dim/directional/west,
@@ -5071,8 +5168,10 @@
 /turf/open/floor/wood/parquet,
 /area/awaymission/tranquildrop)
 "WK" = (
-/obj/structure/curtain,
 /obj/structure/fluff/fake_scrubber,
+/obj/structure/curtain{
+	can_atmos_pass = 0
+	},
 /turf/open/floor/iron/smooth_large,
 /area/awaymission/tranquildrop)
 "WO" = (
@@ -5166,6 +5265,13 @@
 	dir = 5
 	},
 /turf/open/floor/carpet/royalblue,
+/area/awaymission/tranquildrop)
+"Xq" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/item/kirbyplants/organic/plant22,
+/turf/open/floor/wood/tile,
 /area/awaymission/tranquildrop)
 "Xs" = (
 /obj/effect/turf_decal/siding/wood{
@@ -11620,7 +11726,7 @@ AL
 Ba
 AL
 Qm
-rb
+cP
 su
 AX
 AX
@@ -15317,13 +15423,13 @@ BM
 BM
 Qm
 Qm
-MN
+Wo
 nF
 nF
 nF
 nF
 xp
-Ek
+Xq
 Qm
 Qm
 BM
@@ -21234,7 +21340,7 @@ BM
 BM
 BM
 BM
-qg
+BM
 BM
 BM
 BM
@@ -21375,7 +21481,7 @@ BM
 BM
 BM
 BM
-qg
+BM
 BM
 BM
 BM
