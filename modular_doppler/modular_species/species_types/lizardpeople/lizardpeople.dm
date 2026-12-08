@@ -33,7 +33,7 @@
 			SPECIES_PERK_ICON = FA_ICON_SHIELD,
 			SPECIES_PERK_NAME = "Tough Scales",
 			SPECIES_PERK_DESC = "The hardened scales of lizardfolk let them shrug off wounds and \
-				injuries that other people would fall to due the innate 15% resistance to \
+				injuries that other people would fall to due their innate 15% resistance to \
 				damage.
 		)
 	)
