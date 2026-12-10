@@ -8,7 +8,6 @@
 	\nYou cannot use firearms in alignment."
 	security_record_text = "Subject is extra resistant in alignment to firearms, but cannot wield them in that state."
 	security_threat = POWER_THREAT_MAJOR
-	mob_trait = TRAIT_NOGUNS
 	value = 2
 
 	required_powers = list(/datum/power/cultivator_root)
@@ -31,6 +30,8 @@
 	RegisterSignal(power_holder, COMSIG_CULTIVATOR_MODIFY_ALIGNMENT_ARMOR, PROC_REF(modify_alignment_armor))
 	RegisterSignal(power_holder, COMSIG_ATOM_PRE_BULLET_ACT, PROC_REF(block_critical_projectile))
 	RegisterSignals(power_holder, list(COMSIG_MOB_POWER_ADDED, COMSIG_MOB_POWER_REMOVED), PROC_REF(on_power_list_changed))
+	RegisterSignal(power_holder, COMSIG_CULTIVATOR_ALIGNMENT_ENABLED, PROC_REF(alignment_enabled))
+	RegisterSignal(power_holder, COMSIG_CULTIVATOR_ALIGNMENT_DISABLED, PROC_REF(alignment_disabled))
 
 /datum/power/cultivator/felled_not_by_cowards_means/post_add()
 	. = ..()
@@ -42,6 +43,12 @@
 		UnregisterSignal(power_holder, list(COMSIG_CULTIVATOR_MODIFY_ALIGNMENT_ARMOR, COMSIG_ATOM_PRE_BULLET_ACT, COMSIG_MOB_POWER_ADDED, COMSIG_MOB_POWER_REMOVED))
 		refresh_alignment_armor()
 	. = ..()
+
+/datum/power/cultivator/felled_not_by_cowards_means/proc/alignment_enabled(mob/source, datum/action/cooldown/power/cultivator/alignment/alignment)
+	ADD_TRAIT(source, TRAIT_NOGUNS, TRAIT_POWER)
+
+/datum/power/cultivator/felled_not_by_cowards_means/proc/alignment_disabled(mob/source, datum/action/cooldown/power/cultivator/alignment/alignment)
+	REMOVE_TRAIT(source, TRAIT_NOGUNS, TRAIT_POWER)
 
 /// Raises alignment armor targets before their difference from the user's worn armor is calculated.
 /datum/power/cultivator/felled_not_by_cowards_means/proc/modify_alignment_armor(datum/source, datum/action/cooldown/power/cultivator/alignment/alignment_action, list/armor_values)
