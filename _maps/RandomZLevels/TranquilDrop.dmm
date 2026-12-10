@@ -505,14 +505,9 @@
 /area/awaymission/tranquildrop)
 "ep" = (
 /obj/structure/shelf,
-/obj/item/fuel_pellet{
-	pixel_x = 3;
-	pixel_y = 12
-	},
-/obj/item/fuel_pellet{
-	pixel_x = -4;
-	pixel_y = -4
-	},
+/obj/effect/spawner/random/clothing/funny_hats,
+/obj/effect/spawner/random/clothing/funny_hats,
+/obj/effect/spawner/random/clothing/funny_hats,
 /turf/open/floor/iron/checker,
 /area/awaymission/tranquildrop/gas_station)
 "eq" = (
@@ -2691,6 +2686,13 @@
 	icon_state = "grass3"
 	},
 /area/awaymission/tranquildrop/outside)
+"xd" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/wood/large,
+/area/awaymission/tranquildrop/employee_housing)
 "xl" = (
 /obj/structure/flora/tree/dead/style_random{
 	pixel_x = 16;
@@ -3282,8 +3284,8 @@
 /area/awaymission/tranquildrop)
 "Cr" = (
 /obj/structure/table,
-/obj/machinery/microwave,
 /obj/effect/turf_decal/siding/wood,
+/obj/machinery/microwave/engineering/cell_included,
 /turf/open/floor/wood/large,
 /area/awaymission/tranquildrop/employee_housing)
 "Cs" = (
@@ -5375,6 +5377,13 @@
 /obj/structure/weightmachine,
 /turf/open/floor/iron/white/smooth_large,
 /area/awaymission/tranquildrop)
+"UN" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/structure/extinguisher_cabinet/directional/west,
+/turf/open/floor/wood/large,
+/area/awaymission/tranquildrop)
 "Va" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
@@ -6622,7 +6631,7 @@ BM
 BM
 BM
 BM
-BM
+ME
 BM
 BM
 BM
@@ -6763,13 +6772,13 @@ BM
 ME
 BM
 BM
-ME
 BM
 BM
-ME
 BM
 BM
-lr
+BM
+BM
+BM
 BM
 BM
 lr
@@ -6910,7 +6919,7 @@ BM
 BM
 BM
 BM
-BM
+hO
 BM
 BM
 BM
@@ -7047,7 +7056,7 @@ BM
 BM
 BM
 BM
-BM
+lr
 BM
 BM
 BM
@@ -7337,9 +7346,9 @@ BM
 ME
 BM
 BM
+BM
+BM
 lr
-BM
-BM
 BM
 yS
 BM
@@ -9877,7 +9886,7 @@ ud
 HJ
 eP
 ez
-rk
+UN
 Qm
 BM
 BM
@@ -11736,11 +11745,11 @@ tv
 MY
 Qm
 Xg
-yk
 BM
-ww
-QF
-yk
+BM
+BM
+BM
+BM
 BM
 BM
 BM
@@ -11878,11 +11887,11 @@ tT
 tT
 Qm
 Qm
-jj
-En
-io
-FU
-Dz
+yk
+BM
+ww
+QF
+yk
 BM
 BM
 BM
@@ -12020,10 +12029,10 @@ tT
 tT
 Nh
 Qm
-tJ
-Vl
-tJ
-vu
+jj
+En
+io
+FU
 Dz
 BM
 BM
@@ -20943,7 +20952,7 @@ Af
 Xw
 Af
 Af
-Eg
+xd
 BA
 BA
 aJ
@@ -21095,7 +21104,7 @@ Af
 Af
 Af
 Af
-Eg
+xd
 iJ
 Af
 Af
