@@ -3583,6 +3583,7 @@
 /area/awaymission/tranquildrop/outside)
 "ED" = (
 /obj/machinery/light/directional/north,
+/obj/structure/cable,
 /turf/open/floor/plating/aluminum,
 /area/awaymission/tranquildrop/outside)
 "EI" = (
@@ -5500,6 +5501,7 @@
 /area/awaymission/tranquildrop/outside)
 "We" = (
 /obj/structure/closet/secure_closet/engineering_welding,
+/obj/structure/cable,
 /turf/open/floor/plating/aluminum,
 /area/awaymission/tranquildrop)
 "Wl" = (
@@ -14105,7 +14107,7 @@ jh
 Qm
 uE
 Ph
-qw
+zF
 Qm
 BM
 BM
