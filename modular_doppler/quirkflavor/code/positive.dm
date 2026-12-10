@@ -1,5 +1,5 @@
-/datum/quirk/chip_connector
-	medical_record_text = "Patient has a cybernetic implant on their back of their head that lets them install and remove skillchips at will."
+// /datum/quirk/chip_connector DOPPLER EDIT - Quirk is made redundant by a power which is effectively identical
+//	medical_record_text = "Patient has a cybernetic implant on their back of their head that lets them install and remove skillchips at will."
 
 /datum/quirk/chipped
 	medical_record_text = "Patient has a semi-permanent skillchip installed in their brain."
