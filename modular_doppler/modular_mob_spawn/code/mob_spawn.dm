@@ -19,6 +19,6 @@
 // as safety to make sure the correct appearance is applied
 /obj/effect/mob_spawn/ghost_role/human/create(mob/mob_possessor, newname)
 	. = ..()
-	var/mob/living/carbon/human/spawned_mob = .
+	var/mob/living/carbon/human/spawned_mob = .(mob_possessor, newname)
 	// Doing a full organ regeneration here wipes organ-based augments that were just granted on spawn by powers.
 	spawned_mob?.dna.species.regenerate_organs(spawned_mob, replace_current = FALSE, visual_only = TRUE)
