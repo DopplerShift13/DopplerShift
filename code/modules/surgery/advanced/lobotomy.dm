@@ -70,10 +70,12 @@
 	display_results(
 		user,
 		target,
+		/// DOPPLER EDIT START - Renaming Lobotomy
 		span_notice("You begin to perform an invasive repair on [target]'s brain..."),
 		span_notice("[user] begins to perform an invasive repair on [target]'s brain."),
 	/*	span_notice("You begin to perform a lobotomy on [target]'s brain..."),
-		span_notice("[user] begins to perform a lobotomy on [target]'s brain."), */ // DOPPLER SHIFT EDIT, Renaming Lobotomy
+		span_notice("[user] begins to perform a lobotomy on [target]'s brain."), */
+		/// DOPPLER EDIT END
 		span_notice("[user] begins to perform surgery on [target]'s brain."),
 	)
 	display_pain(target, "Your head pounds with unimaginable pain!")
