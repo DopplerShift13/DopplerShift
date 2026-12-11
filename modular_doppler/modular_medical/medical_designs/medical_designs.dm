@@ -89,4 +89,4 @@
 	departmental_flags = DEPARTMENT_BITFLAG_MEDICAL | DEPARTMENT_BITFLAG_SECURITY
 
 /datum/design/surgery/lobotomy
-	name = "Invasive Neurological Tissue Repair"
+	name = "Invasive Neurological Tissue Repair" // Renaming Lobotomy
