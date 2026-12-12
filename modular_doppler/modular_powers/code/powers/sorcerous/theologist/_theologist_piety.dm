@@ -23,7 +23,7 @@
 
 	// Clearly the Chaplain is VERY pious.
 	if(is_chaplain_job(attached_mob.mind?.assigned_role))
-		max_piety *= 2
+		max_piety *= THEOLOGIST_CHAPLAIN_MULT
 
 	RegisterWithParent()
 
@@ -94,6 +94,7 @@
 	piety = clamp(piety + amount, 0, cap_to)
 
 	theologist_ui?.maptext = FORMAT_PIETY_TEXT(piety)
+	return TRUE
 
 // UI Elements for Piety
 /atom/movable/screen/theologist_piety

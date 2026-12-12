@@ -4,7 +4,7 @@
 	Comes with an innate ability to drain blood from various things much like sanguine absorption. So you can aura-farm blood without needing to quite literally drink it.
 	Given the cultist stereotypes, your magic is also now affected by holy resistance.
 */
-/datum/power/thaumaturge_root/hemomancy
+/datum/power/thaumaturge/root/hemomancy
 	name = "Hemomancy"
 	desc = "You cast spells by channeling your blood. All your spells drain your blood when wielding them, usually 4 * the power's allocation cost, instead of using spell charges. \
 	Blood exceeding 110% of your natural blood threshold is consumed at higher rates to boost the affinity of your spells, empowering them to higher levels of Affinity, up to a maximum of 6. This does not trigger on spells that have a chance to refund charges based on affinity. \
@@ -16,17 +16,19 @@
 	value = 5
 	magic_flags = POWER_MAGIC_STANDARD | POWER_MAGIC_UNHOLY
 
-/datum/power/thaumaturge_root/hemomancy/post_add()
+/datum/power/thaumaturge/root/hemomancy/post_add()
 	if(!power_holder) // So it doesn't runtime at init
 		return
+	ADD_TRAIT(power_holder, TRAIT_DEEMED_UNHOLY, src)
 	// Spell preperation is so complicated we basically handle it all in a component, including the UI part.
 	power_holder.AddComponent(/datum/component/thaumaturge/hemomancy, power_holder)
 	. = ..()
 
-/datum/power/thaumaturge_root/hemomancy/remove()
+/datum/power/thaumaturge/root/hemomancy/remove()
 	. = ..()
 	if(!power_holder)
 		return
+	REMOVE_TRAIT(power_holder, TRAIT_DEEMED_UNHOLY, src)
 	var/tobedel = power_holder.GetComponent(/datum/component/thaumaturge/hemomancy)
 	QDEL_NULL(tobedel)
 
@@ -171,15 +173,13 @@
 		return
 
 /// While this hand is held, it contributes +3 affinity to thaumaturge actions.
-/obj/item/melee/channel_blood/proc/on_thaumaturge_affinity_query(mob/living/source, datum/action/cooldown/power/thaumaturge/action)
+/obj/item/melee/channel_blood/proc/on_thaumaturge_affinity_query(mob/living/source, datum/power/thaumaturge/power, affinity_flat_modifiers, affinity_percentage_modifiers)
 	SIGNAL_HANDLER
-	if(!action)
-		return
-	action.affinity += 3
 
+	affinity_flat_modifiers += 3
 	// Checks if we're a hemophage and if so give a +1 bonus to affinity ontop of that.
 	if(ishemophage(source))
-		action.affinity += 1
+		affinity_flat_modifiers += 1
 
 // Handles blood draining and blocks default melee attack behavior.
 /obj/item/melee/channel_blood/pre_attack(atom/target, mob/living/user, list/modifiers, list/attack_modifiers)

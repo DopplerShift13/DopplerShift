@@ -189,7 +189,7 @@
 #define THAUMATURGE_HEMOMANCY_MAX_AFFINITY 6
 // How much blood cost scales from prep_cost (and UI display) for hemomancy.
 #define THAUMATURGE_HEMOMANCY_BLOOD_COST_MULTIPLIER 4
-/// Sent by thaumaturge get_affinity for external affinity riders: (datum/action/cooldown/power/thaumaturge/action)
+/// Sent by thaumaturge get_affinity for external affinity riders: (mob/living/source, datum/power/thaumaturge/power, affinity_flat_modifiers, affinity_percentage_modifiers)
 #define COMSIG_THAUMATURGE_AFFINITY_QUERY "thaumaturge_affinity_query"
 
 /**
@@ -237,6 +237,9 @@
 // Maximum amount of Piety (chaplain gets double this amount)
 #define THEOLOGIST_PIETY_MAX 50
 
+// Max piety mult that the chaplain gets
+#define THEOLOGIST_CHAPLAIN_MULT 1.5
+
 // UI location of the Piety element
 #define THEOLOGIST_UI_SCREEN_LOC "WEST,CENTER-2:15"
 
@@ -244,15 +247,29 @@
 #define THEOLOGIST_ALT_UI_SCREEN_LOC "WEST+1,CENTER-2:15"
 
 // Trait made as to prevent duplicate smites.
-#define TRAIT_HAS_SMITING_STRIKE "has_smiting_strike"
+#define TRAIT_HAS_SMITE "has_smite"
+
+// The shared cooldown used by all smites when you land a succesful one.
+#define THEOLOGIST_SMITE_HIT_COOLDOWN (20 SECONDS)
+
+/// Fired by modular_doppler\modular_powers\code\powers\sorcerous\theologist\_theologist_root_twisted.dm to collect reductions to its healing threshold.
+/// Args: (list/healing_threshold_modifiers)
+#define COMSIG_THEOLOGIST_TWISTED_HEALING_THRESHOLD_MODIFIERS "theologist_twisted_healing_threshold_modifiers"
+
+/// Fired by modular_doppler\modular_powers\code\powers\sorcerous\theologist\holy_silver.dm to signal we're dealing bonus damage with it.
+/// Args: (mob/living/attacker, mob/living/target, amount, obj/item/silver_weapon, list/damage_modifiers)
+#define COMSIG_HOLY_SILVER_BONUS_DAMAGE "holy_silver_bonus_damage"
+
+/// Sent after Hallow successfully completes a conversion: (datum/hallow_conversion/recipe, piety_cost)
+#define COMSIG_THEOLOGIST_HALLOW_CONVERSION "theologist_hallow_conversion"
+
+/// Sent when we place a Smite onto an object.
+/// Args: (mob/living/owner, obj/item/object, /datum/action/cooldown/power/theologist/smite/smite_action)
+#define COMSIG_THEOLOGIST_CAST_SMITE "cast_smite"
 
 /// Fired by modular_doppler\modular_powers\code\powers\sorcerous\theologist\divine_protection.dm to collect applicable block chance modifiers.
 /// Args: (atom/movable/hitby, damage, attack_text, attack_type, armour_penetration, damage_type, list/block_chance_modifiers)
 #define COMSIG_THEOLOGIST_DIVINE_PROTECTION_MODIFIERS "theologist_divine_protection_modifiers"
-
-/// Fired by modular_doppler\modular_powers\code\powers\sorcerous\theologist\_theologist_root_twisted.dm to collect modifiers to damage conversion rates.
-/// Args: (list/twisted_conversion_modifiers)
-#define COMSIG_THEOLOGIST_TWISTED_CONVERSION_MODIFIERS "theologist_twisted_conversion_modifiers"
 
 // Standard Theologian costs
 #define THEOLOGIST_PIETY_TRIVIAL (THEOLOGIST_PIETY_MAX / 100)
@@ -260,6 +277,15 @@
 #define THEOLOGIST_PIETY_MODERATE (THEOLOGIST_PIETY_MAX / 5)
 #define THEOLOGIST_PIETY_MAJOR (THEOLOGIST_PIETY_MAX / 2)
 #define THEOLOGIST_PIETY_CRUSHING (THEOLOGIST_PIETY_MAX)
+
+// The Faithful Prayer bonus granted by each completed ceremonial objective.
+#define THEOLOGIST_CEREMONY_REWARD 5
+
+/// Return value used by Hallow conversions that cannot complete.
+
+/// Trait given to mobs by Powers to indicate they're 'unholy'. This is not to be confused with TRAIT_EVIL, which changes the mob's moods and behaviour and means they are truly evil.
+/// This is just the brand of shame regardless of if its deserved or not.
+#define TRAIT_DEEMED_UNHOLY "deemed_unholy"
 
 /**
  * RESONANT
