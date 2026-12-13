@@ -5,8 +5,8 @@
 */
 /datum/power/aberrant/hypercoelomocytosis_phenomenon
 	name = "Hypercoelomocytosis Phenomenon"
-	desc = "Your body can force a lost limb back out of its stump. Over 10 seconds, regrow a missing arm or leg at the cost of a moderate amount of hunger and some blood. Does not work on synthetic bodies."
-	security_record_text = "Subject can regrow lost limbs."
+	desc = "Your force a wave of coelemocytes to rapidly flood through your body. Over 10 seconds, regrow a missing arm or leg at the cost of a moderate amount of hunger and a bit of blood. Does not work on synthetic bodies."
+	security_record_text = "Subject can regrow lost limbs by uncontrolled biological processes."
 	value = 2
 	power_flags = POWER_HUMAN_ONLY
 	required_powers = list(/datum/power/aberrant/healing_factor, /datum/power/aberrant_root/monstrous)
