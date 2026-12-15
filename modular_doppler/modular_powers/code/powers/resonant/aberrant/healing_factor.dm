@@ -6,7 +6,7 @@
 	desc = "Your physical injuries heal without assistance. You heal 0.2 damage per second, randomly split between brute and burn damage while not in critical condition. Wounds such as bleeding still require medical treatment.\
 	\nThe more this power heals, the hungrier you become: every 4 health healed amounts to a trivial amount of hunger."
 	security_record_text = "Subject passively regenerates any injuries they sustain."
-	value = 4
+	value = 3
 	power_flags = POWER_HUMAN_ONLY | POWER_PROCESSES
 	required_powers = list(/datum/power/aberrant_root/monstrous)
 	magic_flags = NONE // non-magical
