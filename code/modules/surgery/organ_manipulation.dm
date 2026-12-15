@@ -207,6 +207,12 @@
 			span_notice("[user] begins to insert [tool] into [target]'s [target.parse_zone_with_bodypart(target_zone)]."),
 			span_notice("[user] begins to insert something into [target]'s [target.parse_zone_with_bodypart(target_zone)]."),
 		)
+		//DOPPLER EDIT ADDITION START - Mechanical surgery doesn't forcescream
+		var/obj/item/bodypart/limb = target.get_bodypart(target_zone)
+		if(limb?.bodytype & BODYTYPE_ROBOTIC)
+			display_pain(target, "You can feel something being placed in your [target.parse_zone_with_bodypart(target_zone)]!", TRUE)
+			return
+		//DOPPLER EDIT ADDITION END
 		display_pain(target, "You can feel something being placed in your [target.parse_zone_with_bodypart(target_zone)]!")
 
 
@@ -257,6 +263,12 @@
 					span_notice("[user] begins to extract [target_organ] from [target]'s [target.parse_zone_with_bodypart(target_zone)]."),
 					span_notice("[user] begins to extract something from [target]'s [target.parse_zone_with_bodypart(target_zone)]."),
 				)
+				//DOPPLER EDIT ADDITION START - Mechanical surgery doesn't forcescream
+				var/obj/item/bodypart/limb = target.get_bodypart(target_zone)
+				if(limb?.bodytype & BODYTYPE_ROBOTIC)
+					display_pain(target, "You can feel your [target_organ.name] being removed from your [target.parse_zone_with_bodypart(target_zone)]!", TRUE)
+					return
+				//DOPPLER EDIT ADDITION END
 				display_pain(target, "You can feel your [target_organ.name] being removed from your [target.parse_zone_with_bodypart(target_zone)]!")
 			else
 				return SURGERY_STEP_FAIL
@@ -283,6 +295,13 @@
 			span_notice("[user] inserts [tool] into [target]'s [target.parse_zone_with_bodypart(target_zone)]!"),
 			span_notice("[user] inserts something into [target]'s [target.parse_zone_with_bodypart(target_zone)]!"),
 		)
+		//DOPPLER EDIT ADDITION START - Mechanical surgery doesn't forcescream
+		var/obj/item/bodypart/limb = target.get_bodypart(target_zone)
+		if(limb?.bodytype & BODYTYPE_ROBOTIC)
+			display_pain(target, "Your [target.parse_zone_with_bodypart(target_zone)] throbs with pain as your new [tool.name] comes to life!", TRUE)
+			target_organ.on_surgical_insertion(user, target, target_zone, tool)
+			return
+		//DOPPLER EDIT ADDITION END
 		display_pain(target, "Your [target.parse_zone_with_bodypart(target_zone)] throbs with pain as your new [tool.name] comes to life!")
 		target_organ.on_surgical_insertion(user, target, target_zone, tool)
 
