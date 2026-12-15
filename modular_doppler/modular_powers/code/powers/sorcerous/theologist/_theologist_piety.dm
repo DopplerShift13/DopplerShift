@@ -33,6 +33,8 @@
 		install_piety_hud(parent)
 	else
 		RegisterSignal(attached_mob, COMSIG_MOB_HUD_CREATED, PROC_REF(on_hud_created))
+	if(HAS_TRAIT(attached_mob, TRAIT_BITRUNNER_AVATAR))
+		piety = max_piety // to prevent "meditate for 5 minutes in the starting room before each run" gameplay
 
 /datum/component/theologist_piety/UnregisterFromParent()
 	// UnregisterSignal(attached_mob, list(COMSIG_..., COMSIG_...))
