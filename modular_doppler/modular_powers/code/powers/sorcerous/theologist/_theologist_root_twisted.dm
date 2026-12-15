@@ -1,18 +1,18 @@
-/datum/power/theologist_root/twisted
+/datum/power/theologist/root/twisted
 	name = "A Burden Twisted"
-	desc = "Channel chaotic energies into another creature next to you. The target is healed in wildly varying amounts every few seconds, except for one randomly chosen damage-type (which cannot be suffocation, or it's currently highest damage taken). The target is then damaged for half the healed amount with the chosen damage-type. \
-	\nOnce you heal a target with A Burden Twisted, all further uses of A Burden Twisted on that target twist all damage into that type for 5 minutes. \
-	\nGives Piety proportional to the net-positive amount of damage healed. Works on synthetic bodyparts."
-	security_record_text = "Subject can rapidly transmute the wounds of a target into smaller, insubstantial wounds."
+	desc = "Channel a beam that adjust the target's body, twisting large injuries into smaller, insubstantial injuries. The beam persists so long as you remain adjacent to the target, regardless of your activities.\
+	\nA Burden Twisted heals any damage-type besides suffocation, with the healing amount scaling based on how much health is missing. This cannot heal a damage-type that only has 10% or less of the target's maximum health as damage, per damage-type. \
+	\nHalf the damage healed is dealt again as damage to a different type: this is divided by your healing modifiers (e.g 100% healing modifiers reduces the damage you would've dealt by half).\
+	\nGives Piety proportional to the net-positive amount of damage healed. Works on synthetic bodyparts, but cannot heal or deal toxins damage to a synthetic bodypart."
+	security_record_text = "Subject can rapidly transmute the injuries of a target into smaller, insubstantial injuries."
 	action_path = /datum/action/cooldown/power/theologist/theologist_root/twisted
 
 	value = 4
 
 /datum/action/cooldown/power/theologist/theologist_root/twisted
 	name = "A Burden Twisted"
-	desc = "Channel chaotic energies into another creature next to you. The target is healed in wildly varying amounts every few seconds, except for one randomly chosen damage-type (which cannot be suffocation, or it's currently highest damage taken). The target is then damaged for half the healed amount with the chosen damage-type. \
-	\nOnce you heal a target with A Burden Twisted, all further uses of A Burden Twisted on that target twist all damage into that type for 5 minutes. \
-	\nGives Piety proportional to the net-positive amount of damage healed. Works on synthetic bodyparts."
+	desc = "Heals a target's injuries and twists them into smaller ones. You repeatedly heal a random damage-type besides suffocation, dealing half the healing back again as a random, different damage-type.\
+	\nCannot heal damage-types that are less than 10% of the target's max health. Can heal synthetic bodyparts. Grants Piety based on the amount healed."
 	button_icon = 'icons/mob/actions/actions_cult.dmi'
 	button_icon_state = "hand"
 	cooldown_time = 150
@@ -22,53 +22,45 @@
 	target_self = FALSE
 	unset_after_click = TRUE
 
-	/// Minimum amount of healing per application (heal_tick_wait)
-	var/heal_min = 1
-	/// Maximum amount of healing per application (heal_tick_wait)
-	var/heal_max = 8
-	/// How much do we multiply the healing by and dish it out again as damage?
+	/// Healing applied per tick before health scaling and modifiers.
+	var/base_healing_amount = 8
+	/// The percentage floor on the healing, meaning it always heals this much minimum.
+	var/base_healing_floor = 0.1
+	/// The portion of healed damage transferred to another damage type.
 	var/heal_to_damage_ratio = 0.5
+	/// The max_health% threshold at which A Burden Twisted stops healing that damage-type.
+	var/damage_healing_threshold = 0.1
 	/// How long it takes to the tick each heal
 	var/heal_tick_wait = 2 SECONDS
-	/// Set this to a damage type to bypass random selection and the highest-damage restriction.
+	/// Set this to a damage type to override the automatic conversion destination.
 	var/fixed_damage_type
 	/// Tracks net-positive healing for piety.
 	var/healing_done = 0
 
-	/// How much healing is done on that tick. This is rolled each tick.
-	var/healing_amount
-
 	/// The beam effect when channeling
 	var/datum/beam/current_beam
-
-	/// The current target of the effect
+	/// The target whose dispel signal ends the current channel.
 	var/mob/living/current_target
-	/// The non-fixed conversion type being used by the current channel.
-	var/current_conversion_damage_type
 
 /datum/action/cooldown/power/theologist/theologist_root/twisted/use_action(mob/living/user, mob/living/target)
-	// We define the target just for the on_dispel listener
 	current_target = target
 	// Snapshot healing modifiers once for the entire channel.
 	snapshot_healing_multiplier(target)
 	// Because this proc channels in a loop, it won't get to the usual unset_click_ability() until after the effect resolves, so we have to run it here.
 	unset_click_ability(owner, FALSE)
 	owner.visible_message(span_warning("[owner.get_visible_name()] lays a hand on [target.get_visible_name()], twisting their injuries into other, smaller injuries!"), span_notice("You twist [target.get_visible_name()]'s injuries!"))
-	// Listeners for dispelling.
 	RegisterSignal(user, COMSIG_ATOM_DISPEL, PROC_REF(on_dispel))
 	RegisterSignal(target, COMSIG_ATOM_DISPEL, PROC_REF(on_dispel))
 	active = TRUE
 	// I am going to shamelessly steal the red meditation spotlight for a moment.
 	target.apply_status_effect(/datum/status_effect/spotlight_light/twisted, 1200)
-	current_beam = owner.Beam(target, icon_state = "light_beam", time = 120 SECONDS, maxdistance = target_range, beam_type = /obj/effect/ebeam/medical, beam_color = "#cf2525")
+	// Beam range uses a strict less-than check, while the channel permits targets at exactly target_range.
+	current_beam = owner.Beam(target, icon_state = "light_beam", time = 120 SECONDS, maxdistance = target_range + 1, beam_type = /obj/effect/ebeam/medical, beam_color = "#cf2525")
+	RegisterSignal(current_beam, COMSIG_QDELETING, PROC_REF(on_beam_destroyed))
 
 	// Does the healing and damage
 	while(active)
-		// Checks if we're interupted
-		if(!do_after(owner, heal_tick_wait, target = target))
-			break
-		// A dispel can occur while do_after is running, so check before applying another tick.
-		if(!active)
+		if(!do_after(owner, heal_tick_wait, target = target, timed_action_flags = IGNORE_USER_LOC_CHANGE | IGNORE_TARGET_LOC_CHANGE | IGNORE_HELD_ITEM | IGNORE_INCAPACITATED, extra_checks = CALLBACK(src, PROC_REF(is_channel_active))))
 			break
 		// Checks if our target is in range
 		if(target_range)
@@ -77,23 +69,22 @@
 			if(owner_turf && target_turf && get_dist(owner_turf, target_turf) > target_range)
 				owner.balloon_alert(owner, "Out of range!")
 				break // we use break here instead because we don't want to heal them anymore.
-		// Checks if there'sanything to heal
-		if(target.health >= target.maxHealth)
-			to_chat(owner, span_notice("Your target's health is full!"))
-			break
-		// Alright so we start checking if there's a suitable damage type to convert the healing into (usually yes)
-		var/damage_type = get_damage_type(target)
-		if(!damage_type)
-			to_chat(owner, span_notice("Your target has no suitable damage left to twist!"))
-			break
-		// The healing
-		healing_amount = rand(heal_min, heal_max) * healing_multiplier // rolls a random heal for that tick
-		var/healed_amount = heal_other_damage_types(target, damage_type)
-		if(!healed_amount)
+		var/list/damage_types_to_heal = get_damage_types_to_heal(target)
+		if(!damage_types_to_heal.len)
 			to_chat(owner, span_notice("Your target has no other damage left to twist!"))
 			break
-		// The damaging
-		deal_damage_type(target, damage_type, healed_amount * get_modified_conversion_ratio())
+		var/total_healed = 0
+		var/conversion_ratio = healing_multiplier ? heal_to_damage_ratio / healing_multiplier : 0
+		for(var/damage_type in damage_types_to_heal)
+			var/healed_amount = heal_damage_type(target, damage_type)
+			if(!healed_amount)
+				continue
+			total_healed += healed_amount
+			var/conversion_damage_type = get_conversion_damage_type(target, damage_type)
+			deal_damage_type(target, conversion_damage_type, healed_amount * conversion_ratio)
+		if(!total_healed)
+			to_chat(owner, span_notice("Your target has no other damage left to twist!"))
+			break
 		// effects/feedback
 		new /obj/effect/temp_visual/heal(get_turf(target), "#cf2525")
 		playsound(owner, 'sound/effects/magic/cosmic_expansion.ogg', 75, TRUE, MEDIUM_RANGE_SOUND_EXTRARANGE)
@@ -102,8 +93,6 @@
 	active = FALSE
 	target.remove_status_effect(/datum/status_effect/spotlight_light/twisted)
 	QDEL_NULL(current_beam)
-
-	// unregister signal
 	UnregisterSignal(current_target, COMSIG_ATOM_DISPEL)
 	UnregisterSignal(owner, COMSIG_ATOM_DISPEL)
 
@@ -111,7 +100,6 @@
 	var/piety_gained = max(0, floor(healing_done * THEOLOGIST_PIETY_HEALING_COEFFICIENT))
 	// resets for next time
 	healing_done = 0
-	current_conversion_damage_type = null
 	if(target.ckey)
 		adjust_piety(piety_gained)
 		if(piety_gained >= 1)
@@ -122,77 +110,102 @@
 		to_chat(owner, span_notice("Your Burden Twisted yielded no piety!"))
 	return TRUE
 
-/// Gets or creates the target's locked conversion type.
-/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/get_damage_type(mob/living/target)
-	// In case the mob has an upgrade or otherwise is explicitly locked to using a specific damage-type with twisted.
+/// Returns the damage types that the current Twisted configuration can heal.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/get_damage_types_to_heal(mob/living/target)
+	var/list/damage_types_to_heal = list("brute", "burn")
+	if(is_valid_for_toxin_damage(target))
+		damage_types_to_heal += "tox"
 	if(fixed_damage_type)
-		return fixed_damage_type
-	// In case we already determiend our current conversion damage type.
-	if(current_conversion_damage_type)
-		return current_conversion_damage_type
-	// In case the target has been twisted earlier and their healing is already locked.
-	var/datum/status_effect/power/burden_twisted_lock/locked_effect = target.has_status_effect(/datum/status_effect/power/burden_twisted_lock)
-	if(locked_effect)
-		to_chat(owner, span_warning("[target.get_visible_name()]'s fate is set! All healing will be converted into [locked_effect.damage_type] damage!"))
-		current_conversion_damage_type = locked_effect.damage_type
-		return current_conversion_damage_type
-	// Gets and sets basically all relevant damage-types
-	var/brute_damage = target.getBruteLoss()
-	var/burn_damage = target.getFireLoss()
-	var/tox_damage = target.getToxLoss()
-	var/highest_damage = max(brute_damage, burn_damage, tox_damage, target.getOxyLoss())
-	var/list/damage_choices = list()
-	// Iterates through all damage types besides oxyloss and takes the non-highest damage-types available as our target.
-	if(brute_damage < highest_damage)
-		damage_choices += "brute"
-	if(burn_damage < highest_damage)
-		damage_choices += "burn"
-	if(tox_damage < highest_damage)
-		damage_choices += "tox"
-	if(!damage_choices.len)
-		return
-	var/damage_type = pick(damage_choices)
+		damage_types_to_heal -= fixed_damage_type
+	var/damage_threshold = fixed_damage_type ? 0 : target.maxHealth * get_modified_damage_healing_threshold()
+	for(var/damage_type in damage_types_to_heal.Copy())
+		if(get_damage_amount(target, damage_type) > damage_threshold)
+			continue
+		damage_types_to_heal -= damage_type
+	return damage_types_to_heal
 
-	// Applies the status that locks into place the chosen damage type.
-	target.apply_status_effect(/datum/status_effect/power/burden_twisted_lock, damage_type)
-	to_chat(owner, span_warning("You twist [target.get_visible_name()]'s burden into [damage_type] damage!"))
-	current_conversion_damage_type = damage_type
-	return current_conversion_damage_type
+/// I wish there was a better source of truth for this, but blocks certain mobs/bodyparts from receiving tox damage since they don't have a way of processing it.
+/// This is because we force toxins damage to allow slimepersons to be healed at all by it.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/is_valid_for_toxin_damage(mob/living/target)
+	// non-humanoids
+	if(!ishuman(target))
+		return FALSE
+	var/mob/living/carbon/human/human_target = target
+	// androids
+	if(isandroid(human_target))
+		return FALSE
+	// anything that otherwise has a humanoid chest.
+	var/obj/item/bodypart/chest/chest = human_target.get_bodypart(BODY_ZONE_CHEST)
+	return !(chest?.bodytype & BODYTYPE_ROBOTIC)
 
-/// Heals every standard damage type except the type that the healing is being converted into.
-/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/heal_other_damage_types(mob/living/target, conversion_damage_type)
+/// Returns the target's damage amount for a standard damage type.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/get_damage_amount(mob/living/target, damage_type)
+	switch(damage_type)
+		if("brute")
+			return target.getBruteLoss()
+		if("burn")
+			return target.getFireLoss()
+		if("tox")
+			return target.getToxLoss()
+		if("oxy")
+			return target.getOxyLoss()
+	return 0
+
+/// Heals one damage type without reducing it below its configured threshold.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/heal_damage_type(mob/living/target, damage_type)
+	var/current_damage = get_damage_amount(target, damage_type)
+	var/damage_threshold = fixed_damage_type ? 0 : target.maxHealth * get_modified_damage_healing_threshold()
+	if(current_damage <= damage_threshold)
+		return 0
+	var/healing_ratio = max(current_damage / target.maxHealth, base_healing_floor)
+	/// Base heal * ratio * (half the healing mult)
+	/// We half the mult bonus because we also already apply it to the healing to dmg, which would otherwise let you double up.
+	var/healing_amount = min(base_healing_amount * healing_ratio * (1 + ((healing_multiplier - 1) * 0.5)), current_damage - damage_threshold)
 	var/healed_amount = 0
-	var/list/damage_types_to_heal = list("brute", "burn", "tox", "oxy")
-	damage_types_to_heal -= conversion_damage_type // removes our current conversion damage type from the list of heal targets.
-	// Randomize which damage type gets first claim on the shared healing budget each tick.
-	shuffle_inplace(damage_types_to_heal)
-	for(var/damage_type in damage_types_to_heal)
-		var/healing_remaining = healing_amount - healed_amount
-		if(healing_remaining <= 0)
-			break
-		switch(damage_type)
-			if("brute")
-				healed_amount += target.adjustBruteLoss(-min(healing_remaining, target.getBruteLoss()))
-			if("burn")
-				healed_amount += target.adjustFireLoss(-min(healing_remaining, target.getFireLoss()))
-			if("tox")
-				healed_amount += target.adjustToxLoss(-min(healing_remaining, target.getToxLoss()), forced = TRUE)
-			// Oxygen loss can be healed, but can never be selected as the random conversion type.
-			if("oxy")
-				healed_amount += target.adjustOxyLoss(-min(healing_remaining, target.getOxyLoss()))
+	switch(damage_type)
+		if("brute")
+			healed_amount = target.adjustBruteLoss(-healing_amount)
+		if("burn")
+			healed_amount = target.adjustFireLoss(-healing_amount)
+		if("tox")
+			healed_amount = target.adjustToxLoss(-healing_amount, forced = TRUE)
+		if("oxy")
+			healed_amount = target.adjustOxyLoss(-healing_amount)
 	healing_done += healed_amount
 	return healed_amount
 
-/// Collects additive damage conversion modifiers and applies them as a divider to the base damage ratio.
-/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/get_modified_conversion_ratio()
-	var/list/conversion_modifiers = list()
-	SEND_SIGNAL(owner, COMSIG_THEOLOGIST_TWISTED_CONVERSION_MODIFIERS, conversion_modifiers)
+/// Selects the least-damaged non-oxygen type other than the type being healed.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/get_conversion_damage_type(mob/living/target, healed_damage_type)
+	// Passes off if twisted's damage type is fixed
+	if(fixed_damage_type && (fixed_damage_type != "tox" || is_valid_for_toxin_damage(target)))
+		return fixed_damage_type
+	var/lowest_damage = INFINITY
+	var/list/conversion_choices = list()
+	var/list/conversion_damage_types = list("brute", "burn")
+	// only add tox if it would work on the mob.
+	if(is_valid_for_toxin_damage(target))
+		conversion_damage_types += "tox"
+	for(var/damage_type in conversion_damage_types)
+		if(damage_type == healed_damage_type)
+			continue
+		var/damage_amount = get_damage_amount(target, damage_type)
+		if(damage_amount < lowest_damage)
+			lowest_damage = damage_amount
+			conversion_choices = list(damage_type)
+		else if(damage_amount == lowest_damage)
+			conversion_choices += damage_type
+	return pick(conversion_choices)
 
-	var/total_conversion_modifier = 1
-	for(var/conversion_modifier in conversion_modifiers)
-		total_conversion_modifier += conversion_modifier
+/// Returns the healing threshold after applying modifiers supplied by the owner's powers.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/get_modified_damage_healing_threshold()
+	var/list/healing_threshold_modifiers = list()
+	SEND_SIGNAL(owner, COMSIG_THEOLOGIST_TWISTED_HEALING_THRESHOLD_MODIFIERS, healing_threshold_modifiers)
 
-	return heal_to_damage_ratio / total_conversion_modifier
+	var/total_healing_threshold_reduction = 0
+	for(var/healing_threshold_modifier in healing_threshold_modifiers)
+		total_healing_threshold_reduction += healing_threshold_modifier
+
+	return max(0, damage_healing_threshold - total_healing_threshold_reduction)
 
 /// Deals the appropriate damage back after healing.
 /datum/action/cooldown/power/theologist/theologist_root/twisted/proc/deal_damage_type(mob/living/target, damage_type, damage_amount)
@@ -210,20 +223,7 @@
 			target.adjustOxyLoss(damage_amount)
 	healing_done = max(0, healing_done - damage_amount)
 
-/// Status effect that locks out burden twisted.
-/datum/status_effect/power/burden_twisted_lock
-	id = "burden_twisted_lock"
-	duration = 5 MINUTES
-	tick_interval = STATUS_EFFECT_NO_TICK
-	alert_type = null
-	/// The damage type that non-fixed Burden Twisted casts use on this target.
-	var/damage_type
-
-/datum/status_effect/power/burden_twisted_lock/on_creation(mob/living/new_owner, new_damage_type)
-	. = ..()
-	damage_type = new_damage_type
-
-/// Dispel effect
+/// Ends the channel when its user or target is dispelled.
 /datum/action/cooldown/power/theologist/theologist_root/twisted/proc/on_dispel(mob/owner, atom/dispeller)
 	SIGNAL_HANDLER
 	if(!active)
@@ -232,6 +232,15 @@
 	owner.visible_message(span_warning("The resonant link between [owner.get_visible_name()] and [current_target.get_visible_name()] is broken!!"), span_notice("Your [name] is dispelled!"))
 	StartCooldownSelf()
 	return DISPEL_RESULT_DISPELLED
+
+/// Ends the channel when its beam no longer exists.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/on_beam_destroyed(datum/source)
+	SIGNAL_HANDLER
+	active = FALSE
+
+/// Returns whether the channel can continue or if it should end, based on if active is true and if the beam is still there or not.
+/datum/action/cooldown/power/theologist/theologist_root/twisted/proc/is_channel_active()
+	return active && !QDELETED(current_beam)
 
 // Legacy subtype for other powers still referencing this path.
 /datum/status_effect/spotlight_light/twisted
