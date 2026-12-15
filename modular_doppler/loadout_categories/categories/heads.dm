@@ -473,7 +473,7 @@
 
 /datum/loadout_item/head/costume/wizard
 	name = "Wizard Hat"
-	item_path = /obj/item/clothing/head/wizard
+	item_path = /obj/item/clothing/head/wizard/fake
 
 /datum/loadout_item/head/costume/fancy_cap
 	name = "Fancy Hat"
