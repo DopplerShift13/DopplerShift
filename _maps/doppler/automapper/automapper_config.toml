@@ -36,6 +36,14 @@ required_map = "MetaStation.dmm"
 coordinates = [12, 155, 1]
 trait_name = "Station"
 
+# Metastation Bigboy Dock
+[templates.metastation_bigboydock]
+map_files = ["metastation_bigboydock.dmm"]
+directory = "_maps/doppler/automapper/templates/metastation/"
+required_map = "MetaStation.dmm"
+coordinates = [30, 129, 1]
+trait_name = "Station"
+
 # DELTASTATION MAP EDITS
 # Deltastation Cryo
 [templates.deltastation_cryo]
@@ -128,6 +136,22 @@ required_map = "tramstation.dmm"
 coordinates = [192, 53, 2]
 trait_name = "Station"
 
+# Tramstation Dock - So there is more then one spot.
+[templates.tramstation_dock]
+map_files = ["tramstation_dock.dmm"]
+directory = "_maps/doppler/automapper/templates/tramstation/"
+required_map = "tramstation.dmm"
+coordinates = [11, 114, 2]
+trait_name = "Station"
+
+# Nebulastation 1x1 Bigboy Dock
+[templates.tramstation_bigboydock]
+map_files = ["1x1_bigboydock_south.dmm"]
+directory = "_maps/doppler/automapper/templates/universal/"
+required_map = "tramstation.dmm"
+coordinates = [32, 101, 2]
+trait_name = "Station"
+
 # NEBULASTATION MAP EDITS
 # Nebulastation Cryo
 [templates.nebulastation_cryo]
@@ -143,4 +167,12 @@ map_files = ["nebulastation_shipbreaking.dmm"]
 directory = "_maps/doppler/automapper/templates/nebulastation/"
 required_map = "NebulaStation.dmm"
 coordinates = [145, 181, 2]
+trait_name = "Station"
+
+# Nebulastation 1x1 Bigboy Dock
+[templates.nebulastation_bigboydock]
+map_files = ["1x1_bigboydock_south.dmm"]
+directory = "_maps/doppler/automapper/templates/universal/"
+required_map = "NebulaStation.dmm"
+coordinates = [90, 98, 1]
 trait_name = "Station"
