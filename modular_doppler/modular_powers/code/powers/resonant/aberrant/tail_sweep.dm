@@ -70,5 +70,5 @@
 		var/dir_to_victim = get_dir(user, victim)
 		var/turf/throw_target = get_ranged_target_turf(victim, dir_to_victim, 2)
 		if(throw_target)
-			victim.throw_at(throw_target, throw_dist, 1, thrower = user, force = MOVE_FORCE_STRONG)
+			victim.throw_at(throw_target, throw_dist, 1, thrower = user, gentle = 1 force = MOVE_FORCE_STRONG)
 	return TRUE

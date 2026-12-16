@@ -33,7 +33,7 @@
 	/// Knockback on punch while active
 	var/knockback = 1
 	/// Is the throw 'safe'? False means it can cause wallstuns and such.
-	var/gentle_throw = FALSE
+	var/gentle_throw = TRUE
 
 	/// EMP cooldown decleration
 	COOLDOWN_DECLARE(emp_reenable_cooldown)
