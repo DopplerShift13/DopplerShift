@@ -1,8 +1,8 @@
 /obj/item/melee/tchotchke_canesword
 	name = "\improper Tchotchkean canesword"
 	desc = "A fine blade normally encased within a gilded, rune-etched wooden cane-scabbard. Developed \
-		alongside magical military technologies for civilian use, these caneswords are oft carried by mages and \
-		thaumaturges alike as both a fashion statement and a means of defense."
+		alongside magical military technologies for civilian use, these caneswords are oft carried by novice mages and \
+		thaumaturges alike as both a fashion statement and a means of defense for both those with and without the gift."
 	icon = 'modular_doppler/species_clothes/icons/tchotchke/gear.dmi'
 	icon_state = "canesword"
 	worn_icon = 'modular_doppler/species_clothes/icons/tchotchke/gear_worn.dmi'	//shouldnt be a worn icon for this. but we have backup
@@ -23,18 +23,20 @@
 	force = 15
 	throwforce = 16		//it's slightly more viable aura with returning
 	armour_penetration = 25
-	block_chance = 20
+	block_chance = 18
 	wound_bonus = 0
 	exposed_wound_bonus = 10
 	demolition_mod = 0.75
 	attack_verb_continuous = list("slashes", "slices", "cuts", "stabs", "pierces", "perforates", "ventilates",)
 	attack_verb_simple = list("slash", "slice", "cut", "stab", "pierce", "perforate", "ventilate",)
 	var/belt_suffix = "_full"
+	affinity = 3
 
 //it's a belt for an amazing reason
 /obj/item/storage/belt/tchotchkean_cane
 	name = "canesword scabbard"
-	desc = "A fine wooden scabbard engraved with runes and gilded with a tasteful amount of brass."
+	desc = "A fine wooden scabbard engraved with runes and gilded with a tasteful amount of brass. \
+	Conveniently, there is a small loop that allows it to be mounted to a belt."
 	icon = 'modular_doppler/species_clothes/icons/tchotchke/gear.dmi'
 	icon_state = "canescabbard"
 	worn_icon = 'modular_doppler/species_clothes/icons/tchotchke/gear_worn.dmi'
@@ -46,7 +48,14 @@
 	obj_flags = UNIQUE_RENAME
 	interaction_flags_click = parent_type::interaction_flags_click | NEED_DEXTERITY | NEED_HANDS
 	storage_type = /datum/storage/tchotchkean_cane
-	affinity = 4	//affinity 4 sounds fair enough to me. of note, the cane itself is the magic part
+	//hitting someone with a cane will hurt
+	icon_angle = -45
+	attack_verb_continuous = list("thrashes", "cracks", "whacks", "bludgeons",)
+	attack_verb_simple = list("thrash", "crack", "whack", "bludgeon",)
+	force = 9 			//imagine dual wielding the cane with the sword
+	throwforce = 9
+	block_chance = 5	//aura
+	affinity = 4
 
 /obj/item/storage/belt/tchotchkean_cane/Initialize(mapload)
 	. = ..()
@@ -56,7 +65,7 @@
 	. = ..()
 	if(length(contents))
 		. += span_notice("Alt-click it to quickly draw the blade.")
-		. += span_notice("This item can be used to support your weight, preventing limping from any broken bones on your legs you may have.")
+	. += span_notice("This item can be used to support your weight, preventing limping from any broken bones on your legs you may have.")
 
 /obj/item/storage/belt/tchotchkean_cane/click_alt(mob/user)
 	if(length(contents))
@@ -72,6 +81,7 @@
 /obj/item/storage/belt/tchotchkean_cane/update_icon_state()
 	icon_state = initial(icon_state)
 	worn_icon_state = initial(worn_icon_state)
+	inhand_icon_state = initial(inhand_icon_state)
 	for(var/obj/item/melee/tchotchke_canesword/belt_content in contents)
 		if(belt_content)
 			icon_state += belt_content.belt_suffix
@@ -87,18 +97,26 @@
 
 /datum/storage/tchotchkean_cane
 	max_slots = 1
-	do_rustle = TRUE
+	do_rustle = FALSE
 	max_specific_storage = WEIGHT_CLASS_BULKY
 	click_alt_open = FALSE
 
 /datum/storage/tchotchkean_cane/New(atom/parent, max_slots, max_specific_storage, max_total_storage)
 	. = ..()
-	set_holdable(/obj/item/melee/tizirian_sword)
+	set_holdable(/obj/item/melee/tchotchke_canesword)
 
 //cane procs
 /obj/item/storage/belt/tchotchkean_cane/equipped(mob/living/user, slot, initial)
 	..()
 	if(!(slot & ITEM_SLOT_HANDS))
+		movement_support_del(user)
+		//this SUCKS. but it works!
+		var/obj/item/hand_test = user.get_active_held_item()
+		if (hand_test != null)
+			hand_test.equipped(user, ITEM_SLOT_HANDS)
+		hand_test = user.get_inactive_held_item().equipped(user, ITEM_SLOT_HANDS)
+		if (hand_test != null)
+			hand_test.equipped(user, ITEM_SLOT_HANDS)
 		return
 	movement_support_add(user)
 
