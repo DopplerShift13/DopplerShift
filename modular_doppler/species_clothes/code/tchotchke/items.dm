@@ -46,6 +46,7 @@
 	obj_flags = UNIQUE_RENAME
 	interaction_flags_click = parent_type::interaction_flags_click | NEED_DEXTERITY | NEED_HANDS
 	storage_type = /datum/storage/tchotchkean_cane
+	affinity = 4	//affinity 4 sounds fair enough to me. of note, the cane itself is the magic part
 
 /obj/item/storage/belt/tchotchkean_cane/Initialize(mapload)
 	. = ..()
