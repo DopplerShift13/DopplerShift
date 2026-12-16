@@ -1,0 +1,546 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/structure/sign/semiotic/exhaust/directional/south,
+/obj/machinery/light/small/red/dim/directional/south,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"ab" = (
+/obj/structure/shuttle_decoration/liquid_tank/battery/shipmind/inert,
+/obj/machinery/light/floor{
+	color = "#12EFEC"
+	},
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"ac" = (
+/obj/item/food/peanuts/random{
+	pixel_y = 9;
+	pixel_x = -5
+	},
+/obj/item/food/peanuts/random{
+	pixel_y = 9;
+	pixel_x = 5
+	},
+/obj/item/food/cornchips/random{
+	pixel_x = -5;
+	pixel_y = 4
+	},
+/obj/item/food/cornchips/random{
+	pixel_x = 7;
+	pixel_y = 4
+	},
+/obj/item/food/chips/shrimp{
+	pixel_y = 4;
+	pixel_x = 0
+	},
+/obj/item/food/sosjerky{
+	pixel_y = -5;
+	pixel_x = -5
+	},
+/obj/item/food/sosjerky{
+	pixel_y = -5;
+	pixel_x = 6
+	},
+/obj/structure/rack,
+/obj/item/food/sosjerky{
+	pixel_y = -5;
+	pixel_x = 0
+	},
+/turf/open/floor/iron/smooth_half,
+/area/shuttle/arrival)
+"ad" = (
+/obj/structure/railing/corner/end,
+/obj/structure/railing/corner/end{
+	dir = 1
+	},
+/obj/structure/railing/corner/end/flip{
+	dir = 1
+	},
+/obj/structure/railing/corner/end/flip,
+/obj/effect/turf_decal/trimline/white,
+/turf/open/floor/iron/dark/textured_large,
+/area/shuttle/arrival)
+"ae" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/white/end,
+/turf/open/floor/iron/white/textured_large,
+/area/shuttle/arrival)
+"af" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/white/end{
+	dir = 1
+	},
+/turf/open/floor/iron/white/textured_large,
+/area/shuttle/arrival)
+"ag" = (
+/obj/machinery/light/cold/dim/directional/west,
+/obj/structure/table/reinforced,
+/obj/machinery/coffeemaker{
+	pixel_y = 8
+	},
+/turf/open/floor/iron/smooth_half,
+/area/shuttle/arrival)
+"ah" = (
+/obj/structure/closet/crate/bin,
+/turf/open/floor/iron/smooth_half,
+/area/shuttle/arrival)
+"ai" = (
+/obj/structure/closet/firecloset,
+/obj/item/storage/medkit/emergency,
+/obj/item/storage/toolbox/emergency{
+	pixel_y = -4
+	},
+/turf/open/floor/iron/smooth_half,
+/area/shuttle/arrival)
+"aj" = (
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 1
+	},
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"ak" = (
+/obj/structure/marker_beacon/olive{
+	pixel_x = 0;
+	pixel_y = -6
+	},
+/obj/structure/shuttle_decoration/bullbar/directional/north,
+/obj/structure/shuttle_decoration/headlight/directional/north,
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"ap" = (
+/obj/machinery/power/shuttle_engine/propulsion,
+/obj/structure/engine_covers/ion_plate,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"ce" = (
+/obj/structure/shuttle_decoration/liquid_tank/battery,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"dv" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	color = "#795B51";
+	dir = 8
+	},
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"eP" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	dir = 8
+	},
+/turf/closed/wall/mineral/nanocarbon,
+/area/shuttle/arrival)
+"fc" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	color = "#795B51";
+	dir = 9
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"hj" = (
+/obj/structure/shuttle_decoration/radiator/directional/west,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"ho" = (
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 4
+	},
+/obj/structure/shuttle_decoration/ladder_black/directional/south,
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"hV" = (
+/obj/structure/titanium_structure,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"ip" = (
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"is" = (
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"jP" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	color = "#795B51";
+	dir = 5
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"kW" = (
+/obj/structure/shuttle_decoration/landing_engine/directional/east,
+/turf/closed/wall/mineral/nanocarbon,
+/area/shuttle/arrival)
+"nQ" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal{
+	dir = 5;
+	color = "#795B51"
+	},
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"oJ" = (
+/obj/structure/shuttle_decoration/radiator/directional/east,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"oZ" = (
+/obj/machinery/power/shuttle_engine/heater,
+/obj/structure/engine_covers/heater_cover{
+	dir = 1
+	},
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"pL" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/structure/railing/corner/end,
+/turf/open/floor/iron/dark/textured_large,
+/area/shuttle/arrival)
+"qQ" = (
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"sC" = (
+/obj/structure/shuttle_decoration/wall_plate/gold_foil,
+/obj/structure/shuttle_decoration/wall_plate/plastamic{
+	dir = 1
+	},
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"vn" = (
+/obj/structure/shuttle_decoration/bullbar/directional/north,
+/obj/structure/shuttle_decoration/headlight/directional/north,
+/obj/structure/marker_beacon/burgundy,
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"vK" = (
+/obj/structure/chair/comfy/shuttle,
+/obj/effect/turf_decal/bot_white/left,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"wQ" = (
+/turf/open/floor/iron/dark/textured_large,
+/area/shuttle/arrival)
+"yh" = (
+/obj/structure/shuttle_decoration/liquid_tank/coolant,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"Af" = (
+/obj/structure/chair/comfy/shuttle,
+/obj/effect/turf_decal/bot_white/right,
+/obj/machinery/light/cold/dim/directional/east,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"AX" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/structure/railing{
+	dir = 8
+	},
+/turf/open/floor/iron/dark/textured_large,
+/area/shuttle/arrival)
+"BM" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 1
+	},
+/obj/effect/turf_decal/bot_white/left,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"BP" = (
+/turf/open/space/basic,
+/area/template_noop)
+"Fe" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon/diagonal{
+	dir = 9;
+	color = "#795B51"
+	},
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"Gm" = (
+/obj/structure/shuttle_decoration/landing_engine/directional/west,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"Gt" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon,
+/area/shuttle/arrival)
+"HC" = (
+/obj/structure/shuttle_decoration/wall_plate/plastamic,
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"Ig" = (
+/obj/structure/marker_beacon/olive,
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 4
+	},
+/obj/structure/shuttle_decoration/ladder_black/directional/south,
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"Ip" = (
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"IQ" = (
+/obj/structure/railing{
+	dir = 1
+	},
+/obj/structure/railing,
+/obj/effect/turf_decal/loading_area/white{
+	dir = 8
+	},
+/turf/open/floor/iron/colony/bolts,
+/area/shuttle/arrival)
+"JN" = (
+/obj/structure/shuttle_decoration/ladder_black/directional/east,
+/obj/structure/shuttle_decoration/wall_plate/gold_foil{
+	dir = 8
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"Kw" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	color = "#795B51";
+	dir = 1
+	},
+/obj/machinery/exoscanner/shuttle_part/sensors_blister/directional/north,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"LG" = (
+/obj/structure/shuttle_decoration/landing_engine/directional/east,
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"Ni" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 1
+	},
+/obj/effect/turf_decal/bot_white/right,
+/obj/machinery/light/cold/dim/directional/east,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"Oj" = (
+/obj/structure/fans/tiny/invisible,
+/obj/machinery/door/airlock/spacer,
+/turf/open/floor/iron/colony/bolts,
+/area/shuttle/arrival)
+"OK" = (
+/obj/structure/shuttle_decoration/landing_engine/directional/west,
+/turf/closed/wall/mineral/nanocarbon,
+/area/shuttle/arrival)
+"PU" = (
+/obj/structure/chair/comfy/shuttle,
+/obj/effect/turf_decal/bot_white/right,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"Qe" = (
+/obj/structure/shuttle_decoration/wall_plate/nanocarbon{
+	color = "#795B51";
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/black,
+/area/shuttle/arrival)
+"TP" = (
+/obj/structure/shuttle_access_panel,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"Wd" = (
+/obj/structure/fans/tiny/invisible,
+/obj/structure/window/fulltile/salvage_shuttle,
+/turf/open/floor/plating/nanocarbon,
+/area/shuttle/arrival)
+"WB" = (
+/obj/structure/railing,
+/obj/structure/railing{
+	dir = 1
+	},
+/turf/open/floor/iron/stairs{
+	color = "#79787D";
+	dir = 4
+	},
+/area/shuttle/arrival)
+"Xf" = (
+/obj/structure/marker_beacon/burgundy,
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 8
+	},
+/obj/structure/shuttle_decoration/wall_plate/armor{
+	dir = 4
+	},
+/obj/structure/shuttle_decoration/ladder_black/directional/south,
+/turf/closed/wall/mineral/aluminum,
+/area/shuttle/arrival)
+"XX" = (
+/obj/structure/chair/comfy/shuttle,
+/obj/effect/turf_decal/bot_white/left,
+/obj/machinery/light/cold/dim/directional/west,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"Yc" = (
+/obj/structure/shuttle_decoration/ladder_black/directional/west,
+/obj/structure/shuttle_decoration/wall_plate/gold_foil{
+	dir = 4
+	},
+/turf/closed/wall/mineral/nanocarbon/nodiagonal/black,
+/area/shuttle/arrival)
+"ZG" = (
+/obj/structure/chair/comfy/shuttle{
+	dir = 1
+	},
+/obj/effect/turf_decal/bot_white/right,
+/turf/open/floor/iron/smooth_large,
+/area/shuttle/arrival)
+"ZY" = (
+/obj/item/radio/intercom/directional/west{
+	pixel_y = -5
+	},
+/obj/machinery/digital_clock/directional/west{
+	pixel_y = 5
+	},
+/obj/structure/railing/corner,
+/obj/structure/railing/corner{
+	dir = 4
+	},
+/obj/structure/railing/corner{
+	dir = 1
+	},
+/obj/structure/railing/corner{
+	dir = 8
+	},
+/turf/open/floor/iron/colony/texture,
+/area/shuttle/arrival)
+
+(1,1,1) = {"
+Fe
+dv
+dv
+OK
+eP
+Wd
+eP
+eP
+eP
+Wd
+eP
+Gm
+Yc
+hj
+Xf
+"}
+(2,1,1) = {"
+vn
+hV
+hV
+HC
+XX
+wQ
+BM
+aj
+ai
+wQ
+ag
+sC
+ce
+oZ
+ap
+"}
+(3,1,1) = {"
+jP
+Ip
+is
+HC
+PU
+wQ
+ZG
+qQ
+ah
+wQ
+ac
+sC
+aa
+Ip
+ho
+"}
+(4,1,1) = {"
+BP
+Kw
+ab
+TP
+ae
+ad
+pL
+ZY
+AX
+ad
+af
+TP
+ip
+oZ
+ap
+"}
+(5,1,1) = {"
+fc
+Ip
+is
+HC
+vK
+wQ
+BM
+WB
+vK
+wQ
+BM
+sC
+aa
+Ip
+ho
+"}
+(6,1,1) = {"
+ak
+hV
+hV
+HC
+Af
+wQ
+ZG
+IQ
+PU
+wQ
+Ni
+sC
+yh
+oZ
+ap
+"}
+(7,1,1) = {"
+nQ
+Qe
+Qe
+kW
+Gt
+Wd
+Gt
+Oj
+Gt
+Wd
+Gt
+LG
+JN
+oJ
+Ig
+"}
