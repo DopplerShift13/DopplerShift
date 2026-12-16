@@ -114,7 +114,7 @@
 		var/obj/item/hand_test = user.get_active_held_item()
 		if (hand_test != null)
 			hand_test.equipped(user, ITEM_SLOT_HANDS)
-		hand_test = user.get_inactive_held_item().equipped(user, ITEM_SLOT_HANDS)
+		hand_test = user.get_inactive_held_item()
 		if (hand_test != null)
 			hand_test.equipped(user, ITEM_SLOT_HANDS)
 		return
