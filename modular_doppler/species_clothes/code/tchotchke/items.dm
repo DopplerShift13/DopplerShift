@@ -50,6 +50,7 @@
 	storage_type = /datum/storage/tchotchkean_cane
 	//hitting someone with a cane will hurt
 	icon_angle = -45
+	block_sound = 'sound/items/weapons/block_shield.ogg'	//it's not metal
 	attack_verb_continuous = list("thrashes", "cracks", "whacks", "bludgeons",)
 	attack_verb_simple = list("thrash", "crack", "whack", "bludgeon",)
 	force = 9 			//imagine dual wielding the cane with the sword
