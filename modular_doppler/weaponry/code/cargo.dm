@@ -159,8 +159,6 @@
 	name = "Crash Rifle Single-Pack"
 	desc = "A reliable weapon for when you plan on crashing in the middle of nowhere."
 	cost = PAYCHECK_COMMAND * 9
-	access = ACCESS_WEAPONS
-	access_view = ACCESS_WEAPONS
 	contains = list(
 		/obj/item/gun/ballistic/rifle/crash,
 	)
@@ -179,10 +177,9 @@
 	name = "Défenseur Modele 2520 Single-Pack"
 	desc = "Fresh from the factory, perfect for Cruesoe's Port Safety volunteers to spend money on."
 	cost = PAYCHECK_CREW * 15
-	access = ACCESS_WEAPONS
-	access_view = ACCESS_WEAPONS
 	contains = list(
 		/obj/item/gun/ballistic/automatic/pistol/defenseur,
+		/obj/item/ammo_box/magazine/defenseur/starts_empty,
 	)
 
 // supply packs for weapons that havent been overhauled by doppler, but are here for typo fixes/access restrictions/whatever
