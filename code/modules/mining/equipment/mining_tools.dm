@@ -29,7 +29,7 @@
 /obj/item/pickaxe/Initialize(mapload)
 	. = ..()
 	AddComponent(/datum/component/butchering, \
-		speed = 20 SECONDS, \
+		speed = 10 SECONDS, \
 		effectiveness = 90, \
 		)
 //DOPPLER EDIT ADDITION END
@@ -90,7 +90,7 @@
 /obj/item/pickaxe/drill/Initialize(mapload)
 	. = ..()
 	AddElement(/datum/element/cuffable_item) //closed handle
-//DOPPLER EDIT ADDITION - Drills make quick work of bodies but are messy.
+//DOPPLER EDIT ADDITION - Don't expect precision
 	AddComponent(/datum/component/butchering, \
 		speed = 2 SECONDS, \
 		effectiveness = 30, \
