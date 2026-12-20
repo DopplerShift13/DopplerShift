@@ -48,10 +48,10 @@
 
 	// Hemomancy replaces the generic hemophage tracker, but should not touch any
 	// unrelated HUD element or its own subtype.
-	for(var/atom/movable/screen/hemophage/blood/existing_tracker as anything in hud_used.infodisplay)
+	for(var/atom/movable/screen/hemophage/blood/existing_tracker as anything in hud_used.screen_objects)
 		if(existing_tracker.type != /atom/movable/screen/hemophage/blood)
 			continue
-		hud_used.infodisplay -= existing_tracker
+		hud_used.remove_screen_object(existing_tracker)
 		qdel(existing_tracker)
 		hud_changed = TRUE
 

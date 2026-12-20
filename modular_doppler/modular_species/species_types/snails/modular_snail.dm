@@ -24,75 +24,66 @@
 	/// Whether or not a bluespace anomaly core has been inserted
 	var/storage_core = FALSE
 	alternate_worn_layer = ABOVE_BODY_FRONT_LAYER //This makes them layer over tails like the cult backpack; some tails really shouldn't appear over them!
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Conical Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "coneshell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "coneshell"
-		),
-		"Round Shell" = list(
-			RESKIN_ICON = 'icons/obj/storage/backpack.dmi',
-			RESKIN_ICON_STATE = "snailshell",
-			RESKIN_WORN_ICON = 'icons/mob/clothing/back/backpack.dmi',
-			RESKIN_WORN_ICON_STATE = "snailshell"
-		),
-		"Cinnamon Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "cinnamonshell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "cinnamonshell"
-		),
-		"Caramel Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "caramelshell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "caramelshell"
-		),
-		"Metal Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "mechashell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "mechashell"
-		),
-		"Pyramid Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "pyramidshell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "pyramidshell"
-		),
-		"Ivory Pyramid Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "pyramidshellwhite",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "pyramidshellwhite"
-		),
-		"Spiral Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "spiralshell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "spiralshell"
-		),
-		"Ivory Spiral Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "spiralshellwhite",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "spiralshellwhite"
-		),
-		"Rocky Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "rockshell",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "rockshell"
-		),
-		"Ivory Rocky Shell" = list(
-			RESKIN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi',
-			RESKIN_ICON_STATE = "rockshellwhite",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi',
-			RESKIN_WORN_ICON_STATE = "rockshellwhite"
-		),
-	)
+
+/obj/item/storage/backpack/snail/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/snail_shell)
+
+/datum/atom_skin/snail_shell
+	abstract_type = /datum/atom_skin/snail_shell
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+	new_icon = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_obj.dmi'
+	new_worn_icon = 'modular_doppler/modular_species/species_types/snails/icons/shell/shell_mob.dmi'
+
+/datum/atom_skin/snail_shell/conical
+	preview_name = "Conical"
+	new_icon_state = "coneshell"
+	new_worn_icon_state = "coneshell"
+
+/datum/atom_skin/snail_shell/snailshell
+	preview_name = "Round"
+	new_icon_state = "snailshell"
+	new_worn_icon_state = "snailshell"
+
+/datum/atom_skin/snail_shell/cinnamon
+	preview_name = "Cinnamon"
+	new_icon_state = "cinnamonshell"
+	new_worn_icon_state = "cinnamonshell"
+
+/datum/atom_skin/snail_shell/caramel
+	preview_name = "Caramel"
+	new_icon_state = "caramelshell"
+	new_worn_icon_state = "caramelshell"
+
+/datum/atom_skin/snail_shell/pyramid
+	preview_name = "Pyramid"
+	new_icon_state = "pyramidshell"
+	new_worn_icon_state = "pyramidshell"
+
+/datum/atom_skin/snail_shell/ivorypyramid
+	preview_name = "Ivory Pyramid"
+	new_icon_state = "pyramidshellwhite"
+	new_worn_icon_state = "pyramidshellwhite"
+
+/datum/atom_skin/snail_shell/spiral
+	preview_name = "Spiral"
+	new_icon_state = "spiralshell"
+	new_worn_icon_state = "spiralshell"
+
+/datum/atom_skin/snail_shell/ivoryspiral
+	preview_name = "Ivory Spiral"
+	new_icon_state = "spiralshellwhite"
+	new_worn_icon_state = "spiralshellwhite"
+
+/datum/atom_skin/snail_shell/rock
+	preview_name = "Rock"
+	new_icon_state = "rockshell"
+	new_worn_icon_state = "rockshell"
+
+/datum/atom_skin/snail_shell/ivoryrock
+	preview_name = "Ivory Rock"
+	new_icon_state = "rockshellwhite"
+	new_worn_icon_state = "rockshellwhite"
 
 /obj/item/storage/backpack/snail/Initialize(mapload)
 	. = ..()

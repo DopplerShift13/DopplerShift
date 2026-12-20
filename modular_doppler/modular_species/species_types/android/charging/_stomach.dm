@@ -118,8 +118,8 @@
 	if(isnull(organ_owner?.hud_used))
 		return FALSE
 	var/datum/hud/hud_used = organ_owner.hud_used
-	energy_tracker = new(FALSE, hud_used, low_charge_threshold)
-	hud_used.infodisplay += energy_tracker
+	energy_tracker = hud_used.add_screen_object(/atom/movable/screen/android/energy, HUD_MOB_BITE_MY_SHINY_METAL_ASS, HUD_GROUP_INFO, update_screen = TRUE)
+	energy_tracker.low_charge_threshold = low_charge_threshold
 	hud_used.show_hud(hud_used.hud_version)
 	return TRUE
 

@@ -50,10 +50,10 @@
 	if(!attached_mob)
 		return
 
-	if(attached_mob.hud_used && cultivator_ui)
-		attached_mob.hud_used.infodisplay -= cultivator_ui
-		qdel(cultivator_ui)
-		cultivator_ui = null
+	var/datum/hud/hud_used = attached_mob.hud_used
+	if(hud_used)
+		hud_used.remove_screen_object(cultivator_ui, update = TRUE)
+	QDEL_NULL(cultivator_ui)
 
 	attached_mob = null
 	return ..()
@@ -108,8 +108,7 @@
 		return
 
 	var/datum/hud/hud_used = living_holder.hud_used
-	cultivator_ui = new /atom/movable/screen/cultivator_energy(null, hud_used)
-	hud_used.infodisplay += cultivator_ui
+	cultivator_ui = hud_used.add_screen_object(/atom/movable/screen/cultivator_energy, HUD_MOB_CULTIVATION_SIMULATOR, HUD_GROUP_INFO, update_screen = TRUE)
 
 	// Scoots the theologist UI if it exists
 	var/datum/component/theologist_piety/theologist_piety = living_holder.GetComponent(/datum/component/theologist_piety)

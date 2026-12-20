@@ -69,6 +69,10 @@
 #define HUD_MOB_MOOD "mob_mood"
 #define HUD_MOB_HEALTHDOLL "mob_healthdoll"
 #define HUD_MOB_MEMORIES "mob_memories"
+// DOPPLER EDIT ADDITION - stupid doppler HUD shit
+#define HUD_MOB_CULTIVATION_SIMULATOR "mob_cultivator_ui"
+#define HUD_MOB_MASQUERADE_VIOLATION "mob_hemophage"
+// DOPPLER EDIT ADDITION END
 
 #define HUD_OOZE_NUTRITION_DISPLAY "ooze_nutrition_display"
 

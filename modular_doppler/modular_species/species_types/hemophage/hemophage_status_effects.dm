@@ -129,7 +129,7 @@
 		var/toxins_to_heal = min(max_blood_for_regen, min(BLOOD_REGEN_TOXIN_AMOUNT, toxin_damage) * seconds_between_ticks)
 		blood_used += toxins_to_heal * blood_to_health_multiplier
 		max_blood_for_regen -= toxins_to_heal * blood_to_health_multiplier
-		regenerator.adjustToxLoss(-toxins_to_heal)
+		regenerator.adjust_tox_loss(-toxins_to_heal)
 
 	if(!blood_used)
 		regenerator.remove_status_effect(/datum/status_effect/blood_regen_active)

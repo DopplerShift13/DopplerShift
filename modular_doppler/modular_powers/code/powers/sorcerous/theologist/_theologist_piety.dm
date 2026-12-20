@@ -47,7 +47,7 @@
 		return
 
 	if(attached_mob.hud_used && theologist_ui)
-		attached_mob.hud_used.infodisplay -= theologist_ui
+		attached_mob.hud_used.remove_screen_object(theologist_ui)
 		qdel(theologist_ui)
 		theologist_ui = null
 
@@ -70,9 +70,8 @@
 		return
 
 	var/datum/hud/hud_used = living_holder.hud_used
-	theologist_ui = new /atom/movable/screen/theologist_piety(null, hud_used)
+	theologist_ui = hud_used.add_screen_object(/atom/movable/screen/theologist_piety, HUD_MOB_INDULGENCES, HUD_GROUP_INFO, update_screen = TRUE)
 	update_screen_loc()
-	hud_used.infodisplay += theologist_ui
 
 	// Set initial text so it isn't blank until first adjust.
 	theologist_ui.maptext = FORMAT_PIETY_TEXT(piety)

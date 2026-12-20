@@ -68,30 +68,40 @@
 	hitsound = 'sound/items/weapons/whip.ogg'
 	attack_verb_continuous = list("slashes", "whips", "lashes", "lacerates")
 	attack_verb_simple = list("slash", "whip", "lash", "lacerate")
-	obj_flags = UNIQUE_RENAME | INFINITE_RESKIN
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Evil Red" = list(
-			RESKIN_ICON_STATE = "razorwire_weapon",
-			RESKIN_INHAND_STATE = "razorwire"
-		),
-		"Teal I Think?" = list(
-			RESKIN_ICON_STATE = "razorwire_weapon_teal",
-			RESKIN_INHAND_STATE = "razorwire_teal"
-		),
-		"Yellow" = list(
-			RESKIN_ICON_STATE = "razorwire_weapon_yellow",
-			RESKIN_INHAND_STATE = "razorwire_yellow"
-		),
-		"Ourple" = list(
-			RESKIN_ICON_STATE = "razorwire_weapon_ourple",
-			RESKIN_INHAND_STATE = "razorwire_ourple"
-		),
-		"Green" = list(
-			RESKIN_ICON_STATE = "razorwire_weapon_green",
-			RESKIN_INHAND_STATE = "razorwire_green"
-		),
-	)
+	obj_flags = UNIQUE_RENAME
+
+/datum/atom_skin/razorwire
+	abstract_type = /datum/atom_skin/razorwire
+	change_base_icon_state = TRUE
+	change_inhand_icon_state = TRUE
+
+/datum/atom_skin/razorwire/razorwire_weapon
+	preview_name = "Evil Red"
+	new_icon_state = "razorwire_weapon"
+	new_inhand_icon_state = "razorwire"
+
+/datum/atom_skin/razorwire/razorwire_weapon_teal
+	preview_name = "Teal I Think?"
+	new_icon_state = "razorwire_weapon_teal"
+	new_inhand_icon_state = "razorwire_teal"
+
+/datum/atom_skin/razorwire/razorwire_weapon_yellow
+	preview_name = "Yellow"
+	new_icon_state = "razorwire_weapon_yellow"
+	new_inhand_icon_state = "razorwire_yellow"
+
+/datum/atom_skin/razorwire/razorwire_weapon_ourple
+	preview_name = "Ourple"
+	new_icon_state = "razorwire_weapon_ourple"
+	new_inhand_icon_state = "razorwire_ourple"
+
+/datum/atom_skin/razorwire/razorwire_weapon_green
+	preview_name = "Green"
+	new_icon_state = "razorwire_weapon_green"
+	new_inhand_icon_state = "razorwire_green"
+
+/obj/item/melee/razorwire/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/razorwire, TRUE)
 
 /obj/item/organ/cyberimp/arm/toolkit/razorwire
 	name = "razorwire spool implant"

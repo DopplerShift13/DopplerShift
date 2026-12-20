@@ -195,13 +195,34 @@
 		BODYSHAPE_TESHARI_T = 'modular_doppler/modular_species/species_types/teshari/icons/clothing/uniform.dmi'
 	)
 	can_adjust = FALSE
-	obj_flags = parent_type::obj_flags | INFINITE_RESKIN
-	unique_reskin = list(
-						"Masculine" = "latexsuit_j",
-						"Feminine" = "latexsuit_d_j",
-						"Masculine Half-suit" = "halflatexsuit_j",
-						"Feminine Half-suit" = "halflatexsuit_d_j",
-						)
+
+/obj/item/clothing/under/latexsuit/setup_reskins()
+	AddComponent(/obj/item/clothing/mask/paper, /datum/atom_skin/stupid_kink_suit_for_cowards, TRUE)
+
+/datum/atom_skin/stupid_kink_suit_for_cowards
+	abstract_type = /datum/atom_skin/stupid_kink_suit_for_cowards
+	change_worn_icon_state = TRUE
+	change_base_icon_state = TRUE
+
+/datum/atom_skin/stupid_kink_suit_for_cowards/type_1
+	preview_name = "Type 1"
+	new_icon_state = "latexsuit_j"
+	new_worn_icon_state = "latexsuit_j"
+
+/datum/atom_skin/stupid_kink_suit_for_cowards/type_2
+	preview_name = "Type 2"
+	new_icon_state = "latexsuit_d_j"
+	new_worn_icon_state = "latexsuit_d_j"
+
+/datum/atom_skin/stupid_kink_suit_for_cowards/type_1_half
+	preview_name = "Type 1 (Half-Suit)"
+	new_icon_state = "halflatexsuit_j"
+	new_worn_icon_state = "halflatexsuit_j"
+
+/datum/atom_skin/stupid_kink_suit_for_cowards/type_2_half
+	preview_name = "Type 2 (Half-Suit)"
+	new_icon_state = "halflatexsuit_d_j"
+	new_worn_icon_state = "halflatexsuit_d_j"
 
 //This makes the player have to sit through a 6 Second do_after when taking off the latex suit
 /obj/item/clothing/under/latexsuit/can_mob_unequip(mob/user)
@@ -301,7 +322,7 @@
 	flags_1 = IS_PLAYER_COLORABLE_1
 	can_adjust = FALSE
 	body_parts_covered = GROIN|LEGS
-  
+
 /obj/item/clothing/under/costume/buttondown/slacks/sensors_off // for cantina guests so they dont get revealed by random sensors
 	sensor_mode = SENSOR_OFF
 	random_sensor = FALSE

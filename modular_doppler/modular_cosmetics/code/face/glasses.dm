@@ -40,16 +40,23 @@
 	if(locate(/datum/action/item_action/flip) in actions)
 		. += "Use in hands to wear it over your [icon_state == base_icon_state ? "left" : "right"] eye."
 
-/obj/item/clothing/glasses/hud/security
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Default" = list(
-			RESKIN_ICON_STATE = "securityhud",
-			RESKIN_WORN_ICON_STATE = "securityhud"),
-		"Goggles" = list(
-			RESKIN_ICON_STATE = "thermal",
-			RESKIN_WORN_ICON_STATE = "thermal"
-		))
+/obj/item/clothing/glasses/hud/security/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/sechuds)
+
+/datum/atom_skin/sechuds
+	abstract_type = /datum/atom_skin/sechuds
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/sechuds/regular
+	preview_name = "Regular"
+	new_icon_state = "securityhud"
+	new_worn_icon_state = "securityhud"
+
+/datum/atom_skin/sechuds/evil
+	preview_name = "Evil"
+	new_icon_state = "thermal"
+	new_worn_icon_state = "thermal"
 
 /obj/item/clothing/glasses/hud/security/sunglasses
 	name = "\improper Port Safety standard issue sunglasses"
@@ -60,27 +67,35 @@
 	icon_state = "glasses"
 	worn_icon = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security.dmi'
 	glass_colour_type = /datum/client_colour/glass_colour/red
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security_obj.dmi',
-			RESKIN_ICON_STATE = "glasses",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security.dmi',
-			RESKIN_WORN_ICON_STATE = "glasses"
-		),
-		"Redular" = list(
-			RESKIN_ICON = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security_obj.dmi',
-			RESKIN_ICON_STATE = "glasses_red",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security.dmi',
-			RESKIN_WORN_ICON_STATE = "glasses_red"
-		),
-		"Viper" = list(
-			RESKIN_ICON = 'modular_doppler/modular_cosmetics/icons/obj/face/glasses.dmi',
-			RESKIN_ICON_STATE = "viperhudsec",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_cosmetics/icons/mob/face/glasses.dmi',
-			RESKIN_WORN_ICON_STATE = "viperhudsec"
-		)
-	)
+
+/obj/item/clothing/glasses/hud/security/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/sechuds)
+
+/datum/atom_skin/sechuds
+	abstract_type = /datum/atom_skin/sechuds
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/sechuds/regular
+	preview_name = "Regular"
+	new_icon_state = "glasses"
+	new_icon = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security_obj.dmi'
+	new_worn_icon_state = "glasses"
+	new_worn_icon = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security.dmi'
+
+/datum/atom_skin/sechuds/redular
+	preview_name = "Redular"
+	new_icon_state = "glasses_red"
+	new_icon = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security_obj.dmi'
+	new_worn_icon_state = "glasses_red"
+	new_worn_icon = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security.dmi'
+
+/datum/atom_skin/sechuds/viper
+	preview_name = "Viper"
+	new_icon_state = "viperhudsec"
+	new_icon = 'modular_doppler/modular_cosmetics/icons/obj/face/glasses.dmi'
+	new_worn_icon_state = "viperhudsec"
+	new_worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/face/glasses.dmi'
 
 /obj/item/clothing/glasses/hud/security/sunglasses/eyepatch
 	icon = 'icons/obj/clothing/glasses.dmi'
@@ -90,33 +105,45 @@
 	icon = 'icons/obj/clothing/glasses.dmi'
 	worn_icon ='icons/mob/clothing/eyes.dmi'
 
-/obj/item/clothing/glasses/night
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON_STATE = "glasses",
-			RESKIN_WORN_ICON_STATE = "night"
-		),
-		"Wetwork" = list(
-			RESKIN_ICON = 'modular_doppler/modular_cosmetics/icons/obj/face/glasses.dmi',
-			RESKIN_ICON_STATE = "night",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_cosmetics/icons/mob/face/glasses.dmi'
-		)
-	)
+/obj/item/clothing/glasses/night/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/i_wear_my_sunglasses_at_night)
 
-/obj/item/clothing/glasses/hud/security/night
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON_STATE = "securityhudnight",
-			RESKIN_WORN_ICON_STATE = "securityhudnight"
-		),
-		"Wetwork" = list(
-			RESKIN_ICON = 'modular_doppler/modular_cosmetics/icons/obj/face/glasses.dmi',
-			RESKIN_ICON_STATE = "securityhudnight",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_cosmetics/icons/mob/face/glasses.dmi'
-		)
-	)
+/datum/atom_skin/i_wear_my_sunglasses_at_night
+	abstract_type = /datum/atom_skin/i_wear_my_sunglasses_at_night
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/i_wear_my_sunglasses_at_night/regular
+	preview_name = "Regular"
+	new_icon_state = "glasses"
+	new_icon = 'modular_doppler/modular_cosmetics/icons/security_resprite/doppler_security_obj.dmi'
+	new_worn_icon_state = "night"
+
+/datum/atom_skin/i_wear_my_sunglasses_at_night/wetwork
+	preview_name = "Wetwork"
+	new_icon_state = "night"
+	new_icon = 'modular_doppler/modular_cosmetics/icons/obj/face/glasses.dmi'
+	new_worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/face/glasses.dmi'
+
+/obj/item/clothing/glasses/hud/security/night/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/its_102_miles_to_chicago)
+
+/datum/atom_skin/its_102_miles_to_chicago
+	abstract_type = /datum/atom_skin/its_102_miles_to_chicago
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/its_102_miles_to_chicago/regular
+	preview_name = "Regular"
+	new_icon_state = "securityhudnight"
+	new_worn_icon_state = "securityhudnight"
+
+/datum/atom_skin/its_102_miles_to_chicago/wetwork
+	preview_name = "Wetwork"
+	new_icon_state = "securityhudnight"
+	change_worn_icon_state = FALSE
+	new_icon = 'modular_doppler/modular_cosmetics/icons/obj/face/glasses.dmi'
+	new_worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/face/glasses.dmi'
 
 /obj/item/clothing/glasses/hud/eyepatch
 	name = "HUD eyepatch"

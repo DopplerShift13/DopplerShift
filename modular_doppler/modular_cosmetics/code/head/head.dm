@@ -37,21 +37,29 @@
 	icon_state = "cap_colonysec"
 	icon = 'modular_doppler/modular_cosmetics/icons/obj/head/sec_hats.dmi'
 	worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/head/sec_hats.dmi'
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON_STATE = "cap_colonysec",
-			RESKIN_WORN_ICON_STATE = "cap_colonysec"
-		),
-		"Alternate" = list(
-			RESKIN_ICON = 'modular_doppler/modular_cosmetics/icons/obj/head/sec_hats.dmi',
-			RESKIN_ICON_STATE = "cap_colonysecalt",
-			RESKIN_WORN_ICON = 'modular_doppler/modular_cosmetics/icons/mob/head/sec_hats.dmi',
-			RESKIN_WORN_ICON_STATE = "cap_colonysecalt"
-		)
-	)
 	armor_type = /datum/armor/head_helmet
 	strip_delay = 60
+
+/obj/item/clothing/head/cap_colonysec/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/cap_colonysec)
+
+/datum/atom_skin/cap_colonysec
+	abstract_type = /datum/atom_skin/cap_colonysec
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/cap_colonysec/regular
+	preview_name = "Regular"
+	new_icon_state = "cap_colonysec"
+	new_worn_icon_state = "cap_colonysec"
+
+/datum/atom_skin/cap_colonysec/alt
+	preview_name = "Alternate"
+	new_icon_state = "cap_colonysecalt"
+	new_icon = 'modular_doppler/modular_cosmetics/icons/obj/head/sec_hats.dmi'
+	new_worn_icon_state = "cap_colonysecalt"
+	new_worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/head/sec_hats.dmi'
+
 
 /obj/item/clothing/head/costume/mailman/colorable_mailcap
 	name = "mailcap"

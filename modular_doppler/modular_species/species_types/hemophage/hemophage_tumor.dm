@@ -59,8 +59,7 @@
 
 	if(tumorless_human.hud_used)
 		var/datum/hud/hud_used = tumorless_human.hud_used
-
-		hud_used.infodisplay -= blood_tracker
+		hud_used.remove_screen_object(blood_tracker)
 		QDEL_NULL(blood_tracker)
 
 /obj/item/organ/heart/hemophage/on_life(seconds_per_tick, times_fired)
@@ -77,9 +76,7 @@
 	// create the hud
 	else if(owner.hud_used)
 		var/datum/hud/hud_used = owner.hud_used
-		blood_tracker = new /atom/movable/screen/hemophage/blood(null, hud_used)
-		hud_used.infodisplay += blood_tracker
-
+		blood_tracker = hud_used.add_screen_object(/atom/movable/screen/hemophage/blood, HUD_MOB_MASQUERADE_VIOLATION, HUD_GROUP_INFO, update_screen = TRUE)
 		owner.hud_used.show_hud(owner.hud_used.hud_version)
 
 	if(can_heal_owner_damage())

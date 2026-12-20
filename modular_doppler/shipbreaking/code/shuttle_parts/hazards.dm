@@ -157,12 +157,10 @@
 
 /obj/structure/shuttle_decoration/liquid_tank/explosive/rupture_tank()
 	playsound(src, 'sound/effects/bamf.ogg', 75, TRUE)
-	var/datum/effect_system/fluid_spread/foam/foam = new
 	var/datum/reagents/foamreagent = new /datum/reagents(100)
 	foamreagent.add_reagent(/datum/reagent/toxin/acid/nitracid, 30)
 	foamreagent.add_reagent(/datum/reagent/toxin/acid, 70)
-	foam.set_up(rupture_range, holder = src, location = get_turf(src), carry = foamreagent)
-	foam.start()
+	do_foam(rupture_range, src, get_turf(src), foam_type = /datum/effect_system/fluid_spread/foam, carry = foamreagent)
 	Destroy()
 
 /obj/structure/shuttle_decoration/liquid_tank/explosive/hydrazine
@@ -199,12 +197,10 @@
 
 /obj/structure/shuttle_decoration/liquid_tank/explosive/lithium/rupture_tank()
 	playsound(src, 'sound/effects/bamf.ogg', 75, TRUE)
-	var/datum/effect_system/fluid_spread/foam/long/foam = new
 	var/datum/reagents/foamreagent = new /datum/reagents(100)
 	foamreagent.add_reagent(/datum/reagent/clf3, 50)
 	foamreagent.add_reagent(/datum/reagent/napalm, 50)
-	foam.set_up(rupture_range, holder = src, location = get_turf(src), carry = foamreagent)
-	foam.start()
+	do_foam(rupture_range, src, get_turf(src), foam_type = /datum/effect_system/fluid_spread/foam, carry = foamreagent)
 	explosion(src, heavy_impact_range = 0, light_impact_range = 0, flame_range = rupture_range, flash_range = rupture_range * 3, smoke = TRUE)
 	Destroy()
 

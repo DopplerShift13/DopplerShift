@@ -9,7 +9,7 @@
 		/obj/item/bodypart/arm/right/robot = 1,
 	)
 
-/mob/living/simple_animal/bot/secbot
+/mob/living/basic/bot/secbot
 	baton_type = /obj/item/melee/baton/doppler_security
 
 /datum/supply_pack/security/baton

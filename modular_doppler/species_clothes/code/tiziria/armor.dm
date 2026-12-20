@@ -55,17 +55,24 @@
 	worn_icon = 'modular_doppler/species_clothes/icons/tiziria/gear_worn.dmi'
 	worn_icon_state = "armor"
 	supported_bodyshapes = null
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON_STATE = "armor",
-			RESKIN_WORN_ICON_STATE = "armor"
-		),
-		"Bronze" = list(
-			RESKIN_ICON_STATE = "armor_bronze",
-			RESKIN_WORN_ICON_STATE = "armor_bronze"
-		)
-	)
+
+/obj/item/clothing/suit/armor/lizard/setup_reskins()
+	AddComponent(/obj/item/clothing/suit/armor/lizard, /datum/atom_skin/lizard_armor)
+
+/datum/atom_skin/lizard_armor
+	abstract_type = /datum/atom_skin/lizard_armor
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/lizard_armor/regular
+	preview_name = "Regular"
+	new_icon_state = "armor"
+	new_worn_icon_state = "armor"
+
+/datum/atom_skin/lizard_armor/vatborn
+	preview_name = "Bronze"
+	new_icon_state = "armor_bronze"
+	new_worn_icon_state = "armor_bronze"
 
 /obj/item/clothing/suit/armor/lizard/Initialize(mapload)
 	. = ..()

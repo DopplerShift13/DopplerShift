@@ -26,39 +26,48 @@
 		"Custom" = "hypovial-custom",
 	)
 
-/obj/item/reagent_containers/cup/hypovial/Initialize(mapload)
-	. = ..()
-	RegisterSignal(src, COMSIG_OBJ_RESKIN, PROC_REF(on_reskin))
+/obj/item/reagent_containers/cup/hypovial/setup_reskins()
+	AddComponent(/obj/item/reagent_containers/cup/hypovial, /datum/atom_skin/hypovial, TRUE)
 
-/obj/item/reagent_containers/cup/hypovial/Destroy(force)
-	. = ..()
-	UnregisterSignal(src, COMSIG_OBJ_RESKIN)
+/datum/atom_skin/hypovial
+	abstract_type = /datum/atom_skin/hypovial
+	change_base_icon_state = TRUE
 
-/obj/item/reagent_containers/cup/hypovial/examine(mob/user)
-	. = ..()
-	. += span_notice("Ctrl-Shift-Click to reskin or set a custom color.")
+/datum/atom_skin/hypovial/hypovial_sterile
+	preview_name = "Sterile"
+	new_icon_state = "hypovial"
 
-/obj/item/reagent_containers/cup/hypovial/click_ctrl_shift(mob/user)
-	current_skin = null
-	icon_state = initial(icon_state)
-	icon = initial(icon)
-	greyscale_colors = null
-	reskin_obj(user)
+/datum/atom_skin/hypovial/hypovial_generic
+	preview_name = "Generic"
+	new_icon_state = "hypovial-generic"
 
-/obj/item/reagent_containers/cup/hypovial/proc/on_reskin()
-	if(current_skin == "Custom")
-		icon_state = unique_reskin["Sterile"]
-		current_skin = unique_reskin["Sterile"]
-		var/atom/fake_atom = src
-		var/list/allowed_configs = list()
-		var/config = initial(fake_atom.greyscale_config)
-		allowed_configs += "[config]"
-		if(greyscale_colors == null)
-			greyscale_colors = "#FFFF00"
-		var/datum/greyscale_modify_menu/menu = new(src, usr, allowed_configs)
-		menu.ui_interact(usr)
-	else
-		icon_state = unique_reskin[current_skin]
+/datum/atom_skin/hypovial/hypovial_brute
+	preview_name = "Brute"
+	new_icon_state = "hypovial-brute"
+
+/datum/atom_skin/hypovial/hypovial_burn
+	preview_name = "Burn"
+	new_icon_state = "hypovial-burn"
+
+/datum/atom_skin/hypovial/hypovial_tox
+	preview_name = "Toxin"
+	new_icon_state = "hypovial-tox"
+
+/datum/atom_skin/hypovial/hypovial_oxy
+	preview_name = "Oxyloss"
+	new_icon_state = "hypovial-oxy"
+
+/datum/atom_skin/hypovial/hypovial_crit
+	preview_name = "Crit"
+	new_icon_state = "hypovial-crit"
+
+/datum/atom_skin/hypovial/hypovial_buff
+	preview_name = "Buff"
+	new_icon_state = "hypovial-buff"
+
+/datum/atom_skin/hypovial/hypovial_custom
+	preview_name = "Custom"
+	new_icon_state = "hypovial-custom"
 
 /obj/item/reagent_containers/cup/hypovial/update_overlays()
 	. = ..()
@@ -116,19 +125,50 @@
 	possible_transfer_amounts = list(1,2,5,10,20,30,40,50,100)
 	type_suffix = "-l"
 
-	unique_reskin = list(
-		"Sterile" = "hypoviallarge",
-		"Generic" = "hypoviallarge-generic",
-		"Brute" = "hypoviallarge-brute",
-		"Burn" = "hypoviallarge-burn",
-		"Toxin" = "hypoviallarge-tox",
-		"Oxyloss" = "hypoviallarge-oxy",
-		"Crit" = "hypoviallarge-crit",
-		"Buff" = "hypoviallarge-buff",
-		"Custom" = "hypoviallarge-custom",
-	)
+/obj/item/reagent_containers/cup/hypovial/large/setup_reskins()
+	AddComponent(/obj/item/reagent_containers/cup/hypovial/large, /datum/atom_skin/hypovial_large, TRUE)
 
-/obj/item/reagent_containers/cup/hypovial/large/style/
+/datum/atom_skin/hypovial_large
+	abstract_type = /datum/atom_skin/hypovial_large
+	change_base_icon_state = TRUE
+
+/datum/atom_skin/hypovial_large/hypoviallarge
+	preview_name = "Sterile"
+	new_icon_state = "hypoviallarge"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-generic
+	preview_name = "Generic"
+	new_icon_state = "hypoviallarge-generic"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-brute
+	preview_name = "Brute"
+	new_icon_state = "hypoviallarge-brute"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-burn
+	preview_name = "Burn"
+	new_icon_state = "hypoviallarge-burn"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-tox
+	preview_name = "Toxin"
+	new_icon_state = "hypoviallarge-tox"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-oxy
+	preview_name = "Oxyloss"
+	new_icon_state = "hypoviallarge-oxy"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-crit
+	preview_name = "Crit"
+	new_icon_state = "hypoviallarge-crit"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-buff
+	preview_name = "Buff"
+	new_icon_state = "hypoviallarge-buff"
+
+/datum/atom_skin/hypovial_large/hypoviallarge-custom
+	preview_name = "Custom"
+	new_icon_state = "hypoviallarge-custom"
+
+/obj/item/reagent_containers/cup/hypovial/large/style
 	icon_state = "hypoviallarge"
 
 //Styles

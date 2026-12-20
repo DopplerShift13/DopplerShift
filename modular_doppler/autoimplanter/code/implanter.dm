@@ -179,10 +179,7 @@
 		implant_organ.Insert(carbon_occupant)
 		var/obj/item/bodypart/damaged_bodypart = carbon_occupant.get_bodypart(organ_body_zone)
 		playsound(src, 'sound/items/handling/surgery/saw.ogg', 50, TRUE)
-		if(damaged_bodypart.bodytype & BODYTYPE_ROBOTIC)
-			var/datum/wound/slash/flesh/surgery_wound = new /datum/wound/electrical_damage/slash/moderate()
-			surgery_wound.apply_wound(damaged_bodypart)
-		else
+		if(!(damaged_bodypart.bodytype & BODYTYPE_ROBOTIC)) // TODO: replace with new robots wounds when ready
 			var/datum/wound/slash/flesh/surgery_wound = new /datum/wound/slash/flesh/severe()
 			surgery_wound.apply_wound(damaged_bodypart)
 		organ_to_fridge_input -= implant_organ

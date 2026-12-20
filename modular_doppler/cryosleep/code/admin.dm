@@ -2,7 +2,7 @@
 /mob/proc/send_to_cryo(with_paper = FALSE)
 	//effect
 	playsound(loc, 'sound/effects/magic/repulse.ogg', 100, 1)
-	do_sparks(10, 1, loc, get_turf(src), /datum/effect_system/spark_spread/quantum)
+	do_sparks(10, 1, loc, get_turf(src), /datum/effect_system/basic/spark_spread/quantum)
 
 	//make a paper if need
 	if(with_paper)

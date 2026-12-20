@@ -7,6 +7,5 @@
 	buildstacktype = /obj/item/stack/sheet/aluminum
 	buildstackamount = 2
 	has_water_reclaimer = TRUE
-	pixel_shift = 20
 
 MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sink/cycler, (20))

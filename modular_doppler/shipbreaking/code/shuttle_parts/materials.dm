@@ -27,13 +27,7 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 	name = "aluminum"
 	desc = "Common aluminum used most often in spacecraft interiors."
 	color = "#9b9893"
-	categories = list(
-		MAT_CATEGORY_SILO = TRUE,
-		MAT_CATEGORY_RIGID = TRUE,
-		MAT_CATEGORY_BASE_RECIPES = TRUE,
-		MAT_CATEGORY_ITEM_MATERIAL = TRUE,
-		MAT_CATEGORY_ITEM_MATERIAL_COMPLEMENTARY = TRUE,
-	)
+	mat_flags = ITEM_MATERIAL_CLASSES | MATERIAL_SILO_STORED | MATERIAL_BASIC_RECIPES
 	sheet_type = /obj/item/stack/sheet/aluminum
 	ore_type = null
 	value_per_unit = 30 / SHEET_MATERIAL_AMOUNT
@@ -43,11 +37,17 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 	points_per_unit = 1 / SHEET_MATERIAL_AMOUNT
 	tradable = FALSE
 	tradable_base_quantity = MATERIAL_QUANTITY_UNCOMMON
-	fish_weight_modifier = 1.1
-	strength_modifier = 0.8
-	integrity_modifier = 0.8
-
+	mat_properties = list(
+		MATERIAL_DENSITY = 5,
+		MATERIAL_HARDNESS = 5,
+		MATERIAL_FLEXIBILITY = 3,
+		MATERIAL_REFLECTIVITY = 4,
+		MATERIAL_ELECTRICAL = 6,
+		MATERIAL_THERMAL = 5,
+		MATERIAL_CHEMICAL = 3,
+	)
 /datum/material/aluminum/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
+	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
 	return TRUE
 
@@ -70,13 +70,7 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 	name = "nanocarbon"
 	desc = "Extremely rigid engineered micro-carbon alloy for ship hulls."
 	color = "#39373b"
-	categories = list(
-		MAT_CATEGORY_SILO = TRUE,
-		MAT_CATEGORY_RIGID = TRUE,
-		MAT_CATEGORY_BASE_RECIPES = TRUE,
-		MAT_CATEGORY_ITEM_MATERIAL = TRUE,
-		MAT_CATEGORY_ITEM_MATERIAL_COMPLEMENTARY = TRUE,
-	)
+	mat_flags = ITEM_MATERIAL_CLASSES | MATERIAL_SILO_STORED | MATERIAL_BASIC_RECIPES
 	sheet_type = /obj/item/stack/sheet/nanocarbon
 	ore_type = null
 	value_per_unit = 50 / SHEET_MATERIAL_AMOUNT
@@ -86,11 +80,17 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 	points_per_unit = 1 / SHEET_MATERIAL_AMOUNT
 	tradable = FALSE
 	tradable_base_quantity = MATERIAL_QUANTITY_UNCOMMON
-	fish_weight_modifier = 0.8
-	strength_modifier = 1.5
-	integrity_modifier = 0.8 // it shatters instead of denting
-
+	mat_properties = list(
+		MATERIAL_DENSITY = 5,
+		MATERIAL_HARDNESS = 8,
+		MATERIAL_FLEXIBILITY = 0,
+		MATERIAL_REFLECTIVITY = 4,
+		MATERIAL_ELECTRICAL = 7,
+		MATERIAL_THERMAL = 7,
+		MATERIAL_CHEMICAL = 5,
+	)
 /datum/material/nanocarbon/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
+	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
 	return TRUE
 

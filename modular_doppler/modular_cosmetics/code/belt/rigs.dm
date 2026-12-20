@@ -1,23 +1,30 @@
 /obj/item/storage/belt/military/pouches
-	icon = 'modular_doppler/modular_cosmetics/icons/obj/belt/webbing_skins.dmi'
-	worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/belt/webbing_skins.dmi'
 	name = "tactical combat pouches"
 	desc = "A web of pockets hung across your chest for storing various murder implements."
+	icon = 'modular_doppler/modular_cosmetics/icons/obj/belt/webbing_skins.dmi'
+	worn_icon = 'modular_doppler/modular_cosmetics/icons/mob/belt/webbing_skins.dmi'
 	icon_state = "militarywebbing2"
 	worn_icon_state = "militarywebbing2"
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON_STATE = "militarywebbing2",
-			RESKIN_WORN_ICON_STATE = "militarywebbing2"
-		),
-		"Evil" = list(
-			RESKIN_ICON_STATE = "evilwebbing",
-			RESKIN_WORN_ICON_STATE = "evilwebbing"
-		)
-	)
 	supported_bodyshapes = null
 	bodyshape_icon_files = null
+
+/obj/item/storage/belt/military/pouches/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/military_belt_pouches)
+
+/datum/atom_skin/military_belt_pouches
+	abstract_type = /datum/atom_skin/military_belt_pouches
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/military_belt_pouches/regular
+	preview_name = "Regular"
+	new_icon_state = "militarywebbing2"
+	new_worn_icon_state = "militarywebbing2"
+
+/datum/atom_skin/military_belt_pouches/evil
+	preview_name = "Evil"
+	new_icon_state = "evilwebbing"
+	new_worn_icon_state = "evilwebbing"
 
 /datum/storage/heavy_ammo_belt
 	max_slots = 3
@@ -36,16 +43,24 @@
 	icon_state = "gunnerwebbing"
 	worn_icon_state = "gunnerwebbing"
 	storage_type = /datum/storage/heavy_ammo_belt
-	unique_reskin = list(
-		"Regular" = list(
-			RESKIN_ICON_STATE = "gunnerwebbing",
-			RESKIN_WORN_ICON_STATE = "gunnerwebbing"
-		),
-		"Evil" = list(
-			RESKIN_ICON_STATE = "evilgunner",
-			RESKIN_WORN_ICON_STATE = "evilgunner"
-		)
-	)
+
+/obj/item/storage/belt/military/pouches/heavy_ammo/setup_reskins()
+	AddComponent(/datum/component/reskinable_item, /datum/atom_skin/military_belt_pouches_heavyammo)
+
+/datum/atom_skin/military_belt_pouches_heavyammo
+	abstract_type = /datum/atom_skin/military_belt_pouches_heavyammo
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/military_belt_pouches_heavyammo/regular
+	preview_name = "Regular"
+	new_icon_state = "gunnerwebbing"
+	new_worn_icon_state = "gunnerwebbing"
+
+/datum/atom_skin/military_belt_pouches_heavyammo/evil
+	preview_name = "Evil"
+	new_icon_state = "evilgunner"
+	new_worn_icon_state = "evilgunner"
 
 //preloaded variant for a security loadout package
 /obj/item/storage/belt/military/pouches/security_gunner_package
