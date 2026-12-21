@@ -135,33 +135,7 @@
 	lit = TRUE
 	playsound(src.loc, 'sound/items/lighter/cig_light.ogg', 100, 1)
 	set_light_on(TRUE)
-
-	if(reagents?.has_reagent(/datum/reagent/flash_powder))	// flashpowder explodes
-		if(!isliving(loc))
-			loc.visible_message(span_hear("\The [src] burns up!"))
-			qdel(src)
-			return
-		var/mob/living/user = loc
-		loc.visible_message(span_hear("[user]'s [name] burns up as [p_they(user)] fall to the ground!"), span_danger("The solution violently explodes!"))
-		user.flash_act(INFINITY, visual = TRUE, length = 5 SECONDS)
-		user.playsound_local(get_turf(user), SFX_EXPLOSION, 50, TRUE)
-		user.cause_hallucination(/datum/hallucination/death, "trick trick [name]")
-		qdel(src)
-		return
-	if(reagents?.get_reagent_amount(/datum/reagent/toxin/plasma))	// plasma explodes
-		var/datum/effect_system/reagents_explosion/e = new()
-		e.set_up(round(reagents.get_reagent_amount(/datum/reagent/toxin/plasma) / 2.5, 1), get_turf(src), 0, 0)
-		e.start(src)
-		qdel(src)
-		return
-	if(reagents?.get_reagent_amount(/datum/reagent/fuel))	// fuel explodes
-		var/datum/effect_system/reagents_explosion/e = new()
-		e.set_up(round(reagents.get_reagent_amount(/datum/reagent/fuel) / 5, 1), get_turf(src), 0, 0)
-		e.start(src)
-		qdel(src)
-		return
-
-	reagents.flags &= ~(NO_REACT)
+	reagents.expose_temperature(1000)
 	reagents.handle_reactions()
 	if(flavor_text)
 		var/turf/bong_turf = get_turf(src)

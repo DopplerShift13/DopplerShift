@@ -183,5 +183,5 @@
 
 /obj/structure/shuttle_decoration/munition/chaff_flares/disaster_effects()
 	explosion(src, heavy_impact_range = 2, light_impact_range = 4, flame_range = 4, flash_range = 5, smoke = TRUE)
-	do_smoke(5, src, get_turf(src), smoke_type = datum/effect_system/fluid_spread/smoke/ecm)
+	do_smoke(5, src, get_turf(src), smoke_type = /datum/effect_system/fluid_spread/smoke/ecm)
 	Destroy()

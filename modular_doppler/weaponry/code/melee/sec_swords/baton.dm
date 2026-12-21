@@ -75,11 +75,23 @@
 	//if a stun is applied or not
 	. = cell.use(deducted_charge)
 
-/obj/item/melee/baton/doppler_security/clumsy_check(mob/living/carbon/human/user)
+/obj/item/melee/baton/doppler_security/try_stun(mob/living/target, mob/living/user, harmbatonning)
 	. = ..()
-	if(.)
+	if(. && HAS_TRAIT(user, TRAIT_CLUMSY))
 		SEND_SIGNAL(user, COMSIG_LIVING_MINOR_SHOCK)
 		deductcharge(cell_hit_cost)
+		user.visible_message(
+			span_danger("[user] accidentally hits [user.p_them()]self over the head with [src]! What a doofus!"),
+			span_userdanger("You accidentally hit yourself over the head with [src]!"),
+			visible_message_flags = ALWAYS_SHOW_SELF_MESSAGE,
+		)
+
+		finalize_baton_attack(user, user, clumsy = TRUE)
+		user.apply_damage(2 * force, BRUTE, BODY_ZONE_HEAD, attacking_item = src)
+		log_combat(user, user, "accidentally stun attacked [user.p_them()]self due to their clumsiness", src)
+		user.do_attack_animation(user)
+		user.changeNext_move(attack_speed)
+		return TRUE // you hit yourself, nerd
 
 /obj/item/melee/baton/doppler_security/baton_effect(mob/living/target, mob/living/user, modifiers, stun_override)
 	if(iscyborg(loc))

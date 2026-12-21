@@ -15,7 +15,7 @@
 	/// Whether or not the strap is currently hidden or visible
 	var/strap_hidden
 
-/obj/item/melee/razorwire/setup_reskins()
+/obj/item/clothing/mask/paper/setup_reskins()
 	AddComponent(/obj/item/clothing/mask/paper, /datum/atom_skin/paper_mask, TRUE)
 
 /datum/atom_skin/paper_mask

@@ -44,11 +44,12 @@
 	var/mob/living/living_target = healing_target
 	var/total_healing_bonus = 0
 
-	// If the target is laying down at a sufficient surgery spot.
-	if(living_target.body_position == LYING_DOWN)
+	// If the target is laying down at a sufficient surgery spot. TODO: NEEDS REWORKED TO NEW SURGERY CODE
+
+	/*if(living_target.body_position == LYING_DOWN)
 		var/location_modifier = get_location_modifier(living_target)
 		if(location_modifier > 0.5) // An unsupported turf returns the surgery baseline of 0.5.
-			total_healing_bonus += operating_table_healing_bonus * location_modifier
+			total_healing_bonus += operating_table_healing_bonus * location_modifier*/
 
 	// If the target is under the effects of painkillers.
 	if(HAS_TRAIT(living_target, TRAIT_ANALGESIA))

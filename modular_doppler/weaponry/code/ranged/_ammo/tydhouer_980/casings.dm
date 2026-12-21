@@ -162,9 +162,7 @@
 /obj/projectile/bullet/c980grenade/smoke/fuse_activation(atom/target)
 	playsound(src, 'modular_doppler/weaponry/sounds/grenade_burst.ogg', 50, TRUE, 5)
 	playsound(src, 'sound/effects/smoke.ogg', 50, TRUE, -3)
-	var/datum/effect_system/fluid_spread/smoke/bad/smoke = new
-	smoke.set_up(GRENADE_SMOKE_RANGE, holder = src, location = src)
-	smoke.start()
+	do_smoke(GRENADE_SMOKE_RANGE, holder = src, location = src, smoke_type = /datum/effect_system/fluid_spread/smoke/bad)
 
 /obj/item/ammo_box/magazine/ammo_stack/c980grenade/prefilled/smoke
 	ammo_type = /obj/item/ammo_casing/c980grenade/smoke
@@ -183,9 +181,7 @@
 /obj/projectile/bullet/c980grenade/ecm/fuse_activation(atom/target)
 	playsound(src, 'modular_doppler/weaponry/sounds/grenade_burst.ogg', 50, TRUE, 5)
 	playsound(src, 'sound/effects/smoke.ogg', 50, TRUE, -3)
-	var/datum/effect_system/fluid_spread/smoke/ecm/smoke = new
-	smoke.set_up(GRENADE_ECM_RANGE, holder = src, location = src)
-	smoke.start()
+	do_smoke(GRENADE_ECM_RANGE, holder = src, location = src, smoke_type = /datum/effect_system/fluid_spread/smoke/ecm)
 
 /datum/effect_system/fluid_spread/smoke/ecm
 	effect_type = /obj/effect/particle_effect/fluid/smoke/ecm
@@ -292,9 +288,7 @@
 /obj/projectile/bullet/c980grenade/shrapnel/phosphor/fuse_activation(atom/target)
 	. = ..()
 	playsound(src, 'sound/effects/smoke.ogg', 50, TRUE, -3)
-	var/datum/effect_system/fluid_spread/smoke/quick/smoke = new
-	smoke.set_up(GRENADE_SMOKE_RANGE, holder = src, location = src)
-	smoke.start()
+	do_smoke(GRENADE_SMOKE_RANGE, holder = src, location = src, smoke_type = /datum/effect_system/fluid_spread/smoke/quick)
 
 /obj/item/grenade/c980payload/phosphor
 	shrapnel_type = /obj/projectile/bullet/incendiary/fire/backblast/short_range

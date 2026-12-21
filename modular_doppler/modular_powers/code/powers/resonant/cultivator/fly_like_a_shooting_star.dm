@@ -49,7 +49,6 @@
 	user.AddElementTrait(TRAIT_ASTRAL_TOUCHED_FLIGHT, REF(src), /datum/element/simple_flying)
 	if(!flight_trail)
 		flight_trail = new
-	flight_trail.set_up(user)
 	flight_trail.start()
 
 /// Removes the flight trait and particles on alignment deactivation

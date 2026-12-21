@@ -251,12 +251,6 @@
 	)
 	greyscale_colors = "#636369#636369"
 	flags_1 = IS_PLAYER_COLORABLE_1
-	unique_reskin = list(
-						"Masculine" = "gags_latexsuit",
-						"Feminine" = "gags_latexsuit_d",
-						"Masculine Half-suit" = "gags_halflatexsuit",
-						"Feminine Half-suit" = "gags_halflatexsuit_d",
-						)
 
 /obj/item/clothing/under/nevada_uniform
 	name = "\improper Nevada Beverage Co. uniform"

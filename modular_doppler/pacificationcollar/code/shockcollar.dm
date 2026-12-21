@@ -50,9 +50,7 @@
 		addtimer(VARSET_CALLBACK(src, shock_cooldown, FALSE), 100)
 
 		to_chat(affected_mob, span_danger("You feel a sharp shock from the collar!"))
-		var/datum/effect_system/spark_spread/created_sparks = new /datum/effect_system/spark_spread
-		created_sparks.set_up(3, 1, affected_mob)
-		created_sparks.start()
+		do_sparks(3, 1, affected_mob, src, /datum/effect_system/basic/spark_spread)
 
 		affected_mob.Paralyze(30)
 		affected_mob.adjust_stutter(30 SECONDS)

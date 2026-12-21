@@ -72,6 +72,8 @@
 // DOPPLER EDIT ADDITION - stupid doppler HUD shit
 #define HUD_MOB_CULTIVATION_SIMULATOR "mob_cultivator_ui"
 #define HUD_MOB_MASQUERADE_VIOLATION "mob_hemophage"
+#define HUD_MOB_INDULGENCES "mob_theologist_ui"
+#define HUD_MOB_BITE_MY_SHINY_METAL_ASS "mob_theologist_ui"
 // DOPPLER EDIT ADDITION END
 
 #define HUD_OOZE_NUTRITION_DISPLAY "ooze_nutrition_display"

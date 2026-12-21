@@ -160,9 +160,11 @@
 	inhand_icon_state = null
 	lefthand_file = 'icons/mob/inhands/items_lefthand.dmi'
 	righthand_file = 'icons/mob/inhands/items_righthand.dmi'
-	uses_advanced_reskins = TRUE
 	actions_types = list(/datum/action/item_action/flip)
 	var/flipped = FALSE
+
+/obj/item/clothing/glasses/hud/eyepatch/setup_reskins()
+	return
 
 /obj/item/clothing/glasses/hud/eyepatch/click_alt(mob/user)
 	. = ..()

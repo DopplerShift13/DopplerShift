@@ -97,7 +97,9 @@
 /obj/item/storage/belt/military/pouches/shocktrooper
 	icon_state = "evilwebbing"
 	worn_icon_state = "evilwebbing"
-	uses_advanced_reskins = FALSE
+
+/obj/item/storage/belt/military/pouches/shocktrooper/setup_reskins()
+	return
 
 /obj/item/storage/belt/military/pouches/shocktrooper/PopulateContents()
 	for(var/i in 1 to 7)

@@ -300,7 +300,7 @@
 	new /obj/item/clothing/shoes/lizard_shins(src)
 	new /obj/item/clothing/mask/snout_balaclava(src)
 	new /obj/item/mod/control/pre_equipped/raider(src) // 10 TC
-	new /obj/item/tank/jetpack/oxygen/harness(src) // 1 TC
+	new /obj/item/tank/jetpack/harness(src) // 1 TC
 	new /obj/item/melee/tizirian_sword/megachoppa(src) // 4 TC
 	new /obj/item/gun/ballistic/bolt_thrower(src) // 10 TC (maybe more, but who cares)
 	new /obj/item/ammo_box/magazine/ammo_stack/bolt_slug/full(src) // 1 TC

@@ -59,7 +59,7 @@
 
 /obj/projectile/bullet/c25euro/tracer/Initialize(mapload)
 	. = ..()
-	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST, damage_multiplier = 5)
+	AddComponent(/datum/component/bane, mob_biotypes = MOB_BEAST, damage_multiplier = 5)
 
 /obj/projectile/bullet/c25euro/tracer/update_overlays()
 	. = ..()

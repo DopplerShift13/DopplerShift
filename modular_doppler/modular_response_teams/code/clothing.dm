@@ -290,7 +290,6 @@
 
 /obj/item/clothing/suit/armor/heavy_ballistic/Initialize(mapload)
 	. = ..()
-	AddComponent(/datum/component/adjust_fishing_difficulty, 5)
 	init_rustle_component()
 
 /obj/item/clothing/suit/armor/heavy_ballistic/proc/init_rustle_component()

@@ -21,7 +21,7 @@
 
 	var/mob/dead/observer/ghost = user.ghostize(FALSE)
 
-	do_sparks(10, 1, user, get_turf(user), /datum/effect_system/spark_spread/quantum)
+	do_sparks(10, 1, user, get_turf(user), /datum/effect_system/basic/spark_spread/quantum)
 
 	qdel(user)
 

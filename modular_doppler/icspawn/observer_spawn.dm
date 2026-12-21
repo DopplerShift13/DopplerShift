@@ -80,7 +80,7 @@
 		switch(teleport_option)
 			if("Bluespace")
 				spawned_player.forceMove(current_turf)
-				do_sparks(10, 1, spawned_player, get_turf(spawned_player), /datum/effect_system/spark_spread/quantum)
+				do_sparks(10, 1, spawned_player, get_turf(spawned_player), /datum/effect_system/basic/spark_spread/quantum)
 			if("Pod")
 				var/obj/structure/closet/supplypod/empty_pod = new()
 

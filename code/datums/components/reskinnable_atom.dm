@@ -28,6 +28,9 @@
 	var/new_icon_state
 	/// Specifies the icon state for the atom's appearance in hand. Should appear in both new_lefthand_file and new_righthand_file.
 	var/new_inhand_icon_state
+	/// DOPPLER EDIT START - we fucking forgot new worn state at /tg/
+	var/new_worn_icon_state
+	/// DOPPLET EDIT END
 	/// Optional, specifies the left hand inhand icon file. Don't forget to set the right hand file as well.
 	var/new_lefthand_file
 	/// Optional, specifies the right hand inhand icon file. Don't forget to set the left hand file as well.
@@ -89,7 +92,7 @@
 			APPLY_VAR_OR_RESET_INITIAL(item_apply_to, lefthand_file, new_lefthand_file, reset_missing)
 			APPLY_VAR_OR_RESET_INITIAL(item_apply_to, righthand_file, new_righthand_file, reset_missing)
 		if(change_worn_icon_state)
-			APPLY_VAR_OR_RESET_INITIAL(item_apply_to, worn_icon_state, new_icon_state, reset_missing)
+			APPLY_VAR_OR_RESET_INITIAL(item_apply_to, worn_icon_state, new_worn_icon_state || new_icon_state, reset_missing) // DOPPLER EDIT CHANGE - lmao we forgot worn icon customization at /tg/
 		if(change_inhand_icon_state || new_inhand_icon_state)
 			APPLY_VAR_OR_RESET_INITIAL(item_apply_to, inhand_icon_state, new_inhand_icon_state || new_icon_state, reset_missing)
 

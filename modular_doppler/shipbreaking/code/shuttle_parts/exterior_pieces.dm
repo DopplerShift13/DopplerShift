@@ -99,11 +99,9 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/structure/shuttle_decoration/radiator, 4)
 
 /// Makes a cloud of extinguisher foam at the tile given
 /obj/structure/shuttle_decoration/extinguisher/proc/make_the_foam(turf/target_turf)
-	var/datum/effect_system/fluid_spread/foam/foam = new
 	var/datum/reagents/foamreagent = new /datum/reagents(60)
 	foamreagent.add_reagent(/datum/reagent/firefighting_foam, 60)
-	foam.set_up(4, holder = src, location = target_turf, carry = foamreagent)
-	foam.start()
+	do_foam(4, src, target_turf, foam_type = /datum/effect_system/fluid_spread/foam/firefighting, carry = foamreagent)
 
 MAPPING_DIRECTIONAL_HELPERS(/obj/structure/shuttle_decoration/extinguisher, 4)
 

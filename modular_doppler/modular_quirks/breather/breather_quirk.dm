@@ -1,5 +1,5 @@
 /datum/quirk/item_quirk/breather
-	abstract_parent_type = /datum/quirk/item_quirk/breather
+	abstract_type = /datum/quirk/item_quirk/breather
 	icon = FA_ICON_MASK_VENTILATOR
 	var/breath_type = "oxygen"
 

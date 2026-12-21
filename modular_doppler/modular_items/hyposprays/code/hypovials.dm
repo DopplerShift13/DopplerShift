@@ -12,19 +12,6 @@
 	var/chem_color = "#FFFFFF" //Used for hypospray overlay
 	var/type_suffix = "-s"
 	fill_icon = 'modular_doppler/modular_items/hyposprays/icons/hypospray_fillings.dmi'
-	current_skin = "hypovial"
-
-	unique_reskin = list(
-		"Sterile" = "hypovial",
-		"Generic" = "hypovial-generic",
-		"Brute" = "hypovial-brute",
-		"Burn" = "hypovial-burn",
-		"Toxin" = "hypovial-tox",
-		"Oxyloss" = "hypovial-oxy",
-		"Crit" = "hypovial-crit",
-		"Buff" = "hypovial-buff",
-		"Custom" = "hypovial-custom",
-	)
 
 /obj/item/reagent_containers/cup/hypovial/setup_reskins()
 	AddComponent(/obj/item/reagent_containers/cup/hypovial, /datum/atom_skin/hypovial, TRUE)
@@ -119,7 +106,6 @@
 	name = "large hypovial"
 	icon_state = "hypoviallarge"
 	fill_icon_state = "hypoviallarge_fill"
-	current_skin = "hypoviallarge"
 	desc = "A large, 100u capacity vial that fits only in the most deluxe hyposprays."
 	volume = 100
 	possible_transfer_amounts = list(1,2,5,10,20,30,40,50,100)
@@ -136,35 +122,35 @@
 	preview_name = "Sterile"
 	new_icon_state = "hypoviallarge"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-generic
+/datum/atom_skin/hypovial_large/hypoviallarge_generic
 	preview_name = "Generic"
 	new_icon_state = "hypoviallarge-generic"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-brute
+/datum/atom_skin/hypovial_large/hypoviallarge_brute
 	preview_name = "Brute"
 	new_icon_state = "hypoviallarge-brute"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-burn
+/datum/atom_skin/hypovial_large/hypoviallarge_burn
 	preview_name = "Burn"
 	new_icon_state = "hypoviallarge-burn"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-tox
+/datum/atom_skin/hypovial_large/hypoviallarge_tox
 	preview_name = "Toxin"
 	new_icon_state = "hypoviallarge-tox"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-oxy
+/datum/atom_skin/hypovial_large/hypoviallarge_oxy
 	preview_name = "Oxyloss"
 	new_icon_state = "hypoviallarge-oxy"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-crit
+/datum/atom_skin/hypovial_large/hypoviallarge_crit
 	preview_name = "Crit"
 	new_icon_state = "hypoviallarge-crit"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-buff
+/datum/atom_skin/hypovial_large/hypoviallarge_buff
 	preview_name = "Buff"
 	new_icon_state = "hypoviallarge-buff"
 
-/datum/atom_skin/hypovial_large/hypoviallarge-custom
+/datum/atom_skin/hypovial_large/hypoviallarge_custom
 	preview_name = "Custom"
 	new_icon_state = "hypoviallarge-custom"
 

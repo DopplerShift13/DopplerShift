@@ -215,8 +215,7 @@
 	// Remove all components, elements, and signals.
 	qdel(GetComponent(/datum/component/jousting))
 	qdel(GetComponent(/datum/component/butchering))
-	RemoveElement(/datum/element/bane, target_type = /mob/living/carbon/human, damage_multiplier = 0.35)
-	UnregisterSignal(src, list(COMSIG_OBJECT_PRE_BANING, COMSIG_OBJECT_ON_BANING))
+	RemoveComponentSource(REF(src), /datum/component/bane)
 
 	// Zero out our stat block.
 	block_chance = 0
@@ -233,10 +232,10 @@
 		speed = 3 SECONDS, \
 		effectiveness = 95, \
 		bonus_modifier = 5, \
+		should_bane_callback = CALLBACK(src, PROC_REF(bane_check)), \
+		on_bane_callback = CALLBACK(src, PROC_REF(bane_message)), \
 	)
-	AddElement(/datum/element/bane, target_type = /mob/living/carbon/human, damage_multiplier = 0.35)
-	RegisterSignal(src, COMSIG_OBJECT_PRE_BANING, PROC_REF(attempt_bane))
-	RegisterSignal(src, COMSIG_OBJECT_ON_BANING, PROC_REF(bane_effects))
+	AddComponentFrom(REF(src),  /datum/component/bane, affected_biotypes = MOB_HUMANOID, damage_multiplier = 0.35)
 
 	// Reset our stat block.
 	block_chance = block_chance_on

@@ -129,7 +129,7 @@
 		return
 	if(isnull(organ_owner?.hud_used))
 		return
-	organ_owner.hud_used.infodisplay -= energy_tracker
+	organ_owner.hud_used.remove_screen_object(energy_tracker)
 	QDEL_NULL(energy_tracker)
 
 /// Get a string representing our current charge, for use in crew monitors or such.
@@ -165,8 +165,10 @@
 	charge_light_type = null
 	connector_type = null
 	custom_materials = null
-	grind_results = null
 	emp_damage_modifier = 0
+
+/obj/item/stock_parts/power_store/cell/charging_stomach/grind_results()
+	return null
 
 /obj/item/stock_parts/power_store/cell/charging_stomach/examine(mob/user)
 	. = ..()

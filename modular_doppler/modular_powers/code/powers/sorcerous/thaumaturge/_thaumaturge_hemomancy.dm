@@ -61,12 +61,7 @@
 
 	// Create ours if missing.
 	if(!blood_tracker)
-		blood_tracker = new /atom/movable/screen/hemophage/blood/thaumaturge(null, hud_used)
-		hud_changed = TRUE
-
-	// Ensure ours is in infodisplay.
-	if(!(blood_tracker in hud_used.infodisplay))
-		hud_used.infodisplay += blood_tracker
+		blood_tracker = hud_used.add_screen_object(/atom/movable/screen/hemophage/blood/thaumaturge, HUD_MOB_MASQUERADE_VIOLATION, HUD_GROUP_INFO, update_screen = TRUE)
 		hud_changed = TRUE
 
 	if(hud_changed)
@@ -99,7 +94,7 @@
 	if(!blood_tracker)
 		return
 	if(attached_mob?.hud_used)
-		attached_mob.hud_used.infodisplay -= blood_tracker
+		attached_mob.hud_used.remove_screen_object(blood_tracker)
 	QDEL_NULL(blood_tracker)
 
 /// Updates on mob life

@@ -10,34 +10,45 @@
 	supported_bodyshapes = null
 	bodyshape_icon_files = null
 	worn_icon_state = "black"
-	obj_flags = UNIQUE_RENAME | INFINITE_RESKIN
-	uses_advanced_reskins = TRUE
-	unique_reskin = list(
-		"Tactical Black" = list(
-			RESKIN_ICON_STATE = "black",
-			RESKIN_WORN_ICON_STATE = "black",
-		),
-		"Shiny Steel" = list(
-			RESKIN_ICON_STATE = "shiny",
-			RESKIN_WORN_ICON_STATE = "shiny",
-		),
-		"Polished Copper" = list(
-			RESKIN_ICON_STATE = "copper",
-			RESKIN_WORN_ICON_STATE = "copper",
-		),
-		"Display Green" = list(
-			RESKIN_ICON_STATE = "green",
-			RESKIN_WORN_ICON_STATE = "green",
-		),
-		"Vintage Computer" = list(
-			RESKIN_ICON_STATE = "vintage",
-			RESKIN_WORN_ICON_STATE = "vintage",
-		),
-		"Violent Red" = list(
-			RESKIN_ICON_STATE = "violent",
-			RESKIN_WORN_ICON_STATE = "violent",
-		),
-	)
+	obj_flags = UNIQUE_RENAME
+
+/obj/item/clothing/glasses/techno_visor/setup_reskins()
+	AddComponent(/obj/item/clothing/glasses/techno_visor, /datum/atom_skin/technovisor, TRUE)
+
+/datum/atom_skin/technovisor
+	abstract_type = /datum/atom_skin/technovisor
+	change_base_icon_state = TRUE
+	change_worn_icon_state = TRUE
+
+/datum/atom_skin/technovisor/tactical_black
+	preview_name = "Tactical Black"
+	new_icon_state = "black"
+	new_worn_icon_state = "black"
+
+/datum/atom_skin/technovisor/shiny_steel
+	preview_name = "Shiny Steel"
+	new_icon_state = "shiny"
+	new_worn_icon_state = "shiny"
+
+/datum/atom_skin/technovisor/polished_copper
+	preview_name = "Polished Copper"
+	new_icon_state = "copper"
+	new_worn_icon_state = "copper"
+
+/datum/atom_skin/technovisor/display_green
+	preview_name = "Display Green"
+	new_icon_state = "green"
+	new_worn_icon_state = "green"
+
+/datum/atom_skin/technovisor/vintage_computer
+	preview_name = "Vintage Computer"
+	new_icon_state = "vintage"
+	new_worn_icon_state = "vintage"
+
+/datum/atom_skin/technovisor/violent_red
+	preview_name = "Violent Red"
+	new_icon_state = "violent"
+	new_worn_icon_state = "violent"
 
 /obj/item/clothing/glasses/techno_visor/Initialize(mapload)
 	. = ..()
