@@ -71,9 +71,41 @@
 	desc = "A voice synthesizer unique to androids. It is designed to be put in the torso."
 	zone = BODY_ZONE_CHEST
 
+/obj/item/organ/tongue/robot
+	var/static/list/bubble_icons = list("expressive" = "robot", "monotone" = "machine", "aggressive" = "syndibot") // what talksprites can we swap between
+	var/bubble_icon_override = "expressive" // what are we actually using right now
+	actions_types = list(/datum/action/item_action/organ_action/robot_voicebox)
+
 /obj/item/organ/tongue/robot/Initialize(mapload)
 	. = ..()
-	AddComponent(/datum/component/bubble_icon_override, "robot", BUBBLE_ICON_PRIORITY_ORGAN)
+	AddComponent(/datum/component/bubble_icon_override, bubble_icons[bubble_icon_override], BUBBLE_ICON_PRIORITY_ORGAN)
+
+/datum/action/item_action/organ_action/robot_voicebox
+	name = "Switch Vocoder Mode"
+	desc = "Cycles your speechbubble through three options. RMB reverses the order." // change this if we add more options obv
+	var/obj/item/organ/tongue/robot/voicebox = null
+
+/datum/action/item_action/organ_action/robot_voicebox/New()
+	..()
+	voicebox = target
+
+/datum/action/item_action/organ_action/robot_voicebox/do_effect(trigger_flags)
+	var/list/components = voicebox.GetComponents(/datum/component/bubble_icon_override)
+	if(!length(components))
+		return FALSE // this should never happen but it's good to check early in case of bizarre vv shenanigans ig
+	var/idx = voicebox.bubble_icons.Find(voicebox.bubble_icon_override)
+	if(trigger_flags & TRIGGER_SECONDARY_ACTION)
+		idx -= 1
+		if(!idx)
+			idx = length(voicebox.bubble_icons) // behold the dm reverse modulo
+	else
+		idx = (idx % length(voicebox.bubble_icons)) + 1 // this is your code on 1-indexing
+	voicebox.bubble_icon_override = voicebox.bubble_icons[idx] // first index gets us the key...
+	to_chat(owner, span_notice("You tune your vocoder to \a [voicebox.bubble_icons[idx]] voice."))
+	var/datum/component/bubble_icon_override/component = components[1]
+	component.bubble_icon = voicebox.bubble_icons[voicebox.bubble_icon_override] // ...second index, the value
+	component.get_bubble_icon(owner) // despite the name, this actually updates the owner's bubble icon, rather than just retrieving it
+	return TRUE
 
 /datum/outfit/android_preview
 	name = "Android (Species Preview)"

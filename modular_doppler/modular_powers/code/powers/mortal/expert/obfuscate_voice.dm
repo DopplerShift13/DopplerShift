@@ -37,10 +37,20 @@ Hides your voice as unknown while active. Act out the machivalean you always wan
 	duration = STATUS_EFFECT_PERMANENT
 	alert_type = /atom/movable/screen/alert/status_effect/obfuscate_voice
 	var/datum/action/cooldown/power/expert/obfuscate_voice/source_action
+	var/cached_bubble_icon
 
 /datum/status_effect/power/obfuscate_voice/on_creation(mob/living/new_owner, datum/action/cooldown/power/expert/obfuscate_voice/passed_action)
 	. = ..()
 	source_action = passed_action
+	var/obj/item/organ/tongue/robot/voicebox = new_owner.get_organ_by_type(/obj/item/organ/tongue/robot)
+	if(voicebox)
+		cached_bubble_icon = new_owner.bubble_icon
+		new_owner.bubble_icon = "machine" // unknown voice = greyscale talksprite
+
+/datum/status_effect/power/obfuscate_voice/Destroy() // for some reason, putting this in on_remove doesn't work. not entirely sure what's up with that
+	if(cached_bubble_icon)
+		owner.bubble_icon = cached_bubble_icon
+	. = ..()
 
 /datum/status_effect/power/obfuscate_voice/on_apply()
 	ADD_TRAIT(owner, TRAIT_UNKNOWN_VOICE, TRAIT_STATUS_EFFECT(id))
