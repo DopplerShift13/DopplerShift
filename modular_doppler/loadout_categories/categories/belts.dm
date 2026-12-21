@@ -133,6 +133,10 @@
 	name = "Tajaran Duelist's Blade Sheath"
 	item_path = /obj/item/storage/belt/tajaran_sheath
 
+/datum/loadout_item/belts/sheath/tchotchkean_sword
+	name = "Tchotchkean Canesword"
+	item_path = /obj/item/storage/belt/tchotchkean_cane
+
 /**
  * KITS
  */
