@@ -71,6 +71,10 @@
 	desc = "A voice synthesizer unique to androids. It is designed to be put in the torso."
 	zone = BODY_ZONE_CHEST
 
+/obj/item/organ/tongue/robot/Initialize(mapload)
+	. = ..()
+	AddComponent(/datum/component/bubble_icon_override, "robot", BUBBLE_ICON_PRIORITY_ORGAN)
+
 /datum/outfit/android_preview
 	name = "Android (Species Preview)"
 	// nude
