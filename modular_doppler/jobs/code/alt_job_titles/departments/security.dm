@@ -4,28 +4,32 @@
 		JOB_CHIEF_GUARD,
 		"Security Chief",
 		"Head of Security",
+		"Sheriff",
 	)
 
+/* deprecated role
 /datum/job/warden
 	alt_titles = list(
 		JOB_DISPATCHER,
 		"Dispatch Guard",
 		"Armoury Keeper",
 	)
+*/
 
 /datum/job/detective
 	alt_titles = list(
 		JOB_INVESTIGATOR,
-		"Detective",
-		"Forensic Scientist",
-		"Forensic Technician",
+		"Private Investigator",
+		"Gumshoe",
 	)
 
+/* deprecated role
 /datum/job/security_officer
 	alt_titles = list(
 		JOB_SECURITY_GUARD,
 		"Cadet Guard",
 	)
+*/
 
 /datum/job/command_bodyguard
 	alt_titles = list(
