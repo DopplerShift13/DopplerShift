@@ -4,7 +4,7 @@
 	assignment = JOB_PORTAUTH_COMMANDER
 	honorifics = list("Commander", "CMDR.")
 	honorific_positions = HONORIFIC_POSITION_LAST | HONORIFIC_POSITION_NONE
-	trim_icon = 'modular_doppler/modular_jobs/icons/card.dmi'
+	trim_icon = 'modular_doppler/jobs/icons/card.dmi'
 	trim_state = "trim_portauthority"
 	sechud_icon_state = "hudportauthority"
 	department_color = COLOR_PA_ORANGE
@@ -25,7 +25,7 @@
 /datum/id_trim/centcom/ert/voidcorps
 	department_color = COLOR_PA_ORANGE
 	subdepartment_color = COLOR_PA_ORANGE
-	trim_icon = 'modular_doppler/modular_jobs/icons/card.dmi'
+	trim_icon = 'modular_doppler/jobs/icons/card.dmi'
 	trim_state = "trim_voidcorps_commander"
 	sechud_icon_state = "hudvoidcorpscommander"
 
@@ -69,7 +69,7 @@
 	honorific_positions = HONORIFIC_POSITION_LAST | HONORIFIC_POSITION_NONE
 
 /datum/id_trim/centcom/ert/parc
-	trim_icon = 'modular_doppler/modular_jobs/icons/card.dmi'
+	trim_icon = 'modular_doppler/jobs/icons/card.dmi'
 	trim_state = "trim_parc_commander"
 	sechud_icon_state = "hudparccommander"
 	department_color = COLOR_PA_ORANGE
