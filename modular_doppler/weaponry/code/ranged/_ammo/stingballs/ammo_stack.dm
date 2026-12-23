@@ -8,6 +8,9 @@
 	casing_w_spacing = 3
 	casing_z_padding = 4
 
+/obj/item/ammo_box/magazine/ammo_stack/avispa_stingball/full
+	start_empty = FALSE
+
 /datum/design/avispa_stingball_autolathe
 	name = ".61 stingballs (Less Lethal)"
 	id = "61stingball_autolathe"
