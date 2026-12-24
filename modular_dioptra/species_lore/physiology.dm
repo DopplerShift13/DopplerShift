@@ -64,6 +64,30 @@
 /datum/species/lizard
 	name = "Lacertian"
 	plural_form = "Lacertians"
+	inherent_traits = list(
+		TRAIT_MUTANT_COLORS,
+		TRAIT_BEAST_EMPATHY, //bonus! beast empathy for the species from the planet with all the beasts. lizards feel kinda boring otherwise in terms of mechanics
+	)
+
+/datum/species/lizard/create_pref_temperature_perks()
+	var/list/to_add = list()
+
+	to_add += list(list(
+		SPECIES_PERK_TYPE = SPECIES_NEUTRAL_PERK,
+		SPECIES_PERK_ICON = "thermometer-empty",
+		SPECIES_PERK_NAME = "Cold-blooded",
+		SPECIES_PERK_DESC = "Lizardpeople have higher tolerance for hot temperatures, but lower \
+			tolerance for cold temperatures. Additionally, they cannot self-regulate their body temperature - \
+			they are as cold or as warm as the environment around them is. Stay warm!",
+	))
+	to_add += list(list(
+		SPECIES_PERK_TYPE = SPECIES_POSITIVE_PERK,
+		SPECIES_PERK_ICON = "fa-fish",
+		SPECIES_PERK_NAME = "Survivalist",
+		SPECIES_PERK_DESC = "Lacertians are naturally adept at living off the land; catching fish and taming beasts better than others."
+	))
+
+	return to_add
 
 /datum/species/lizard/get_physical_attributes()
 	return "Lacertians can withstand slightly higher temperatures than most species, but they are very vulnerable to the cold \
@@ -263,7 +287,6 @@
 	inherent_traits = list(
 		TRAIT_MUTANT_COLORS,
 		TRAIT_EXPERT_FISHER,
-		TRAIT_BEAST_EMPATHY,
 		TRAIT_RESISTHIGHPRESSURE, //bonus! ramatae come from a gas giant, which has evolved them a resistance to high pressures. ramatae are boring by default imo, i wanted to give them something extra to toy with
 	)
 
@@ -301,12 +324,6 @@
 			SPECIES_PERK_ICON = "fa-volume-xmark",
 			SPECIES_PERK_NAME = "Keep Quiet",
 			SPECIES_PERK_DESC = "Ramatae, while adept at sign language and making /noises,/ have underdeveloped larynxes incapable of verbal speech.",
-		),
-		list(
-			SPECIES_PERK_TYPE = SPECIES_POSITIVE_PERK,
-			SPECIES_PERK_ICON = "fa-fish",
-			SPECIES_PERK_NAME = "Survivalist",
-			SPECIES_PERK_DESC = "Ramatae are naturally adept at living off the land; catching fish and taming beasts better than others."
 		),
 	)
 
