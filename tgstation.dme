@@ -8268,4 +8268,5 @@
 #include "modular_doppler\weaponry\code\wearables\edits\detective_holster.dm"
 #include "modular_doppler\z_lore_rename\pa_4ca.dm"
 #include "modular_doppler\z_lore_rename\syndicate_removal.dm"
+#include "modular_dioptra\species_lore\physiology.dm"
 // END_INCLUDE
