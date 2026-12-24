@@ -16,9 +16,23 @@
 	custom_materials = list(/datum/material/iron=SHEET_MATERIAL_AMOUNT)
 	tool_behaviour = TOOL_MINING
 	toolspeed = 1
+	//DOPPLER EDIT ADDITION
+	sharpness = SHARP_POINTY
+	wound_bonus = 10
+	exposed_wound_bonus = 10
+	//DOPPLER EDIT ADDITION END
 	usesound = list('sound/effects/pickaxe/picaxe1.ogg', 'sound/effects/pickaxe/picaxe2.ogg', 'sound/effects/pickaxe/picaxe3.ogg')
 	attack_verb_continuous = list("hits", "pierces", "slices", "attacks")
 	attack_verb_simple = list("hit", "pierce", "slice", "attack")
+
+//DOPPLER EDIT ADDITION - Awkward to butcher with.
+/obj/item/pickaxe/Initialize(mapload)
+	. = ..()
+	AddComponent(/datum/component/butchering, \
+		speed = 10 SECONDS, \
+		effectiveness = 90, \
+		)
+//DOPPLER EDIT ADDITION END
 
 /obj/item/pickaxe/suicide_act(mob/living/user)
 	user.visible_message(span_suicide("[user] begins digging into [user.p_their()] chest! It looks like [user.p_theyre()] trying to commit suicide!"))
@@ -76,7 +90,12 @@
 /obj/item/pickaxe/drill/Initialize(mapload)
 	. = ..()
 	AddElement(/datum/element/cuffable_item) //closed handle
-
+//DOPPLER EDIT ADDITION - Don't expect precision
+	AddComponent(/datum/component/butchering, \
+		speed = 2 SECONDS, \
+		effectiveness = 30, \
+	)
+//DOPPLER EDIT ADDITION END
 /obj/item/pickaxe/drill/diamonddrill
 	name = "diamond-tipped mining drill"
 	icon_state = "diamonddrill"
@@ -89,6 +108,9 @@
 	icon_state = "jackhammer"
 	inhand_icon_state = "jackhammer"
 	toolspeed = 0.1 //the epitome of powertools. extremely fast mining
+	//DOPPLER EDIT ADDITION
+	sharpness = NONE
+	//DOPPLER EDIT ADDITION END
 	usesound = 'sound/items/weapons/sonic_jackhammer.ogg'
 	hitsound = 'sound/items/weapons/sonic_jackhammer.ogg'
 	desc = "Cracks rocks with sonic blasts."
