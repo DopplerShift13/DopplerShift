@@ -38,12 +38,12 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 	tradable = FALSE
 	tradable_base_quantity = MATERIAL_QUANTITY_UNCOMMON
 	mat_properties = list(
-		MATERIAL_DENSITY = 5,
+		MATERIAL_DENSITY = 4,
 		MATERIAL_HARDNESS = 5,
-		MATERIAL_FLEXIBILITY = 3,
-		MATERIAL_REFLECTIVITY = 4,
-		MATERIAL_ELECTRICAL = 6,
-		MATERIAL_THERMAL = 5,
+		MATERIAL_FLEXIBILITY = 4,
+		MATERIAL_REFLECTIVITY = 6,
+		MATERIAL_ELECTRICAL = 5,
+		MATERIAL_THERMAL = 6,
 		MATERIAL_CHEMICAL = 3,
 	)
 /datum/material/aluminum/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
@@ -81,14 +81,15 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 	tradable = FALSE
 	tradable_base_quantity = MATERIAL_QUANTITY_UNCOMMON
 	mat_properties = list(
-		MATERIAL_DENSITY = 5,
+		MATERIAL_DENSITY = 2,
 		MATERIAL_HARDNESS = 8,
-		MATERIAL_FLEXIBILITY = 0,
+		MATERIAL_FLEXIBILITY = 1,
 		MATERIAL_REFLECTIVITY = 4,
 		MATERIAL_ELECTRICAL = 7,
 		MATERIAL_THERMAL = 7,
 		MATERIAL_CHEMICAL = 5,
 	)
+
 /datum/material/nanocarbon/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
 	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)

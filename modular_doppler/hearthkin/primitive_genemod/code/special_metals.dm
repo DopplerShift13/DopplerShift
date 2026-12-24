@@ -9,8 +9,19 @@
 	greyscale_color = "#264d61"
 	mat_flags = MATERIAL_BASIC_RECIPES | MATERIAL_CLASS_RIGID
 	sheet_type = /obj/item/stack/sheet/cobolterium
+	mat_properties = list(
+		MATERIAL_DENSITY = 6,
+		MATERIAL_HARDNESS = 6,
+		MATERIAL_FLEXIBILITY = 2,
+		MATERIAL_REFLECTIVITY = 3,
+		MATERIAL_ELECTRICAL = 6,
+		MATERIAL_THERMAL = 7,
+		MATERIAL_CHEMICAL = 3,
+	)
+
 
 /datum/material/cobolterium/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
+	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
 	return TRUE
 
@@ -38,8 +49,18 @@
 	greyscale_color = "#c55a1d"
 	mat_flags = MATERIAL_BASIC_RECIPES | MATERIAL_CLASS_RIGID
 	sheet_type = /obj/item/stack/sheet/copporcitite
+	mat_properties = list(
+		MATERIAL_DENSITY = 6,
+		MATERIAL_HARDNESS = 6,
+		MATERIAL_FLEXIBILITY = 2,
+		MATERIAL_REFLECTIVITY = 3,
+		MATERIAL_ELECTRICAL = 6,
+		MATERIAL_THERMAL = 7,
+		MATERIAL_CHEMICAL = 3,
+	)
 
 /datum/material/copporcitite/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
+	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
 	return TRUE
 
@@ -67,8 +88,18 @@
 	greyscale_color = "#717e97"
 	mat_flags = MATERIAL_BASIC_RECIPES | MATERIAL_CLASS_RIGID
 	sheet_type = /obj/item/stack/sheet/tinumium
+	mat_properties = list(
+		MATERIAL_DENSITY = 6,
+		MATERIAL_HARDNESS = 6,
+		MATERIAL_FLEXIBILITY = 2,
+		MATERIAL_REFLECTIVITY = 3,
+		MATERIAL_ELECTRICAL = 6,
+		MATERIAL_THERMAL = 7,
+		MATERIAL_CHEMICAL = 3,
+	)
 
 /datum/material/tinumium/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
+	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
 	return TRUE
 
@@ -96,8 +127,18 @@
 	greyscale_color = "#E1C16E"
 	mat_flags = MATERIAL_BASIC_RECIPES | MATERIAL_CLASS_RIGID
 	sheet_type = /obj/item/stack/sheet/brussite
+	mat_properties = list(
+		MATERIAL_DENSITY = 6,
+		MATERIAL_HARDNESS = 6,
+		MATERIAL_FLEXIBILITY = 2,
+		MATERIAL_REFLECTIVITY = 3,
+		MATERIAL_ELECTRICAL = 6,
+		MATERIAL_THERMAL = 7,
+		MATERIAL_CHEMICAL = 3,
+	)
 
 /datum/material/brussite/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
+	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
 	return TRUE
 
