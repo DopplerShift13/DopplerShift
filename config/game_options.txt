@@ -378,7 +378,7 @@ ROUNDSTART_RACES anthromorph
 #ROUNDSTART_RACES aquatic
 ROUNDSTART_RACES insectoid
 ROUNDSTART_RACES genemod
-ROUNDSTART_RACES primitive_genemod
+#ROUNDSTART_RACES primitive_genemod
 ROUNDSTART_RACES hemophage
 ROUNDSTART_RACES slimehybrid
 
