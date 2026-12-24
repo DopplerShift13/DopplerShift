@@ -1,11 +1,15 @@
 /* Makes your Burden Twisted always convert healing into a certain damage type. Not always better, but certainly more consistent, so you can tailor your heal-mixes and all that.
+	Also heals twice as fast so it gets the job done quick.
 */
 /datum/power/theologist/twisted_fixed_fate
-	name = "Fixed Fate"
-	desc = "Choose a damage type besides suffocation. All uses of A Burden Twisted convert the target's damage into the chosen type, disregarding regular restrictions."
+	name = "Congregate Burdens"
+	desc = "Rather than twisting grievous injuries into many smaller injuries, you instead twist them into one singular, larger injury. Choose a damage type besides suffocation.\
+	\nA Burden Twisted no longer heals that damage-type, instead converting all other damage besides suffocation into that type instead, regardless of how much damage that damage-type had.\
+	\nA Burden Twisted's base healing is doubled: this does not affect the damage conversion ratio."
 	security_record_text = "Subject's healing powers always convert the target's wounds into a fixed type."
-	value = 2
-	required_powers = list(/datum/power/theologist_root/twisted)
+	value = 1
+	required_powers = list(/datum/power/theologist/root/twisted)
+	power_flags = POWER_HUMAN_ONLY | POWER_HEALING
 
 /datum/power/theologist/twisted_fixed_fate/get_security_record_text()
 	return "Subject's healing powers always convert the target's injuries into [get_preferred_damage_type()] injuries."
@@ -17,22 +21,24 @@
 	if(!twisted_action)
 		return
 	twisted_action.fixed_damage_type = get_preferred_damage_type()
+	twisted_action.base_healing_amount *= 2 // passing it along as a healing modifier also affects conversions which we don't want, so we just double the base.
 
 /datum/power/theologist/twisted_fixed_fate/remove()
 	var/datum/action/cooldown/power/theologist/theologist_root/twisted/twisted_action = get_twisted_action()
 	if(twisted_action)
 		twisted_action.fixed_damage_type = null
+		twisted_action.base_healing_amount /= 2
 	return ..()
 
-/// Gets the action belonging to the required A Burden Twisted power.
+/// Gets the action belonging to A Burden Twisted.
 /datum/power/theologist/twisted_fixed_fate/proc/get_twisted_action()
-	var/datum/power/theologist_root/twisted/twisted_power = power_holder?.get_power(/datum/power/theologist_root/twisted)
+	var/datum/power/theologist/root/twisted/twisted_power = power_holder?.get_power(/datum/power/theologist/root/twisted)
 	var/datum/action/cooldown/power/theologist/theologist_root/twisted/twisted_action = twisted_power?.action_path
 	if(istype(twisted_action))
 		return twisted_action
 	return null
 
-/// Converts the player-facing preference into the damage type used internally by A Burden Twisted.
+/// Converts the preference into the damage type used by A Burden Twisted.
 /datum/power/theologist/twisted_fixed_fate/proc/get_preferred_damage_type()
 	var/damage_type_choice = power_holder?.client?.prefs?.read_preference(/datum/preference/choiced/twisted_fixed_fate_damage_type)
 	switch(damage_type_choice)

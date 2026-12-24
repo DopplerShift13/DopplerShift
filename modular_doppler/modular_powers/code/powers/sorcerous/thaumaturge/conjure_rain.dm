@@ -9,7 +9,7 @@
 	value = 4
 
 	action_path = /datum/action/cooldown/power/thaumaturge/conjure_rain
-	required_powers = list(/datum/power/thaumaturge_root)
+	required_powers = list(/datum/power/thaumaturge/root)
 	required_allow_subtypes = TRUE
 
 /datum/action/cooldown/power/thaumaturge/conjure_rain
@@ -24,7 +24,6 @@
 	click_to_activate = TRUE
 	anti_magic_on_target = FALSE
 
-	use_time_overlay_type = /obj/effect/temp_visual/conjure_rain
 	use_time = 1 SECONDS
 
 	/// the chem that the base rain uses

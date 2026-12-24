@@ -20,7 +20,7 @@ GLOBAL_VAR(wind_wall_sound_controller)
 	security_threat = POWER_THREAT_MAJOR
 	value = 3
 	action_path = /datum/action/cooldown/power/thaumaturge/wind_wall
-	required_powers = list(/datum/power/thaumaturge_root)
+	required_powers = list(/datum/power/thaumaturge/root)
 	required_allow_subtypes = TRUE
 
 /datum/action/cooldown/power/thaumaturge/wind_wall

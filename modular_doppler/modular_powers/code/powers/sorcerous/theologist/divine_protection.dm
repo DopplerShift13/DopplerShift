@@ -12,7 +12,7 @@
 	menu_icon = 'icons/effects/effects.dmi'
 	menu_icon_state = "shield-yellow"
 
-	required_powers = list(/datum/power/theologist_root/)
+	required_powers = list(/datum/power/theologist/root)
 	required_allow_subtypes = TRUE
 	/// Piety spent for each point of damage blocked.
 	var/piety_per_damage = THEOLOGIST_PIETY_HEALING_COEFFICIENT * 1.5
