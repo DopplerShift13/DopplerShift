@@ -52,9 +52,11 @@
 	icon_state = "crash_mining"
 	SET_BASE_PIXEL(-8, 0) //have to do this despite the parent object having it.
 	accepted_magazine_type = /obj/item/ammo_box/magazine/internal/crash/hunter
+	spread = 10
 
 /obj/item/ammo_box/magazine/internal/crash/hunter //starts with hunter bullets
 	ammo_type = /obj/item/ammo_casing/c25euro/tracer
+	max_ammo = 5
 
 /obj/item/ammo_box/magazine/ammo_stack/c25euro/hunter
 	name = ".25 europa hunter casings"
@@ -83,6 +85,7 @@
 	inhand_y_dimension = 32
 	worn_icon = 'modular_doppler/weaponry/icons/mob/worn/guns.dmi'
 	worn_icon_state = "crusoe_hook"
+	fire_delay = 0.5 SECONDS
 	SET_BASE_PIXEL(-12, 0) // looks better with a greater offset, idk why. Oops.
 	unique_reskin = null // no reskin or sawnoff variants
 	can_be_sawn_off = FALSE
@@ -91,7 +94,7 @@
 /obj/item/ammo_box/magazine/internal/shot/dual/mining
 	ammo_type = /obj/item/ammo_casing/shotgun/buckshot/mining
 
-/obj/item/storage/box/lethalshot/mining //this is maybe too inconvenient? it's how shotgun shells are normally stored but i think it may be too much in this instance
+/obj/item/storage/box/lethalshot/mining
 	name = "box of hunter buckshot shells"
 	desc = "A box full of hunter buckshot shells."
 
@@ -105,15 +108,26 @@
 	name = "hunter buckshot shell"
 	desc = "A 12 gauge buckshot shell built to do as much damage as possible to the flesh of beasts."
 	projectile_type = /obj/projectile/bullet/pellet/shotgun_buckshot/mining
-	variance = 25 // this is a bit more inaccurate to encourage you to get up close
+	variance = 35 // this is significantly more inaccurate to encourage you to get up close (why was the default so high, anyway?)
+
+/datum/design/hunter_buckshot
+	name = "Hunter Buckshot Shell (Lethal)"
+	id = "hunter_buckshot"
+	build_type = AUTOLATHE
+	materials = list(/datum/material/iron = SMALL_MATERIAL_AMOUNT * 3)
+	build_path = /obj/item/ammo_casing/shotgun/buckshot/mining
+	category = list(
+		RND_CATEGORY_INITIAL,
+		RND_CATEGORY_WEAPONS + RND_SUBCATEGORY_WEAPONS_AMMO,
+	)
 
 /obj/projectile/bullet/pellet/shotgun_buckshot/mining
 	name = "hunter buckshot pellet"
-	damage = 4
+	damage = 3
 
 /obj/projectile/bullet/pellet/shotgun_buckshot/mining/Initialize(mapload)
 	. = ..()
-	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST|MOB_MINING, damage_multiplier = 5, requires_combat_mode = FALSE)
+	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST|MOB_MINING, damage_multiplier = 7, requires_combat_mode = FALSE)
 
 
 
