@@ -7,7 +7,7 @@
 	\n Has a short cooldown, consumes hunger and the damage is affected by your opponent's chest armor. Requires a tail or taur body. If you are a large mob (such as with the Oversized quirk), you gain +1 range."
 	security_record_text = "Subject can use their tail to damage and knock back foes in active combat."
 	security_threat = POWER_THREAT_MAJOR
-	value = 4
+	value = 3
 	magic_flags = NONE // non-magical
 
 	required_powers = list(/datum/power/aberrant_root/beastial)
@@ -15,7 +15,7 @@
 
 /datum/action/cooldown/power/aberrant/tailsweep
 	name = "Tail Sweep"
-	desc = "Your tail is a weapon in its own right. When activated, it damages all creatures adjacent to you for 20 brute and 30 stamina, and knocks them away 2 spaces, potentially into walls."
+	desc = "Your tail is a weapon in its own right. When activated, it damages all creatures adjacent to you for 20 brute and 30 stamina, and knocks them away 2 spaces."
 	button_icon = 'icons/mob/actions/actions_xeno.dmi'
 	button_icon_state = "tailsweep"
 	cooldown_time = 6 SECONDS
@@ -70,5 +70,5 @@
 		var/dir_to_victim = get_dir(user, victim)
 		var/turf/throw_target = get_ranged_target_turf(victim, dir_to_victim, 2)
 		if(throw_target)
-			victim.throw_at(throw_target, throw_dist, 1, thrower = user, force = MOVE_FORCE_STRONG)
+			victim.throw_at(throw_target, throw_dist, 1, thrower = user, gentle = 1, force = MOVE_FORCE_STRONG)
 	return TRUE

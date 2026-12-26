@@ -15,7 +15,7 @@
 /obj/item/organ/cyberimp/arm/pneumatic_arm
 	name = "DSTR Pneumatic Arm"
 	desc = "A popular choice for the augmented bodyguards and manufactured by Praetor Dynamics. Passively increases your punch damage by +5 with that arm. \
-	\n In addition, it allows you actively 'overcharge' the arm, making your next punch knockback someone 1 space (potentially stunning them on walls) and dealing an additional 15 brute damage in exchange for a hefty quality cost.\
+	\n In addition, it allows you actively 'overcharge' the arm, making your next punch knockback someone 1 space (potentially stunning them on walls) and dealing an additional 15 brute damage in exchange for a hefty quality cost and a 20 second cooldown.\
 	\n Quality decreases from using the pneumatic arm's active ability. Quality affects damage (passive and active)."
 	icon_state = "toolkit_generic"
 
@@ -39,6 +39,10 @@
 	COOLDOWN_DECLARE(emp_reenable_cooldown)
 	/// EMP cooldown time
 	var/emp_cooldown = 30 SECONDS
+	/// Cooldown after overcharge hit decleration
+	COOLDOWN_DECLARE(overcharge_reenable_cd)
+	/// After overcharged strike
+	var/overcharge_cd = 20 SECONDS
 
 /obj/item/organ/cyberimp/arm/pneumatic_arm/Initialize(mapload)
 	. = ..()
@@ -106,6 +110,14 @@
 		to_chat(target, span_userdanger("[user]'s punch sends you flying!"))
 		playsound(target, 'sound/items/weapons/resonator_blast.ogg', 75, TRUE)
 		premium_component.adjust_quality(-AUGMENTED_PREMIUM_QUALITY_MINOR)
+		//for(var/datum/action/item_action/organ_action/premium/use in actions_types)
+		//	do_effect()
+		//overcharged = FALSE
+		//is_action_active(FALSE)
+
+		for(var/datum/action/item_action/organ_action/premium/use/action in owner?.actions)
+			action.do_effect()
+		COOLDOWN_START(src, overcharge_reenable_cd, overcharge_cd)
 
 /obj/item/organ/cyberimp/arm/pneumatic_arm/use_action()
 	if(!owner)
@@ -113,6 +125,12 @@
 	if(!overcharged && !COOLDOWN_FINISHED(src, emp_reenable_cooldown))
 		to_chat(owner, span_warning("Your [name] is temporarily disabled from EMP interference."))
 		return FALSE
+	if(!overcharged && !COOLDOWN_FINISHED(src, overcharge_reenable_cd))
+		to_chat(owner, span_warning("Your [name] is still recovering from the last overcharged strike."))
+		return FALSE
+	///If(!overcharged && !COOLDOWN_FINISHED(src, overcharge_reenable_cd))
+	///	to_chat(owner, span_warning("You're still recovering from the last overcharged strike."))
+	///	return FALSE
 	if(!premium_component?.can_function())
 		to_chat(owner, span_warning("Your [name] fails to respond; it seems broken!"))
 		return FALSE
