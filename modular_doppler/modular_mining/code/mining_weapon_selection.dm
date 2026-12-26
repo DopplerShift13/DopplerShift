@@ -54,6 +54,16 @@
 	accepted_magazine_type = /obj/item/ammo_box/magazine/internal/crash/hunter
 	spread = 10
 
+/obj/item/gun/ballistic/rifle/crash/mining/add_bayonet_point()
+	AddComponent(/datum/component/bayonet_attachable, offset_x = 39, offset_y = 13)
+
+/obj/item/gun/ballistic/rifle/crash/mining/add_seclight_point()
+	AddComponent(/datum/component/seclite_attachable, \
+		light_overlay_icon = 'icons/obj/weapons/guns/flashlights.dmi', \
+		light_overlay = "flight", \
+		overlay_x = 24, \
+		overlay_y = 8)
+
 /obj/item/ammo_box/magazine/internal/crash/hunter //starts with hunter bullets
 	ammo_type = /obj/item/ammo_casing/c25euro/tracer
 	max_ammo = 5
@@ -90,6 +100,16 @@
 	unique_reskin = null // no reskin or sawnoff variants
 	can_be_sawn_off = FALSE
 	accepted_magazine_type = /obj/item/ammo_box/magazine/internal/shot/dual/mining
+
+/obj/item/gun/ballistic/shotgun/doublebarrel/mining/add_bayonet_point()
+	AddComponent(/datum/component/bayonet_attachable, offset_x = 37, offset_y = 13)
+
+/obj/item/gun/ballistic/shotgun/doublebarrel/mining/add_seclight_point()
+	AddComponent(/datum/component/seclite_attachable, \
+		light_overlay_icon = 'icons/obj/weapons/guns/flashlights.dmi', \
+		light_overlay = "flight", \
+		overlay_x = 22, \
+		overlay_y = 9)
 
 /obj/item/ammo_box/magazine/internal/shot/dual/mining
 	ammo_type = /obj/item/ammo_casing/shotgun/buckshot/mining
