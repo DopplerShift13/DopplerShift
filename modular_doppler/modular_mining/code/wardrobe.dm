@@ -20,6 +20,7 @@
 	new /obj/item/clothing/head/mining_cap(src)
 
 /obj/structure/closet/secure_closet/miner/PopulateContents()
+	new /obj/item/signature_beacon/mining_equipment_package(src)
 	new /obj/item/stack/sheet/mineral/sandbags(src, 5)
 	new /obj/item/storage/box/emptysandbags(src)
 	new /obj/item/card/mining_point_card(src)
@@ -31,9 +32,18 @@
 	new /obj/item/storage/bag/ore(src)
 	new /obj/item/mining_scanner(src)
 	new /obj/item/clothing/glasses/mining_meson(src)
-	new /obj/item/storage/toolbox/guncase/modular/pulse_rifle(src)
 	if (HAS_TRAIT(SSstation, STATION_TRAIT_SMALLER_PODS))
 		new /obj/item/survivalcapsule/bathroom(src)
 	else
 		new /obj/item/survivalcapsule(src)
 	new /obj/item/assault_pod/mining(src)
+
+// im so fucking smart holy shit. if a mining locker is on the station after it spawns, KILL the pka inside.
+/obj/structure/closet/secure_closet/miner/populate_contents_immediate()
+	. = ..()
+	var/turf/locker_place = get_turf(src)
+	if(!is_station_level(locker_place?.z))
+		return
+	var/obj/item/gun/energy/recharge/kinetic_accelerator/locker_pka = locate() in src
+	if(locker_pka)
+		qdel(locker_pka)
