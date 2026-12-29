@@ -58,7 +58,7 @@
 	desc = "Used to control the ship its currently in, ideally."
 	circuit = /obj/item/circuitboard/computer/personally_bought
 	shuttleId = "shuttle_personal"
-	possible_destinations = "whiteship_away;whiteship_home;whiteship_z4;whiteship_waystation;whiteship_lavaland;personal_ship_custom;monestary_dock"
+	possible_destinations = "whiteship_away;whiteship_home;whiteship_home_bigboy;whiteship_z4;whiteship_waystation;whiteship_lavaland;personal_ship_custom;monestary_dock"
 	/// What our GPS tag name is
 	var/shuttle_gps_tag = "Shuttle Homing Beacon"
 
@@ -95,8 +95,16 @@
 	desc = "Used to control the ship its currently in, ideally."
 	circuit = /obj/item/circuitboard/computer/personally_bought
 	shuttleId = "shuttle_personal"
-	possible_destinations = "whiteship_away;mothership_home;whiteship_z4;whiteship_waystation;whiteship_lavaland;personal_ship_custom"
+	possible_destinations = "whiteship_away;mothership_home;whiteship_home_bigboy;whiteship_z4_bigboy;whiteship_lavaland;personal_ship_custom"
 	shuttle_gps_tag = "Mothership Homing Beacon"
+
+/// This is for ships that cannot dock on all maps due to their size.
+/obj/machinery/computer/shuttle/personally_bought/bigboy
+	desc = "Used to control the ship its currently in, ideally. Was there always this few docking points?"
+	circuit = /obj/item/circuitboard/computer/personally_bought
+	shuttleId = "shuttle_personal"
+	possible_destinations = "whiteship_away;whiteship_home_bigboy;whiteship_lavaland;personal_ship_custom;whiteship_waystation"
+	shuttle_gps_tag = "Large Shuttle Homing Beacon"
 
 /obj/machinery/computer/camera_advanced/shuttle_docker/personally_bought
 	name = "Personal Ship Navigation Computer"

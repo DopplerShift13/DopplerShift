@@ -45,3 +45,10 @@ MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/mothic, 32)
 	icon_state = "flag_mars"
 
 MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/mars, 32)
+
+/obj/structure/sign/flag/thirdca
+	name = "flag of the Third Celestial Alignment"
+	desc = "The flag of an slowly forgotten Third Celestial Alignment. It is now a flag for reactionaries, terrorists, and subnationals, all of whom argue and bicker on what the 3CA stood for."
+	icon_state = "flag_thirdca"
+
+MAPPING_DIRECTIONAL_HELPERS(/obj/structure/sign/flag/thirdca, 32)

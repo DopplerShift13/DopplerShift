@@ -4501,6 +4501,12 @@
 /obj/effect/decal/cleanable/glass,
 /turf/open/floor/plating/airless,
 /area/ruin/space/ks13/service/cafe)
+"FU" = (
+/obj/docking_port/stationary/picked/whiteship{
+	shuttle_id = "whiteship_z4_bigboy"
+	},
+/turf/template_noop,
+/area/template_noop)
 "FX" = (
 /obj/item/stack/cable_coil/cut,
 /obj/effect/decal/cleanable/dirt,
@@ -9819,7 +9825,7 @@ aa
 aa
 aa
 aa
-aa
+FU
 aa
 aa
 aa

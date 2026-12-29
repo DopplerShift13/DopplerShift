@@ -28,6 +28,19 @@
 /area/shuttle/personally_bought/tiziran_interceptor
 	name = "ITF Zul'kath"
 
+/datum/map_template/shuttle/personal_buyable/antagonist/nationalist_dropship
+	name = "3CA Crosstaff"
+	description = "A dated dropship used by pirates, mercenaries, and stubborn holdouts."
+	credit_cost = CARGO_CRATE_VALUE * 25
+	port_id = "3CA"
+	suffix = "dropship"
+	width = 25
+	height = 30
+	personal_shuttle_size = PERSONAL_SHIP_LARGE
+
+/area/shuttle/personally_bought/nationalist_dropship
+	name = "3CA Crosstaff"
+
 // datum for the tiziran pirate shuttle
 
 /datum/map_template/shuttle/pirate/tiziran_corvette

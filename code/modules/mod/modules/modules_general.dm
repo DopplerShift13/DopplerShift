@@ -437,6 +437,8 @@
 	var/min_range = 2
 	/// Maximum range we can set.
 	var/max_range = 5
+	/// For if a flashlight derivitive has a custom name for generate_worn_overlay
+	var/custom = FALSE
 
 /obj/item/mod/module/flashlight/on_activation(mob/activator)
 	set_light_flags(light_flags | LIGHT_ATTACHED)
@@ -459,7 +461,7 @@
 
 /obj/item/mod/module/flashlight/generate_worn_overlay(obj/item/source, mutable_appearance/standing)
 	. = ..()
-	if(!active)
+	if(!active || custom == TRUE)
 		return
 	var/mutable_appearance/light_icon = mutable_appearance(overlay_icon_file, "module_light_on", layer = standing.layer + 0.2, appearance_flags = RESET_COLOR)
 	light_icon.color = light_color
