@@ -7,16 +7,17 @@
 # kannthus
 /.github/workflows/ @kannthus
 /SQL/ @kannthus
+/config/ @kannthus
 
 # Maintainers
-/modular_doppler/ @Carpotoxin @00-Steven
-/code/ @Carpotoxin @00-Steven
+/modular_doppler/ @00-Steven @carda-sometimesknownas-paxilmaniac @desertmote @kittysmooch @TheOneAndOnlyCreeperJoe
+/code/ @00-Steven @carda-sometimesknownas-paxilmaniac @desertmote @kittysmooch @TheOneAndOnlyCreeperJoe
 # /sound/
 # /strings/
 
-# Head Maptainers
-/_maps/ @dawsonkeyes @kannthus
+# Maptainers
+/_maps/ @kannthus
 
 # Spritetainers (real)
-# /icons/
+/icons/ @carda-sometimesknownas-paxilmaniac
 

@@ -1,3 +1,6 @@
+// DOPPLER EDIT REMOVAL - The power system includes something that grants you this already. If that ever gets removed or gets more Sauce(tm) it might be good to reenable.
+
+/*
 /datum/quirk/chip_connector
 	name = "Chip Connector"
 	desc = "You had a device installed that lets you manually add and remove skillchips! Just try not to get near any electromagnetic pulses."
@@ -26,3 +29,5 @@
 
 /datum/quirk/chip_connector/remove()
 	qdel(connector)
+*/
+//DOPPLER EDIT REMOVAL - END

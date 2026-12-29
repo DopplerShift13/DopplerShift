@@ -53,7 +53,7 @@
 	item_path = /obj/item/clothing/gloves/doppler_mining
 
 /datum/loadout_item/gloves/work/frontier_gloves
-	name = "Frontier Gloves"
+	name = "NG-Tek Handigloves"
 	item_path = /obj/item/clothing/gloves/frontier_colonist
 
 /datum/loadout_item/gloves/work/cargo
@@ -158,6 +158,28 @@
 	item_path = /obj/item/clothing/gloves/color/rainbow
 
 /**
+ * SLEEVES
+ */
+/datum/loadout_item/gloves/sleeves
+	group = "Sleeves"
+	abstract_type = /datum/loadout_item/gloves/sleeves
+
+/datum/loadout_item/gloves/sleeves/curtain_sleeves
+	name = "Curtain Sleeves"
+	item_path = /obj/item/clothing/gloves/curtain_sleeves
+
+/**
+ * ENVIROGLOVES
+ */
+/datum/loadout_item/gloves/envirogloves
+	group = "Envirogloves"
+	abstract_type = /datum/loadout_item/gloves/envirogloves
+
+/datum/loadout_item/gloves/envirogloves/rev2
+	name = "Modernized Phorid Envirogloves (Green)"
+	item_path = /obj/item/clothing/gloves/color/plasmaman/rev2
+
+/**
  * MISCELLANEOUS
  */
 /datum/loadout_item/gloves/misc
@@ -176,6 +198,10 @@
 	name = "Fingerless Gloves (Cargo)"
 	item_path = /obj/item/clothing/gloves/doppler_cargo/fingerless
 
+/datum/loadout_item/gloves/misc/security_fingerless
+	name = "Fingerless Gloves (Security)"
+	item_path = /obj/item/clothing/gloves/fingerless/doppler_security
+
 /datum/loadout_item/gloves/misc/lalune_gloves
 	name = "Elbow Gloves"
 	item_path = /obj/item/clothing/gloves/lalune_long
@@ -187,3 +213,11 @@
 /datum/loadout_item/gloves/misc/primitive_genemod_armwraps
 	name = "Hearthkin Armwraps"
 	item_path = /obj/item/clothing/gloves/fingerless/primitive_genemod_armwraps
+
+/datum/loadout_item/gloves/misc/arm_warmers
+	name = "Arm Warmers"
+	item_path = /obj/item/clothing/gloves/arm_warmers
+
+/datum/loadout_item/gloves/misc/suede_gloves
+	name = "Suede Gloves"
+	item_path = /obj/item/clothing/gloves/suede_gloves

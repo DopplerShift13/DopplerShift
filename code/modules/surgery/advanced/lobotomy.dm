@@ -70,8 +70,12 @@
 	display_results(
 		user,
 		target,
-		span_notice("You begin to perform a lobotomy on [target]'s brain..."),
-		span_notice("[user] begins to perform a lobotomy on [target]'s brain."),
+		/// DOPPLER EDIT START - Renaming Lobotomy
+		span_notice("You begin to perform an invasive repair on [target]'s brain..."),
+		span_notice("[user] begins to perform an invasive repair on [target]'s brain."),
+	/*	span_notice("You begin to perform a lobotomy on [target]'s brain..."),
+		span_notice("[user] begins to perform a lobotomy on [target]'s brain."), */
+		/// DOPPLER EDIT END
 		span_notice("[user] begins to perform surgery on [target]'s brain."),
 	)
 	display_pain(target, "Your head pounds with unimaginable pain!")
@@ -80,8 +84,12 @@
 	display_results(
 		user,
 		target,
-		span_notice("You succeed in lobotomizing [target]."),
-		span_notice("[user] successfully lobotomizes [target]!"),
+		/// DOPPLER EDIT START - Renaming Lobotomy
+		span_notice("You succeed in invasively repairing [target]'s brain."),
+		span_notice("[user] invasively repairs [target]'s brain!"),
+	/*	span_notice("You succeed in lobotomizing [target]."),
+		span_notice("[user] successfully lobotomizes [target]!"), */
+		/// DOPPLER EDIT END
 		span_notice("[user] completes the surgery on [target]'s brain."),
 	)
 	display_pain(target, "Your head goes totally numb for a moment, the pain is overwhelming!")
@@ -109,7 +117,10 @@
 			user,
 			target,
 			span_warning("You remove the wrong part, causing more damage!"),
-			span_notice("[user] successfully lobotomizes [target]!"),
+			/// DOPPLER EDIT START - Renaming Lobotomy
+			span_notice("[user] invasively repairs [target]'s brain!"),
+		/*	span_notice("[user] successfully lobotomizes [target]!"), */
+			/// DOPPLER EDIT END
 			span_notice("[user] completes the surgery on [target]'s brain."),
 		)
 		display_pain(target, "The pain in your head only seems to get worse!")

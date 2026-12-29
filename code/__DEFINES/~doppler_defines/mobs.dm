@@ -8,10 +8,12 @@
 #define BODYPART_ICON_ROUNDSTARTSLIME 'modular_doppler/modular_species/species_types/slimes/icons/bodyparts.dmi'
 #define BODYPART_ICON_TAUR 'modular_doppler/taurs/icons/taur_invisible_legs.dmi'
 #define BODYPART_ICON_TESHARI 'modular_doppler/modular_species/species_types/teshari/icons/teshari_parts_greyscale.dmi'
+#define BODYPART_ICON_ETHEREAL 'modular_doppler/modular_species/species_types/ethereal/icons/bodyparts/bodyparts.dmi'
 
 #define DIGI_HOOF "Hooved Legs"
 #define DIGI_TALON "Taloned Legs"
 #define DIGI_BUG "Insectoid Legs"
+#define DIGI_ETHEREAL "Ethereal Legs"
 
 GLOBAL_LIST_INIT(digi_leg_types, list(
 	NORMAL_LEGS,
@@ -19,4 +21,5 @@ GLOBAL_LIST_INIT(digi_leg_types, list(
 //	DIGI_HOOF,
 //	DIGI_TALON,
 	DIGI_BUG,
+	DIGI_ETHEREAL,
 ))

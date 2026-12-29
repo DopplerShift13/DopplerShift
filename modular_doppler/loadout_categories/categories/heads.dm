@@ -55,11 +55,27 @@
 
 /datum/loadout_item/head/hats/sec_beret
 	name = "Beret (Security)"
-	item_path = /obj/item/clothing/head/beret/sec
+	item_path = /obj/item/clothing/head/hats/sec_beret_doppler
 
-/datum/loadout_item/head/hats/sec_beret_navy
-	name = "Beret (Security, Blue)"
-	item_path = /obj/item/clothing/head/beret/sec/navyofficer
+/datum/loadout_item/head/hats/sec_beret_alt
+	name = "Beret (Security, Alt)"
+	item_path = /obj/item/clothing/head/hats/sec_beret_doppler/alt
+
+/datum/loadout_item/hats/sec_cattleman
+	name = "Port Safety Cattleman Hat"
+	item_path = /obj/item/clothing/head/hats/sec_cattleman
+
+/datum/loadout_item/hats/sec_cattleman
+	name = "Port Safety Rawhide Hat"
+	item_path = /obj/item/clothing/head/hats/sec_cattleman/plain
+
+/datum/loadout_item/head/hats/warden_hat
+	name = "Dispatch Officer's Havelock (Security)"
+	item_path = /obj/item/clothing/head/hats/warden/red
+
+/datum/loadout_item/head/hats/warden_hat_alt
+	name = "Dispatch Officer's Peaked Cap (Security)"
+	item_path = /obj/item/clothing/head/hats/warden/drill
 
 /datum/loadout_item/head/hats/beret_badge
 	name = "Beret (Colorable, Badge)"
@@ -149,12 +165,12 @@
 	abstract_type = /datum/loadout_item/head/caps
 
 /datum/loadout_item/head/caps/frontier_cap
-	name = "Frontier Cap"
-	item_path = /obj/item/clothing/head/soft/frontier_colonist
+	name = "Jungle Workmen's Cap"
+	item_path = /obj/item/clothing/head/frontier_colonist
 
 /datum/loadout_item/head/caps/frontier_med
-	name = "Frontier Medical Cap"
-	item_path = /obj/item/clothing/head/soft/frontier_colonist/medic
+	name = "Jungle Medic's Cap"
+	item_path = /obj/item/clothing/head/frontier_colonist/medic
 
 /datum/loadout_item/head/caps/security_cap
 	name = "Security Cap"
@@ -264,8 +280,12 @@
 	abstract_type = /datum/loadout_item/head/helmets
 
 /datum/loadout_item/head/helmets/soft_helmet
-	name = "Soft Helmet"
+	name = "NG-Tek Padded Helmet"
 	item_path = /obj/item/clothing/head/frontier_colonist_helmet
+
+/datum/loadout_item/head/helmets/frontier_hardhat
+	name = "Thermoset Hardhat"
+	item_path = /obj/item/clothing/head/frontier_colonist_helmet/hardhat
 
 /datum/loadout_item/head/helmets/vulp_skirmisher
 	name = "Skirmisher Helmet (Vulpkanin)"
@@ -326,6 +346,17 @@
 /datum/loadout_item/head/helmets/red_hardhat
 	name = "Hard Hat (Red)"
 	item_path = /obj/item/clothing/head/utility/hardhat/red
+
+/**
+ * ENVIROSUIT HELMETS
+ */
+/datum/loadout_item/head/envirohelm
+	group = "Envirosuit Helmets"
+	abstract_type = /datum/loadout_item/head/envirohelm
+
+/datum/loadout_item/head/envirohelm/rev2
+	name = "Modernized Phorid Envirosuit Helmet (Green)"
+	item_path = /obj/item/clothing/head/helmet/space/plasmaman/rev2
 
 /**
  * HAIR ACCESSORIES

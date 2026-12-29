@@ -111,7 +111,7 @@
 	item_path = /obj/item/storage/belt/military/pouches
 
 /datum/loadout_item/belts/upper/frontier_colonist
-	name = "Chest Rig (Frontier)"
+	name = "Belt-Mounted Hip Satchet"
 	item_path = /obj/item/storage/belt/utility/frontier_colonist
 
 /**
@@ -132,6 +132,10 @@
 /datum/loadout_item/belts/sheath/tajaran_sword
 	name = "Tajaran Duelist's Blade Sheath"
 	item_path = /obj/item/storage/belt/tajaran_sheath
+
+/datum/loadout_item/belts/sheath/tchotchkean_sword
+	name = "Tchotchkean Canesword"
+	item_path = /obj/item/storage/belt/tchotchkean_cane
 
 /**
  * KITS
@@ -162,6 +166,10 @@
 /datum/loadout_item/belts/misc
 	group = "Miscellaneous"
 	abstract_type = /datum/loadout_item/belts/misc
+
+/datum/loadout_item/belts/misc/modsuit_civilian
+	name = "Civilian Modsuit"
+	item_path = /obj/item/mod/control/pre_equipped/civilian
 
 /datum/loadout_item/belts/misc/lantern
 	name = "Lantern"

@@ -84,9 +84,9 @@
 	name = "Trenchcoat"
 	item_path = /obj/item/clothing/suit/toggle/jacket/det_trench
 
-/datum/loadout_item/suit/coat/frontier
-	name = "Trenchcoat (Frontier)"
-	item_path = /obj/item/clothing/suit/jacket/frontier_colonist
+/datum/loadout_item/suit/coat/vintage_detective
+	name = "Vintage Coat (Security)"
+	item_path = /obj/item/clothing/suit/jacket/officer/doppler/det_trench
 
 /datum/loadout_item/suit/coat/qm_jacket
 	name = "Quartermaster's Overcoat"
@@ -188,6 +188,35 @@
 /datum/loadout_item/suit/coat/primitive_genemod_coat
 	name = "Hearthkin Fur Coat"
 	item_path = /obj/item/clothing/suit/jacket/primitive_genemod_coat
+
+/*
+* ROBES
+*/
+
+/datum/loadout_item/suit/robe
+	group = "Robes"
+	abstract_type = /datum/loadout_item/suit/robe
+
+/datum/loadout_item/suit/robe/red_sec_thaumaturge
+	name = "Port Safety Thaumaturgist's Red Robe"
+	item_path = /obj/item/clothing/suit/wizrobe/secwiz/vizard
+	restricted_roles = list(
+		JOB_HEAD_OF_SECURITY,
+		JOB_WARDEN,
+		JOB_DETECTIVE,
+		JOB_SECURITY_OFFICER,
+	)
+
+/datum/loadout_item/suit/robe/black_sec_thaumaturge
+	name = "Port Safety Thaumaturgist's Black Robe"
+	item_path = /obj/item/clothing/suit/wizrobe/secwiz
+	restricted_roles = list(
+		JOB_HEAD_OF_SECURITY,
+		JOB_WARDEN,
+		JOB_DETECTIVE,
+		JOB_SECURITY_OFFICER,
+	)
+
 /**
  * SUIT JACKETS
  */
@@ -242,13 +271,17 @@
 	name = "Explorer Jacket (Cargo, Mining)"
 	item_path = /obj/item/clothing/suit/armor/vest/miningjacket
 
-/datum/loadout_item/suit/jacket/frontier_short
-	name = "Frontier Jacket"
-	item_path = /obj/item/clothing/suit/jacket/frontier_colonist/short
+/datum/loadout_item/suit/jacket/frontier
+	name = "Ispanlita Jacket"
+	item_path = /obj/item/clothing/suit/toggle/jacket/frontier_colonist
+
+/datum/loadout_item/suit/jacket/frontier_worker
+	name = "Ispanlita Worker's Jacket"
+	item_path = /obj/item/clothing/suit/toggle/jacket/frontier_colonist/worker
 
 /datum/loadout_item/suit/jacket/frontier_med
-	name = "Frontier Jacket (Medical)"
-	item_path = /obj/item/clothing/suit/jacket/frontier_colonist/medical
+	name = "Ispanlita Medic's Jacket"
+	item_path = /obj/item/clothing/suit/toggle/jacket/frontier_colonist/medical
 
 /datum/loadout_item/suit/jacket/kim_possible
 	name = "Aerostatic Bomber Jacket"
@@ -306,6 +339,10 @@
 	name = "Bad for School Jacket"
 	item_path = /obj/item/clothing/suit/jacket/doppler/bad_for_school
 
+/datum/loadout_item/suit/jacket/duelist_jacket
+	name = "Duelist Jacket (Tajaran)"
+	item_path = /obj/item/clothing/suit/jacket/duelist_jacket
+
 /datum/loadout_item/suit/jacket/departmental_jacket
 	name = "Work Jacket"
 	item_path = /obj/item/clothing/suit/jacket/doppler/departmental_jacket
@@ -322,17 +359,21 @@
 	name = "Department Jacket (Cargo)"
 	item_path = /obj/item/clothing/suit/jacket/doppler/departmental_jacket/supply
 
-/datum/loadout_item/suit/jacket/sec_dep_jacket_red
-	name = "Department Jacket (Security)"
-	item_path = /obj/item/clothing/suit/jacket/doppler/departmental_jacket/sec/red
+/datum/loadout_item/suit/jacket/ps_a1
+	name = "Port Safety A1 Uniform Jacket (Security)"
+	item_path = /obj/item/clothing/suit/jacket/officer/doppler/ps_a1
 
-/datum/loadout_item/suit/jacket/peacekeeper_jacket
-	name = "Peacekeeper Jacket (Security)"
-	item_path = /obj/item/clothing/suit/jacket/doppler/peacekeeper_jacket
+/datum/loadout_item/suit/jacket/ps_a4
+	name = "Port Safety A4 Uniform Jacket (Security)"
+	item_path = /obj/item/clothing/suit/jacket/officer/doppler/ps_a4
 
-/datum/loadout_item/suit/jacket/peacekeeper_jacket_badged
-	name = "Peacekeeper Jacket (Security, Badged)"
-	item_path = /obj/item/clothing/suit/jacket/doppler/peacekeeper_jacket/badged
+/datum/loadout_item/suit/jacket/ps_b2
+	name = "Port Safety B2 Uniform Jacket (Security)"
+	item_path = /obj/item/clothing/suit/jacket/officer/doppler/ps_b2
+
+/datum/loadout_item/suit/jacket/redmars_duster
+	name = "Duster (Red Mars)"
+	item_path = /obj/item/clothing/suit/hooded/doppler/redmars_duster
 
 /**
  * HOODIES
@@ -368,7 +409,6 @@
 /datum/loadout_item/suit/hoodies/technyne_overlay
 	name = "TechNyne Overlay"
 	item_path = /obj/item/clothing/suit/hooded/doppler/technyne_overlay
-
 
 /**
  * LABCOATS
@@ -499,6 +539,10 @@
 	name = "Tizirian Breastplate"
 	item_path = /obj/item/clothing/suit/armor/lizard
 
+/datum/loadout_item/suit/armor/thermoset
+	name = "Thermoset Breastplate"
+	item_path = /obj/item/clothing/suit/frontier_colonist_flak
+
 /**
  * MISCELLANEOUS
  */
@@ -533,3 +577,11 @@
 /datum/loadout_item/suit/misc/techpriest
 	name = "Machine Dustcover"
 	item_path = /obj/item/clothing/suit/hooded/techpriest
+
+/datum/loadout_item/suit/misc/redmars_gown
+	name = "Dustwalker Gown (Red Mars)"
+	item_path = /obj/item/clothing/suit/hooded/doppler/redmars_gown
+
+/datum/loadout_item/suit/misc/redmars_overalls
+	name = "Thermally-Insulated Work Overalls (Red Mars)"
+	item_path = /obj/item/clothing/suit/hooded/doppler/redmars_overalls
