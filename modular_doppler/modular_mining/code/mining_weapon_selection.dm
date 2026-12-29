@@ -128,7 +128,7 @@
 	name = "hunter buckshot shell"
 	desc = "A 12 gauge buckshot shell built to do as much damage as possible to the flesh of beasts."
 	projectile_type = /obj/projectile/bullet/pellet/shotgun_buckshot/mining
-	variance = 35 // this is significantly more inaccurate to encourage you to get up close (why was the default so high, anyway?)
+	variance = 30 // this is significantly more inaccurate to encourage you to get up close (why was the default so high, anyway?)
 
 /datum/design/hunter_buckshot
 	name = "Hunter Buckshot Shell (Lethal)"
@@ -143,11 +143,34 @@
 
 /obj/projectile/bullet/pellet/shotgun_buckshot/mining
 	name = "hunter buckshot pellet"
-	damage = 3
+	icon = 'modular_doppler/weaponry/icons/projectiles.dmi'
+	icon_state = "yellowtrac"
+	damage = 4
+	light_system = OVERLAY_LIGHT
+	light_range = 1
+	light_power = 1.4
+	light_color = COLOR_YELLOW
+	light_on = FALSE
 
 /obj/projectile/bullet/pellet/shotgun_buckshot/mining/Initialize(mapload)
 	. = ..()
-	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST|MOB_MINING, damage_multiplier = 7, requires_combat_mode = FALSE)
+	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST|MOB_MINING, damage_multiplier = 4, requires_combat_mode = FALSE)
+
+/obj/projectile/bullet/pellet/shotgun_buckshot/mining/fire(fire_angle, atom/direct_target)
+	. = ..()
+	set_light(l_on = TRUE)
+	update_appearance(UPDATE_OVERLAYS) //glow in the dark won't work without dis
+
+/obj/projectile/bullet/pellet/shotgun_buckshot/mining/update_overlays()
+	. = ..()
+	. += emissive_appearance(icon, icon_state, src) //i literally just copied this from the fire alarm and have no idea if it's gonna cause problems lol
+
+/// if we hit something, check if it's a mineable wall. if it is, KILL(drill) it, and then stop
+/obj/projectile/bullet/pellet/shotgun_buckshot/mining/on_hit(atom/target, blocked = 0, pierce_hit)
+	if(ismineralturf(target))
+		var/turf/closed/mineral/mineral_turf = target
+		mineral_turf.gets_drilled(firer, FALSE)
+	return ..()
 
 
 
