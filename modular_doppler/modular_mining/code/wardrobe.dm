@@ -20,7 +20,6 @@
 	new /obj/item/clothing/head/mining_cap(src)
 
 /obj/structure/closet/secure_closet/miner/PopulateContents()
-	new /obj/item/signature_beacon/mining_equipment_package(src)
 	new /obj/item/stack/sheet/mineral/sandbags(src, 5)
 	new /obj/item/storage/box/emptysandbags(src)
 	new /obj/item/card/mining_point_card(src)
@@ -37,6 +36,7 @@
 	else
 		new /obj/item/survivalcapsule(src)
 	new /obj/item/assault_pod/mining(src)
+	new /obj/item/signature_beacon/mining_equipment_package(src)
 
 // im so fucking smart holy shit. if a mining locker is on the station after it spawns, KILL the pka inside.
 /obj/structure/closet/secure_closet/miner/populate_contents_immediate()

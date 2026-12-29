@@ -34,14 +34,11 @@
 	light_power = 1.4
 	light_color = LIGHT_COLOR_ELECTRIC_GREEN
 	light_on = FALSE
-	/// How much the damage is multiplied by when we hit a mob with the correct biotype
-	var/biotype_damage_multiplier = 6
-	/// What biotype we look for
-	var/biotype_we_look_for = MOB_BEAST
 
 /obj/projectile/bullet/c25euro/tracer/fire(fire_angle, atom/direct_target)
 	. = ..()
 	set_light(l_on = TRUE)
+	update_appearance(UPDATE_OVERLAYS) //glow in the dark won't work without dis
 
 /obj/projectile/bullet/c25euro/tracer/on_hit(atom/target, blocked, pierce_hit)
 	if(ismineralturf(target))
@@ -49,17 +46,11 @@
 		mineral_turf.gets_drilled(firer, FALSE)
 		if(range > 0)
 			return BULLET_ACT_FORCE_PIERCE
-		return ..()
-	if(!isliving(target) || (damage > initial(damage)))
-		return ..()
-	var/mob/living/target_mob = target
-	if(target_mob.mob_biotypes & biotype_we_look_for || istype(target_mob, /mob/living/simple_animal/hostile/megafauna))
-		damage *= biotype_damage_multiplier
 	return ..()
 
 /obj/projectile/bullet/c25euro/tracer/Initialize(mapload)
 	. = ..()
-	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST, damage_multiplier = 5)
+	AddElement(/datum/element/bane, mob_biotypes = MOB_BEAST|MOB_MINING, damage_multiplier = 5, requires_combat_mode = FALSE)
 
 /obj/projectile/bullet/c25euro/tracer/update_overlays()
 	. = ..()
