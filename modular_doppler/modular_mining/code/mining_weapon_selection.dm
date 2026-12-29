@@ -10,13 +10,13 @@
 
 /datum/signature_equipment/mining_equipment_package/crash
 	name = "Crash Lever Rifle Kit"
-	desc = "A lever action rifle loaded with .25 Europa hunter rounds, which hit beasts far harder than anything else."
+	desc = "A lever action rifle loaded with .25 Europa hunter rounds. Can use a flashlight and bayonet!"
 	icon_item_type = /obj/item/gun/ballistic/rifle/crash/mining
 	spawned_item_type = /obj/item/storage/toolbox/guncase/modular/mining_crashrifle
 
 /datum/signature_equipment/mining_equipment_package/shotgun
 	name = "Double-Barrel Shotgun Kit"
-	desc = "A double-barreled shotgun loaded with hunter buckshot, which hits beasts far harder than anything else."
+	desc = "A double-barreled shotgun loaded with hunter buckshot. Can use a flashlight and bayonet!"
 	icon_item_type = /obj/item/gun/ballistic/shotgun/doublebarrel/mining
 	spawned_item_type = /obj/item/storage/toolbox/guncase/modular/mining_shotgun
 
