@@ -49,17 +49,26 @@
 	attack_verb_continuous = list("cuts", "lacerates", "chops", "slashes", "rips", "tears")
 	attack_verb_simple = list("cut", "lacerate", "chop", "slash", "rip", "tear")
 
+/obj/item/knife/nanocarbon_dagger/equipped(mob/living/user, slot, initial)
+	..()
+	update_icon_state()
+	update_appearance()
+
 /obj/item/knife/nanocarbon_dagger/update_icon_state()
 	worn_icon_state = initial(worn_icon_state)
 	if(ismob(loc))
 		var/mob/holder = loc
-		if(holder.get_item_by_slot(ITEM_SLOT_MASK) == src)
-			worn_icon_state += "_mask"
+		var/slot = holder.get_slot_by_item(src)
+		if(slot == ITEM_SLOT_MASK)
+			worn_icon_state = "dagger_mask"
+			holder.visible_message(span_alert(worn_icon_state))
+			holder.visible_message(span_alertsyndie(src.worn_icon_state))
+			holder.visible_message(span_alertalien("trying to change icon state!"))
 	return ..()
 
 /datum/embedding/nanocarbon_dagger
 	pain_mult = 0.5	//it's too light to do much damage jostling. you are genuinely probably better off leaving it in because of how perfect the blade is
-	impact_pain_mult = 2
+	impact_pain_mult = 5	//Ow
 	remove_pain_mult = 9	//Bad
 	rip_time = 1 SECONDS //rips out easily
 	embed_chance = 70 //embed city
@@ -107,16 +116,19 @@
 	attack_verb_simple = list("cut", "lacerate", "chop", "slash", "rip", "tear", "stab", "perforate", "ventilate")
 	block_sound = 'sound/items/weapons/parry.ogg'
 
+
 /obj/item/nanocarbon_sword/update_icon_state()
 	worn_icon_state = initial(worn_icon_state)
 	if(ismob(loc))
 		var/mob/holder = loc
-		if(holder.get_item_by_slot(ITEM_SLOT_BACK) == src)
-			worn_icon_state += "_back"
+		var/slot = holder.get_slot_by_item(src)
+		if(slot == ITEM_SLOT_BACK)
+			worn_icon_state = "sword_back"
 	return ..()
+
 /datum/embedding/nanocarbon_sword
 	pain_mult = 1	//hurts little bit
-	impact_pain_mult = 4
+	impact_pain_mult = 7
 	remove_pain_mult = 13	//you'll need it out eventually.
 	rip_time = 1.5 SECONDS //rips out easily
 	embed_chance = 50 	//pretty prone to it
