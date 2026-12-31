@@ -18,6 +18,7 @@
 	quenched by the use of those very same facilities for ship repairs."
 
 	icon = 'modular_doppler/weaponry/icons/obj/nanocarbon_blades.dmi'
+	base_icon_state = "dagger"
 	icon_state = "dagger"
 	lefthand_file = 'modular_doppler/weaponry/icons/mob/inhands/nanocarbon_lefthand.dmi'
 	righthand_file = 'modular_doppler/weaponry/icons/mob/inhands/nanocarbon_righthand.dmi'
@@ -51,20 +52,12 @@
 
 /obj/item/knife/nanocarbon_dagger/equipped(mob/living/user, slot, initial)
 	..()
-	update_icon_state()
-	update_appearance()
-
-/obj/item/knife/nanocarbon_dagger/update_icon_state()
-	worn_icon_state = initial(worn_icon_state)
-	if(ismob(loc))
-		var/mob/holder = loc
-		var/slot = holder.get_slot_by_item(src)
-		if(slot == ITEM_SLOT_MASK)
-			worn_icon_state = "dagger_mask"
-			holder.visible_message(span_alert(worn_icon_state))
-			holder.visible_message(span_alertsyndie(src.worn_icon_state))
-			holder.visible_message(span_alertalien("trying to change icon state!"))
-	return ..()
+	if(slot & ITEM_SLOT_MASK)
+		worn_icon_state = "[base_icon_state]_mask"
+		user.update_worn_mask()
+	else
+		worn_icon_state = base_icon_state
+		user.update_worn_head()
 
 /datum/embedding/nanocarbon_dagger
 	pain_mult = 0.5	//it's too light to do much damage jostling. you are genuinely probably better off leaving it in because of how perfect the blade is
@@ -86,6 +79,7 @@
 	quenched by the use of those very same facilities for ship repairs."
 
 	icon = 'modular_doppler/weaponry/icons/obj/nanocarbon_blades.dmi'
+	base_icon_state = "sword"
 	icon_state = "sword"
 	inhand_x_dimension = 64
 	lefthand_file = 'modular_doppler/weaponry/icons/mob/inhands/nanocarbon_lefthand_64.dmi'
@@ -117,14 +111,14 @@
 	block_sound = 'sound/items/weapons/parry.ogg'
 
 
-/obj/item/nanocarbon_sword/update_icon_state()
-	worn_icon_state = initial(worn_icon_state)
-	if(ismob(loc))
-		var/mob/holder = loc
-		var/slot = holder.get_slot_by_item(src)
-		if(slot == ITEM_SLOT_BACK)
-			worn_icon_state = "sword_back"
-	return ..()
+/obj/item/nanocarbon_sword/equipped(mob/living/user, slot, initial)
+	..()
+	if(slot & ITEM_SLOT_BACK)
+		worn_icon_state = "[base_icon_state]_back"
+		user.update_worn_back()
+	else
+		worn_icon_state = base_icon_state
+		user.update_worn_head()
 
 /datum/embedding/nanocarbon_sword
 	pain_mult = 1	//hurts little bit
