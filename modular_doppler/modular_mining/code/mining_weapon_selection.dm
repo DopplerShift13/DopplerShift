@@ -50,6 +50,8 @@
 	form-factor for weapons and tools. \n \n This is a Crash rifle with the stock significantly shortened and barrel swapped out in a carbine-configuration. Considerably more \
 	inaccurate, with a smaller internal resevoir, but it still packs a surprisingly hard punch."
 	icon_state = "crash_mining"
+	inhand_icon_state = "mining_crash"
+	worn_icon_state = "crash_mining"
 	SET_BASE_PIXEL(-8, 0) //have to do this despite the parent object having it.
 	accepted_magazine_type = /obj/item/ammo_box/magazine/internal/crash/hunter
 	spread = 10
