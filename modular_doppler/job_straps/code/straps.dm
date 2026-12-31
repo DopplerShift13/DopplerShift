@@ -222,7 +222,7 @@
 		/obj/item/flashlight,
 		/obj/item/gun/ballistic,
 		/obj/item/gun/energy,
-		/obj/item/knife/combat,
+		/obj/item/knife,
 		/obj/item/melee/baton,
 		/obj/item/reagent_containers/spray/pepper,
 		/obj/item/restraints/handcuffs,
