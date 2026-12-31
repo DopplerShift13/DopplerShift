@@ -47,6 +47,7 @@
 
 	custom_materials = list(/datum/material/nanocarbon = SHEET_MATERIAL_AMOUNT * 4)
 	armor_type = /datum/armor/item_nanocarbon_weapon
+	resistance_flags = FIRE_PROOF | ACID_PROOF
 	attack_verb_continuous = list("cuts", "lacerates", "chops", "slashes", "rips", "tears")
 	attack_verb_simple = list("cut", "lacerate", "chop", "slash", "rip", "tear")
 
