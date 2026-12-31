@@ -5,7 +5,7 @@
 //antag nonmetallic blades (nanocarbon)
 //they're extremely robust but much worse versus armor than most other antag weapons
 /datum/armor/item_nanocarbon_weapon
-	fire = 25
+	fire = 100
 	acid = 100
 
 /obj/item/knife/nanocarbon_dagger
