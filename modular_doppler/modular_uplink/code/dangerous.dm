@@ -89,3 +89,21 @@
 	item = /obj/item/gun/energy/modular_laser_rifle/carbine
 	cost = 4
 	purchasable_from = ~(UPLINK_ALL_SYNDIE_OPS)
+
+/datum/uplink_item/dangerous/nanocarbon_sword
+	name = "Nanocarbon Sword"
+	desc = "A lightweight, extremely sharp sword made from a monolithic piece of fused and sintered nanocarbon alloy. \
+	Not conductive, not contraband, and incredible at defeating exposed targets. It's exceptional as a thrown weapon, \
+	but be wary that it may get stuck in your target!"
+	item = /obj/item/nanocarbon_sword
+	cost = 4 // comparable to the choppa but hideable
+	purchasable_from = ~(UPLINK_ALL_SYNDIE_OPS)
+
+/datum/uplink_item/dangerous/nanocarbon_dagger
+	name = "Nanocarbon Dagger"
+	desc = "A lightweight, extremely sharp dagger made from a monolithic piece of fused and sintered nanocarbon alloy. \
+	Not conductive, not contraband, and incredible at defeating exposed targets. It's exceptional as a thrown weapon, \
+	but be wary that it may get stuck in your target!"
+	item = /obj/item/knife/nanocarbon_dagger
+	cost = 3 // arguably better than edagger but not as concealed
+	purchasable_from = ~(UPLINK_ALL_SYNDIE_OPS)

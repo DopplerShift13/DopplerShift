@@ -10,7 +10,7 @@
 
 /obj/item/knife/nanocarbon_dagger
 	name = "nanocarbon dagger"
-	desc = "A lightweight, extremely sharp blade made from a monolithic piece of fused and sintered nanocarbon alloy.\
+	desc = "A lightweight, extremely sharp dagger made from a monolithic piece of fused and sintered nanocarbon alloy.\
 	Its handle is wrapped in a soft polymer string, and it's finely balanced for throwing. There's not a single piece\
 	of metal in this entire thing, and yet it feels solid as any dagger could. It's immaculate.\n\
 	The facilities to make blades like this are astonishingly difficult to scrounge together, \
@@ -28,7 +28,7 @@
 	icon_angle = -180
 
 	w_class = WEIGHT_CLASS_SMALL
-	slot_flags = ITEM_SLOT_MASK | ITEM_SLOT_BELT	//bite it
+	slot_flags = ITEM_SLOT_MASK | ITEM_SLOT_BELT | ITEM_SLOT_SUITSTORE
 
 	//this thing will fuck you up
 	force = 22
@@ -55,16 +55,19 @@
 	if(slot & ITEM_SLOT_MASK)
 		worn_icon_state = "[base_icon_state]_mask"
 		user.update_worn_mask()
+	else if(slot & ITEM_SLOT_SUITSTORE)
+		worn_icon_state = "[base_icon_state]_suit"
+		user.update_suit_storage()
 	else
 		worn_icon_state = base_icon_state
-		user.update_worn_head()
+		user.update_worn_belt()
 
 /datum/embedding/nanocarbon_dagger
 	pain_mult = 0.5	//it's too light to do much damage jostling. you are genuinely probably better off leaving it in because of how perfect the blade is
 	impact_pain_mult = 5	//Ow
 	remove_pain_mult = 9	//Bad
 	rip_time = 1 SECONDS //rips out easily
-	embed_chance = 70 //embed city
+	embed_chance = 65 //embed city
 	fall_chance = 0.5	//i want these to feel like you can/should leave them in!
 	ignore_throwspeed_threshold = TRUE
 
@@ -90,7 +93,7 @@
 	icon_angle = -45
 
 	w_class = WEIGHT_CLASS_NORMAL
-	slot_flags = ITEM_SLOT_BELT | ITEM_SLOT_BACK
+	slot_flags = ITEM_SLOT_BELT | ITEM_SLOT_BACK | ITEM_SLOT_SUITSTORE
 	sharpness = SHARP_EDGED
 
 	//versus unarmored targets this is a total beast
@@ -116,15 +119,18 @@
 	if(slot & ITEM_SLOT_BACK)
 		worn_icon_state = "[base_icon_state]_back"
 		user.update_worn_back()
+	else if(slot & ITEM_SLOT_SUITSTORE)
+		worn_icon_state = "[base_icon_state]_suit"
+		user.update_suit_storage()
 	else
 		worn_icon_state = base_icon_state
-		user.update_worn_head()
+		user.update_worn_belt()
 
 /datum/embedding/nanocarbon_sword
 	pain_mult = 1	//hurts little bit
 	impact_pain_mult = 7
 	remove_pain_mult = 13	//you'll need it out eventually.
 	rip_time = 1.5 SECONDS //rips out easily
-	embed_chance = 50 	//pretty prone to it
+	embed_chance = 40 	//pretty prone to it
 	fall_chance = 0.5	//i want these to feel like you can/should leave them in
 	ignore_throwspeed_threshold = TRUE

@@ -235,4 +235,7 @@
 		/obj/item/pen/red/security,
 		/obj/item/storage/belt/secsword,
 		/obj/item/shield/escarabajo,
+		//not security
+		/obj/item/knife/nanocarbon_dagger,	//u never know
+		/obj/item/nanocarbon_sword,
 	)
