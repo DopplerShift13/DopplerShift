@@ -1,6 +1,6 @@
 //imported as in "not particularly cultural, but not easy to make locally either"
 //i'd bet pretty much everywhere with a focus on weaponry could make these, provided they know the patterns
-//its just a pretty big investment of infrastructure into something so. almost frivolous !
+//its just a pretty big investment of infrastructure into something so. almost frivolous!
 
 //antag nonmetallic blades (nanocarbon)
 //they're extremely robust but much worse versus armor than most other antag weapons
