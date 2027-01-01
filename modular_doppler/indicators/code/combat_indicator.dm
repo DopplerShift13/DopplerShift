@@ -1,15 +1,33 @@
-#define COMBAT_NOTICE_COOLDOWN (2 SECONDS)
-GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
+#define INDICATOR_COMBAT "combat"
+#define INDICATOR_ALERT "alert"
+#define INDICATOR_PARLEY "de-escalate"
+/// The time for which the sound effect and `emote_popup` alert are disabled, but the CI swapping effect is not
+#define COMBAT_NOTICE_COOLDOWN (2.5 SECONDS)
 
-/proc/GenerateCombatOverlay()
-	var/mutable_appearance/combat_indicator = mutable_appearance('modular_doppler/indicators/icons/combat_indicator.dmi', "combat", FLY_LAYER)
-	combat_indicator.appearance_flags = APPEARANCE_UI_IGNORE_ALPHA | KEEP_APART
-	return combat_indicator
+GLOBAL_LIST_INIT(combat_indicator_overlays, generate_combat_overlays())
+
+/proc/generate_combat_overlays()
+	return list(
+		INDICATOR_COMBAT = new /obj/effect/overlay/meta_indicator/combat(),
+		INDICATOR_ALERT = new /obj/effect/overlay/meta_indicator/alert(),
+		INDICATOR_PARLEY = new /obj/effect/overlay/meta_indicator/de_escalate()
+	)
+
+/datum/config_entry/flag/combat_indicator
+
+/obj/effect/overlay/meta_indicator/combat
+	icon_state = INDICATOR_COMBAT
+
+/obj/effect/overlay/meta_indicator/alert
+	icon_state = INDICATOR_ALERT
+
+/obj/effect/overlay/meta_indicator/de_escalate
+	icon_state = INDICATOR_PARLEY
 
 /mob/living
-	/// Is combat indicator enabled for this mob? Boolean.
-	var/combat_indicator = FALSE
-	/// When is the next time this mob will be able to use flick_emote and put the fluff text in chat?
+	/// What combat indicator is enabled for this mob? "none", "combat", "alert" and "de-escalate"
+	var/combat_indicator = "none"
+	/// When is the next time this mob will be able to use flick_emote?
 	var/nextcombatpopup = 0
 
 /**
@@ -21,31 +39,27 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
  * * source -- The mob in question that toggled CI status.
  */
 
-/obj/vehicle/sealed/proc/mob_toggled_ci(mob/living/source)
+/obj/vehicle/sealed/proc/mob_toggled_ci(mob/living/source, state)
 	SIGNAL_HANDLER
 	if ((src.max_occupants > src.max_drivers) && (!(source in return_drivers())) && (src.driver_amount() > 0)) // Only returms true if the mob in question has the driver control flags and/or there are drivers.
 		return
 	combat_indicator_vehicle = source.combat_indicator	// Sync CI between mob and vehicle.
-	if (combat_indicator_vehicle)
-		if(world.time > vehicle_next_combat_popup) // As of the time of writing, COMBAT_NOTICE_COOLDOWN is 10 secs, so this is asking "has 10 secs past between last activation of CI?"
+	if (combat_indicator_vehicle != "none")
+		if(world.time > vehicle_next_combat_popup) // As of the time of writing, COMBAT_NOTICE_COOLDOWN is 2 secs, so this is asking "has 2 secs past between last activation of CI?"
 			vehicle_next_combat_popup = world.time + COMBAT_NOTICE_COOLDOWN
-			playsound(src, 'modular_doppler/modular_sounds/sound/mobs/humanoids/combat_indicator/ci_enable.ogg', vol = 15, vary = TRUE, extrarange = -6, falloff_exponent = 4, frequency = null, channel = 0, pressure_affected = FALSE, ignore_walls = FALSE, falloff_distance = 1)
-			flick_emote_popup_on_obj("combat", 20)
-			visible_message(span_boldwarning("[src] prepares for combat!"))
-		combat_indicator_vehicle = TRUE
-	else
-		combat_indicator_vehicle = FALSE
+			flick_emote_popup_on_obj(state, COMBAT_NOTICE_COOLDOWN)
+	combat_indicator_vehicle = state
 	update_appearance(UPDATE_ICON|UPDATE_OVERLAYS)
 
 /mob/living/update_overlays()
 	. = ..()
-	if(combat_indicator)
-		. += GLOB.combat_indicator_overlay
+	if(combat_indicator != "none")
+		. += GLOB.combat_indicator_overlays[combat_indicator]
 
 /obj/vehicle/sealed/update_overlays()
 	. = ..()
-	if(combat_indicator_vehicle)
-		. += GLOB.combat_indicator_overlay
+	if(combat_indicator_vehicle != "none")
+		. += GLOB.combat_indicator_overlays[combat_indicator_vehicle]
 
 /**
  * Called whenever a mob's stat changes.
@@ -60,7 +74,7 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
 	SIGNAL_HANDLER
 	if(new_stat <= SOFT_CRIT)
 		return
-	set_combat_indicator(FALSE, involuntary = TRUE)
+	set_combat_indicator("none", involuntary = TRUE)
 
 /**
  * Called whenever a mob's CI status changes for any reason.
@@ -68,7 +82,7 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
  * Checks if the mob is dead, if config disallows CI, or if the current CI status is the same as state, and if it is, it will change CI status to state.
  *
  * Arguments:
- * * state -- Boolean. Inherited from the procs that call this, basically it's what that proc wants CI to change to - true or false, on or off.
+ * * state -- String, can be "none", "combat", "alert" and "de-escalate"
  * * involuntary -- Boolean. If true, the mob is dead or unconscious, and the log will reflect that.
  */
 
@@ -76,18 +90,15 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
 	if(!CONFIG_GET(flag/combat_indicator))
 		return
 
-	if(combat_indicator == state) // If the mob is dead (should not happen) or if the combat_indicator is the same as state (also shouldnt happen) kill the proc.
-		return
-
-	if(stat == DEAD)
+	if(stat == DEAD || involuntary)
 		disable_combat_indicator(involuntary)
 
 	combat_indicator = state
 
-	SEND_SIGNAL(src, COMSIG_MOB_CI_TOGGLED)
+	SEND_SIGNAL(src, COMSIG_MOB_CI_TOGGLED, state)
 
-	if(combat_indicator)
-		enable_combat_indicator()
+	if(combat_indicator != "none")
+		enable_combat_indicator(state)
 	else
 		disable_combat_indicator()
 
@@ -97,31 +108,14 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
  * Plays a sound, sents a message to chat, updates their overlay, and sets the mob's CI status to true.
  */
 
-/mob/living/proc/enable_combat_indicator()
-	if(world.time > nextcombatpopup) // As of the time of writing, COMBAT_NOTICE_COOLDOWN is 10 secs, so this is asking "has 10 secs past between last activation of CI?"
+/mob/living/proc/enable_combat_indicator(state)
+	if(world.time > nextcombatpopup) // As of the time of writing, COMBAT_NOTICE_COOLDOWN is 2 secs, so this is asking "have 2 secs past between last activation of CI?"
 		nextcombatpopup = world.time + COMBAT_NOTICE_COOLDOWN
-		playsound(src, 'modular_doppler/modular_sounds/sound/mobs/humanoids/combat_indicator/ci_enable.ogg', vol = 15, vary = TRUE, extrarange = -6, falloff_exponent = 4, frequency = null, channel = 0, pressure_affected = FALSE, ignore_walls = FALSE, falloff_distance = 1)
-		flick_emote_popup_on_mob("combat", 20)
-		var/ciweapon
-		if(get_active_held_item())
-			ciweapon = get_active_held_item()
-			if(istype(ciweapon, /obj/item/gun))
-				visible_message(span_boldwarning("[src] raises \the [ciweapon] with their finger on the trigger, ready for combat!"))
-			else
-				visible_message(span_boldwarning("[src] readies \the [ciweapon] with a tightened grip and offensive stance, ready for combat!"))
-		else
-			if(issilicon(src))
-				visible_message(span_boldwarning("<b>[src] shifts its armour plating into a defensive stance, ready for combat!"))
-			if(ishuman(src))
-				visible_message(span_boldwarning("[src] raises [p_their()] fists in an offensive stance, ready for combat!"))
-			if(isalien(src))
-				visible_message(span_boldwarning("[src] hisses in a terrifying stance, claws raised and ready for combat!"))
-			else
-				visible_message(span_boldwarning("[src] gets ready for combat!"))
-	combat_indicator = TRUE
-	apply_status_effect(/datum/status_effect/grouped/surrender, src)
-	log_message("<font color='red'>[src] has turned ON the combat indicator!</font>", LOG_ATTACK)
-	RegisterSignal(src, COMSIG_MOB_STATCHANGE , PROC_REF(ci_on_stat_change))
+		playsound(src, "modular_doppler/modular_sounds/sound/mobs/humanoids/combat_indicator/[state].ogg", vol = 15, vary = TRUE, extrarange = -6, falloff_exponent = 4, frequency = null, channel = 0, pressure_affected = FALSE, ignore_walls = FALSE, falloff_distance = 1)
+		flick_emote_popup_on_mob(state, COMBAT_NOTICE_COOLDOWN)
+	combat_indicator = state
+	log_message("<font color='red'>[src] has turned ON the combat indicator, to mode '[state]'!</font>", LOG_ATTACK)
+	RegisterSignal(src, COMSIG_MOB_STATCHANGE , PROC_REF(ci_on_stat_change), override = TRUE)
 	update_appearance(UPDATE_ICON|UPDATE_OVERLAYS)
 
 /**
@@ -132,10 +126,9 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
  */
 
 /mob/living/proc/disable_combat_indicator(involuntary = FALSE)
-	combat_indicator = FALSE
-	remove_status_effect(/datum/status_effect/grouped/surrender, src)
+	combat_indicator = "none"
 	if(involuntary)
-		log_message("<font color='cyan'>[src] has fallen unconsious or has died and lost their combat indicator!</font>", LOG_ATTACK)
+		log_message("<font color='cyan'>[src] has fallen unconsious, has died or dropped connection, and lost their combat indicator!</font>", LOG_ATTACK)
 	else
 		log_message("<font color='cyan'>[src] has turned OFF the combat indicator!</font>", LOG_ATTACK)
 	UnregisterSignal(src, COMSIG_MOB_STATCHANGE)
@@ -147,10 +140,13 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
  * If the user is conscious, it will set CI to be whatever the opposite of what it is currently.
  */
 
-/mob/living/proc/user_toggle_combat_indicator()
+/mob/living/proc/user_toggle_combat_indicator(state)
 	if(stat != CONSCIOUS)
 		return
-	set_combat_indicator(!combat_indicator) // Set CI status to whatever is the opposite of the current status.
+	if(combat_indicator == state)
+		set_combat_indicator("none")
+	else
+		set_combat_indicator(state)
 
 /**
  * Called whenever a mob enters a vehicle/sealed, after everything else.
@@ -167,8 +163,8 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
 	//If the vehicle can have more passenger seats than driver seats (note: each driver seat counts as a passenger seat) AND both: The mob is not a driver, and the vehicle has a driver, return.
 	if ((src.max_occupants > src.max_drivers) && ((!(user in return_drivers())) && (src.driver_amount() > 0)))
 		return
-	if (user.combat_indicator && !combat_indicator_vehicle) // Finally, if all conditions prior are not met, and the mob has CI enabled and the vehicle doesn't, enable CI.
-		combat_indicator_vehicle = TRUE
+	if (user.combat_indicator != "none" && combat_indicator_vehicle == "none") // Finally, if all conditions prior are not met, and the mob has CI enabled and the vehicle doesn't, enable CI.
+		combat_indicator_vehicle = user.combat_indicator
 		update_appearance(UPDATE_ICON|UPDATE_OVERLAYS)
 
 /**
@@ -185,53 +181,67 @@ GLOBAL_VAR_INIT(combat_indicator_overlay, GenerateCombatOverlay())
 	if ((src.max_occupants > src.max_drivers) && ((!(user in return_drivers()) && (src.driver_amount() > 0)) || ((user in return_drivers()) && (src.occupant_amount() > 0))))
 		return
 	// If the preceding conditions are not met, and the vehicle has CI, look at each occupant to see if there is a non-driver with CI enabled. If yes, stop the proc, if no, disable CI.
-	if (combat_indicator_vehicle)
+	if (combat_indicator_vehicle != "none")
 		var/has_occupant_with_ci = FALSE
 		if (src.occupant_amount() > src.driver_amount())
 			for (var/mob/living/vehicle_occupant in return_occupants())
 				if (vehicle_occupant in return_drivers()) //this for loop does not account for multiple clowns in clown cars. i will not account for that. fuck that.
 					continue
-				if (vehicle_occupant.combat_indicator)
+				if (vehicle_occupant.combat_indicator != "none")
 					has_occupant_with_ci = TRUE
 					break
 		if (!has_occupant_with_ci)
-			combat_indicator_vehicle = FALSE
+			combat_indicator_vehicle = "none"
 			update_appearance(UPDATE_ICON|UPDATE_OVERLAYS)
 
 #undef COMBAT_NOTICE_COOLDOWN
 
-/datum/keybinding/living/combat_indicator
-	hotkey_keys = list("C")
-	name = "combat_indicator"
-	full_name = "Combat Indicator"
-	description = "Indicates that you're escalating to mechanics. YOU NEED TO USE THIS"
-	keybind_signal = COMSIG_KB_LIVING_COMBAT_INDICATOR
+/*
+	Keybind configurations
+*/
 
-/datum/keybinding/living/combat_indicator/down(client/user)
+/datum/keybinding/living/combat_indicator_red
+	hotkey_keys = list("C")
+	name = "combat_indicator_red"
+	full_name = "Combat Indicator"
+	description = "Indicates that you're escalating to mechanics."
+	keybind_signal = COMSIG_KB_LIVING_COMBAT_INDICATOR_RED
+
+/datum/keybinding/living/combat_indicator_red/down(client/user)
 	. = ..()
 	if(.)
 		return
 	var/mob/living/L = user.mob
-	L.user_toggle_combat_indicator()
+	L.user_toggle_combat_indicator(INDICATOR_COMBAT)
 
-/datum/config_entry/flag/combat_indicator
+/datum/keybinding/living/combat_indicator_yellow
+	hotkey_keys = list("ShiftC")
+	name = "combat_indicator_yellow"
+	full_name = "Dangerous Indicator"
+	description = "Indicates that you're escalating to mechanics if hindered."
+	keybind_signal = COMSIG_KB_LIVING_COMBAT_INDICATOR_YELLOW
 
-// Surrender shit
-/atom/movable/screen/alert/status_effect/surrender/
-	desc = "You're either in combat or being held up. Click here to surrender and show that you don't wish to fight. You will be incapacitated. (You can also say '*surrender' at any time to do this.)"
-
-/datum/emote/living/surrender
-	message = "drops to the floor and raises their hands defensively! They surrender%s!"
-	stat_allowed = SOFT_CRIT
-
-/datum/emote/living/surrender/run_emote(mob/user, params, type_override, intentional)
+/datum/keybinding/living/combat_indicator_yellow/down(client/user)
 	. = ..()
-	if(. && isliving(user))
-		var/mob/living/living_user = user
-		living_user.set_combat_indicator(FALSE)
+	if(.)
+		return
+	var/mob/living/L = user.mob
+	L.user_toggle_combat_indicator(INDICATOR_ALERT)
 
-/datum/emote/living/surrender/select_message_type(mob/user, intentional)
-	var/mob/living/living_mob = user
-	if(living_mob?.body_position == LYING_DOWN)
-		return "raises their hands defensively! They surrender%s!"
+/datum/keybinding/living/combat_indicator_green
+	hotkey_keys = list("CtrlC")
+	name = "combat_indicator_green"
+	full_name = "De-escalate Indicator"
+	description = "Indicates that you're de-escalating away from mechanics."
+	keybind_signal = COMSIG_KB_LIVING_COMBAT_INDICATOR_GREEN
+
+/datum/keybinding/living/combat_indicator_green/down(client/user)
 	. = ..()
+	if(.)
+		return
+	var/mob/living/L = user.mob
+	L.user_toggle_combat_indicator(INDICATOR_PARLEY)
+
+#undef INDICATOR_COMBAT
+#undef INDICATOR_ALERT
+#undef INDICATOR_PARLEY
