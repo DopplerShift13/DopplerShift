@@ -1,0 +1,4 @@
+author: "chell"
+delete-after: True
+changes:
+  - qol: "Dog tags are now available as a loadout item under the \"accessories\" category."
