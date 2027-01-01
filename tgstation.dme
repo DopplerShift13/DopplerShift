@@ -8210,6 +8210,7 @@
 #include "modular_doppler\weaponry\code\melee\captain_signature_weapon\overrides.dm"
 #include "modular_doppler\weaponry\code\melee\captain_signature_weapon\sabres.dm"
 #include "modular_doppler\weaponry\code\melee\captain_signature_weapon\selection_beacon.dm"
+#include "modular_doppler\weaponry\code\melee\imported\nanocarbon.dm"
 #include "modular_doppler\weaponry\code\melee\sec_swords\baton.dm"
 #include "modular_doppler\weaponry\code\melee\sec_swords\baton_overrides.dm"
 #include "modular_doppler\weaponry\code\melee\sec_swords\big_sword.dm"

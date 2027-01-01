@@ -222,7 +222,7 @@
 		/obj/item/flashlight,
 		/obj/item/gun/ballistic,
 		/obj/item/gun/energy,
-		/obj/item/knife/combat,
+		/obj/item/knife,
 		/obj/item/melee/baton,
 		/obj/item/reagent_containers/spray/pepper,
 		/obj/item/restraints/handcuffs,
@@ -235,4 +235,6 @@
 		/obj/item/pen/red/security,
 		/obj/item/storage/belt/secsword,
 		/obj/item/shield/escarabajo,
+		//not security
+		/obj/item/nanocarbon_sword,
 	)
