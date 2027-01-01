@@ -24,3 +24,7 @@
 /datum/loadout_item/accessory/deaf_pin
 	name = "Deaf Personnel Pin"
 	item_path = /obj/item/clothing/accessory/deaf_pin
+
+/datum/loadout_item/accessory/dogtags
+	name = "Dog Tags"
+	item_path = /obj/item/clothing/accessory/dogtag
