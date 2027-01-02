@@ -93,18 +93,6 @@
 	weapon_to_spawn = /obj/item/gun/ballistic/automatic/karim/no_mag
 	extra_to_spawn = /obj/item/ammo_box/magazine/karim
 
-/datum/orderable_item/accelerator/pulse_rifle
-	purchase_path = /obj/item/gun/ballistic/automatic/karim/no_mag
-	cost_per_order = 750
-
-/datum/orderable_item/accelerator/pulse_ammo
-	purchase_path = /obj/item/ammo_box/magazine/karim
-	cost_per_order = 25
-
-/datum/orderable_item/accelerator/pulse_ammo_minebot
-	purchase_path = /obj/item/ammo_box/magazine/karim/minebot
-	cost_per_order = 40
-
 // Larp variants of the pulse rifle for the Void Corps; including a longer cool version and a machinegun version
 
 /obj/item/gun/ballistic/automatic/karim/voidcorps
