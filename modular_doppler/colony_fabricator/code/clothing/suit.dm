@@ -48,6 +48,7 @@
 	name = "\improper NG-Tek casual raincloak"
 	desc = "A lightweight raincloak with a reflective stripe around the chest for wear when not doing heavy work."
 	icon_state = "raincloak"
+	base_icon_state = "raincloak"
 	has_emissives = FALSE
 	supported_bodyshapes = list(BODYSHAPE_HUMANOID)
 
