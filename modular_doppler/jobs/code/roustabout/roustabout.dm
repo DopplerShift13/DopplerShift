@@ -151,4 +151,4 @@
 /obj/effect/landmark/start/roustabout
 	name = "Roustabout"
 	icon_state = "roustabout"
-	icon = 'modular_doppler/modular_jobs/icons/landmarks.dmi'
+	icon = 'modular_doppler/jobs/icons/landmarks.dmi'
